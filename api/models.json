@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-11-28T07:00:30Z",
+  "updated": "2026-11-28T19:51:25Z",
   "source": "https://openrouter.ai/api/v1/models",
   "count": 476,
   "models": [
@@ -1502,8 +1502,8 @@
       "id": "deepseek/deepseek-r1-0528",
       "name": "DeepSeek: R1 0528",
       "url": "https://openrouterlist.jvrck.com/m/deepseek/deepseek-r1-0528/",
-      "prompt_per_1m": 0.571,
-      "completion_per_1m": 2.286,
+      "prompt_per_1m": 0.5,
+      "completion_per_1m": 2.18,
       "pricing": "fixed",
       "context_length": 163840,
       "capabilities": {
@@ -1623,7 +1623,7 @@
       "name": "DeepSeek: DeepSeek V4 Flash 0731",
       "url": "https://openrouterlist.jvrck.com/m/deepseek/deepseek-v4-flash-0731/",
       "prompt_per_1m": 0.0456,
-      "completion_per_1m": 0.3,
+      "completion_per_1m": 0.27,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -1695,8 +1695,8 @@
       "id": "deepseek/deepseek-v4-pro",
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "url": "https://openrouterlist.jvrck.com/m/deepseek/deepseek-v4-pro/",
-      "prompt_per_1m": 0.29927,
-      "completion_per_1m": 1.5358,
+      "prompt_per_1m": 0.89,
+      "completion_per_1m": 1.5069,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -4126,8 +4126,8 @@
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax: MiniMax M3.1 Flash",
       "url": "https://openrouterlist.jvrck.com/m/minimax/minimax-m3.1-flash/",
-      "prompt_per_1m": 0.15,
-      "completion_per_1m": 0.6,
+      "prompt_per_1m": 0.075,
+      "completion_per_1m": 0.3,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -9263,8 +9263,8 @@
       "id": "qwen/qwen3.5-9b",
       "name": "Qwen: Qwen3.5-9B",
       "url": "https://openrouterlist.jvrck.com/m/qwen/qwen3.5-9b/",
-      "prompt_per_1m": 0.085,
-      "completion_per_1m": 0.125,
+      "prompt_per_1m": 0.077,
+      "completion_per_1m": 0.113,
       "pricing": "fixed",
       "context_length": 262144,
       "capabilities": {
@@ -9853,7 +9853,7 @@
       "id": "reflection/beam-1.0-501b-a23b",
       "name": "Reflection: Beam 1.0 501B A23B",
       "url": "https://openrouterlist.jvrck.com/m/reflection/beam-1.0-501b-a23b/",
-      "prompt_per_1m": 0.25,
+      "prompt_per_1m": 0.3,
       "completion_per_1m": 1,
       "pricing": "fixed",
       "context_length": 1048576,
@@ -10326,8 +10326,8 @@
       "id": "tencent/hy3",
       "name": "Tencent: Hy3",
       "url": "https://openrouterlist.jvrck.com/m/tencent/hy3/",
-      "prompt_per_1m": 0.132,
-      "completion_per_1m": 0.528,
+      "prompt_per_1m": 0.0825,
+      "completion_per_1m": 0.33,
       "pricing": "fixed",
       "context_length": 262144,
       "capabilities": {
@@ -10400,8 +10400,8 @@
       "id": "tencent/hy4-preview",
       "name": "Tencent: Hy4 preview",
       "url": "https://openrouterlist.jvrck.com/m/tencent/hy4-preview/",
-      "prompt_per_1m": 0.834,
-      "completion_per_1m": 2.501,
+      "prompt_per_1m": 0.7506,
+      "completion_per_1m": 2.2509,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -11405,8 +11405,8 @@
       "id": "z-ai/glm-5.2",
       "name": "Z.ai: GLM 5.2",
       "url": "https://openrouterlist.jvrck.com/m/z-ai/glm-5.2/",
-      "prompt_per_1m": 0.62,
-      "completion_per_1m": 2.42,
+      "prompt_per_1m": 0.007,
+      "completion_per_1m": 6.8,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -11888,8 +11888,8 @@
       "id": "~moonshotai/kimi-latest",
       "name": "MoonshotAI: Kimi Latest",
       "url": "https://openrouterlist.jvrck.com/m/-moonshotai/kimi-latest/",
-      "prompt_per_1m": 0.1824,
-      "completion_per_1m": 10.6722,
+      "prompt_per_1m": 0.1453,
+      "completion_per_1m": 12.2894,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
