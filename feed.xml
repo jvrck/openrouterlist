@@ -3,58 +3,44 @@
   <title>OpenRouterList price changes</title>
   <subtitle>Recent OpenRouter model pricing, additions, and removals</subtitle>
   <id>tag:openrouterlist.jvrck.com,2026:feed</id>
-  <updated>2026-11-29T00:00:06Z</updated>
+  <updated>2026-11-29T00:00:04Z</updated>
   <author><name>OpenRouterList</name></author>
   <link rel="self" href="https://openrouterlist.jvrck.com/feed.xml"/>
   <link rel="alternate" href="https://openrouterlist.jvrck.com/"/>
   <entry>
-    <id>tag:openrouterlist.jvrck.com,2026-11-29:increase:minimax/minimax-m3.1-flash</id>
-    <title>MiniMax: MiniMax M3.1 Flash: prompt $0.075 → $0.15 /1M; completion $0.30 → $0.60 /1M</title>
-    <updated>2026-11-29T00:00:06Z</updated>
-    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=minimax%2Fminimax-m3.1-flash"/>
-    <summary>increase: prompt $0.075 → $0.15 /1M; completion $0.30 → $0.60 /1M</summary>
-  </entry>
-  <entry>
     <id>tag:openrouterlist.jvrck.com,2026-11-29:increase:moonshotai/kimi-k3.1-pro</id>
     <title>MoonshotAI: Kimi K3.1 Pro: prompt $0.2403 → $0.253 /1M; completion $8.4023 → $8.80 /1M</title>
-    <updated>2026-11-29T00:00:05Z</updated>
+    <updated>2026-11-29T00:00:04Z</updated>
     <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=moonshotai%2Fkimi-k3.1-pro"/>
     <summary>increase: prompt $0.2403 → $0.253 /1M; completion $8.4023 → $8.80 /1M</summary>
   </entry>
   <entry>
     <id>tag:openrouterlist.jvrck.com,2026-11-29:decrease:nvidia/nemotron-3-ultra-550b-a55b</id>
     <title>NVIDIA: Nemotron 3 Ultra: completion $2.20 → $2.15 /1M</title>
-    <updated>2026-11-29T00:00:04Z</updated>
+    <updated>2026-11-29T00:00:03Z</updated>
     <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=nvidia%2Fnemotron-3-ultra-550b-a55b"/>
     <summary>decrease: completion $2.20 → $2.15 /1M</summary>
   </entry>
   <entry>
+    <id>tag:openrouterlist.jvrck.com,2026-11-29:increase:nvidia/nemotron-3.5-lightning</id>
+    <title>NVIDIA: Nemotron 3.5 Lightning: prompt $0.05 → $0.07 /1M</title>
+    <updated>2026-11-29T00:00:02Z</updated>
+    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=nvidia%2Fnemotron-3.5-lightning"/>
+    <summary>increase: prompt $0.05 → $0.07 /1M</summary>
+  </entry>
+  <entry>
     <id>tag:openrouterlist.jvrck.com,2026-11-29:increase:openai/gpt-oss-20b</id>
     <title>OpenAI: gpt-oss-20b: prompt $0.03 → $0.075 /1M; completion $0.13 → $0.30 /1M</title>
-    <updated>2026-11-29T00:00:03Z</updated>
+    <updated>2026-11-29T00:00:01Z</updated>
     <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=openai%2Fgpt-oss-20b"/>
     <summary>increase: prompt $0.03 → $0.075 /1M; completion $0.13 → $0.30 /1M</summary>
   </entry>
   <entry>
-    <id>tag:openrouterlist.jvrck.com,2026-11-29:decrease:qwen/qwen3.5-9b</id>
-    <title>Qwen: Qwen3.5-9B: prompt $0.077 → $0.075 /1M; completion $0.113 → $0.11 /1M</title>
-    <updated>2026-11-29T00:00:02Z</updated>
-    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=qwen%2Fqwen3.5-9b"/>
-    <summary>decrease: prompt $0.077 → $0.075 /1M; completion $0.113 → $0.11 /1M</summary>
-  </entry>
-  <entry>
-    <id>tag:openrouterlist.jvrck.com,2026-11-29:increase:tencent/hy3</id>
-    <title>Tencent: Hy3: prompt $0.0825 → $0.132 /1M; completion $0.33 → $0.528 /1M</title>
-    <updated>2026-11-29T00:00:01Z</updated>
-    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=tencent%2Fhy3"/>
-    <summary>increase: prompt $0.0825 → $0.132 /1M; completion $0.33 → $0.528 /1M</summary>
-  </entry>
-  <entry>
-    <id>tag:openrouterlist.jvrck.com,2026-11-29:increase:tencent/hy4-preview</id>
-    <title>Tencent: Hy4 preview: prompt $0.7506 → $0.834 /1M; completion $2.2509 → $2.501 /1M</title>
+    <id>tag:openrouterlist.jvrck.com,2026-11-29:increase:qwen/qwen3.5-9b</id>
+    <title>Qwen: Qwen3.5-9B: prompt $0.077 → $0.085 /1M; completion $0.113 → $0.125 /1M</title>
     <updated>2026-11-29T00:00:00Z</updated>
-    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=tencent%2Fhy4-preview"/>
-    <summary>increase: prompt $0.7506 → $0.834 /1M; completion $2.2509 → $2.501 /1M</summary>
+    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=qwen%2Fqwen3.5-9b"/>
+    <summary>increase: prompt $0.077 → $0.085 /1M; completion $0.113 → $0.125 /1M</summary>
   </entry>
   <entry>
     <id>tag:openrouterlist.jvrck.com,2026-11-28:decrease:deepseek/deepseek-r1-0528</id>
@@ -356,5 +342,19 @@
     <updated>2026-11-25T00:00:06Z</updated>
     <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=unbiased%2Fpareto-26.9"/>
     <summary>Pareto 26.9: removed model</summary>
+  </entry>
+  <entry>
+    <id>tag:openrouterlist.jvrck.com,2026-11-25:new_model:upstage/solar-mini-4-5</id>
+    <title>Upstage: Solar Mini 4.5 (Preview): new model</title>
+    <updated>2026-11-25T00:00:05Z</updated>
+    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=upstage%2Fsolar-mini-4-5"/>
+    <summary>Upstage: Solar Mini 4.5 (Preview): new model</summary>
+  </entry>
+  <entry>
+    <id>tag:openrouterlist.jvrck.com,2026-11-25:new_model:upstage/solar-pro-4-contributor</id>
+    <title>Upstage: Solar Pro 4 Contributor: new model</title>
+    <updated>2026-11-25T00:00:04Z</updated>
+    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=upstage%2Fsolar-pro-4-contributor"/>
+    <summary>Upstage: Solar Pro 4 Contributor: new model</summary>
   </entry>
 </feed>
