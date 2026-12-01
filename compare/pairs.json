@@ -30,9 +30,9 @@
     "kind": "cross"
   },
   {
-    "slug": "aion-labs-aion-3.5-vs-google-gemini-4-neon",
+    "slug": "aion-labs-aion-3.5-vs-google-gemini-4-carbon",
     "a": "aion-labs/aion-3.5",
-    "b": "google/gemini-4-neon",
+    "b": "google/gemini-4-carbon",
     "kind": "cross"
   },
   {
@@ -90,9 +90,9 @@
     "kind": "cross"
   },
   {
-    "slug": "anthropic-claude-fable-5.2-vs-google-gemini-4-neon",
+    "slug": "anthropic-claude-fable-5.2-vs-google-gemini-4-carbon",
     "a": "anthropic/claude-fable-5.2",
-    "b": "google/gemini-4-neon",
+    "b": "google/gemini-4-carbon",
     "kind": "cross"
   },
   {
@@ -150,9 +150,9 @@
     "kind": "same"
   },
   {
-    "slug": "deepseek-deepseek-v4-flash-vision-exp-vs-google-gemini-4-neon",
+    "slug": "deepseek-deepseek-v4-flash-vision-exp-vs-google-gemini-4-carbon",
     "a": "deepseek/deepseek-v4-flash-vision-exp",
-    "b": "google/gemini-4-neon",
+    "b": "google/gemini-4-carbon",
     "kind": "cross"
   },
   {
@@ -210,46 +210,46 @@
     "kind": "same"
   },
   {
-    "slug": "google-gemini-4-hydrogen-vs-google-gemini-4-neon",
-    "a": "google/gemini-4-hydrogen",
-    "b": "google/gemini-4-neon",
-    "kind": "same"
-  },
-  {
-    "slug": "google-gemini-4-neon-vs-meta-muse-wonder",
-    "a": "google/gemini-4-neon",
+    "slug": "google-gemini-4-carbon-vs-meta-muse-wonder",
+    "a": "google/gemini-4-carbon",
     "b": "meta/muse-wonder",
     "kind": "cross"
   },
   {
-    "slug": "google-gemini-4-neon-vs-mistralai-pixtral-large-2502",
-    "a": "google/gemini-4-neon",
+    "slug": "google-gemini-4-carbon-vs-mistralai-pixtral-large-2502",
+    "a": "google/gemini-4-carbon",
     "b": "mistralai/pixtral-large-2502",
     "kind": "cross"
   },
   {
-    "slug": "google-gemini-4-neon-vs-openai-gpt-6.2-astra",
-    "a": "google/gemini-4-neon",
+    "slug": "google-gemini-4-carbon-vs-openai-gpt-6.2-astra",
+    "a": "google/gemini-4-carbon",
     "b": "openai/gpt-6.2-astra",
     "kind": "cross"
   },
   {
-    "slug": "google-gemini-4-neon-vs-qwen-qwen3.8-max-prime",
-    "a": "google/gemini-4-neon",
+    "slug": "google-gemini-4-carbon-vs-qwen-qwen3.8-max-prime",
+    "a": "google/gemini-4-carbon",
     "b": "qwen/qwen3.8-max-prime",
     "kind": "cross"
   },
   {
-    "slug": "google-gemini-4-neon-vs-tencent-hy4-preview",
-    "a": "google/gemini-4-neon",
+    "slug": "google-gemini-4-carbon-vs-tencent-hy4-preview",
+    "a": "google/gemini-4-carbon",
     "b": "tencent/hy4-preview",
     "kind": "cross"
   },
   {
-    "slug": "google-gemini-4-neon-vs-z-ai-glm-5.3-prime",
-    "a": "google/gemini-4-neon",
+    "slug": "google-gemini-4-carbon-vs-z-ai-glm-5.3-prime",
+    "a": "google/gemini-4-carbon",
     "b": "z-ai/glm-5.3-prime",
     "kind": "cross"
+  },
+  {
+    "slug": "google-gemini-4-hydrogen-vs-google-gemini-4-neon",
+    "a": "google/gemini-4-hydrogen",
+    "b": "google/gemini-4-neon",
+    "kind": "same"
   },
   {
     "slug": "meta-muse-ember-vs-meta-muse-spark-open",

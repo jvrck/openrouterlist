@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-01T01:41:01Z",
+  "updated": "2026-12-01T15:06:55Z",
   "source": "https://openrouter.ai/api/v1/models",
-  "count": 472,
+  "count": 469,
   "models": [
     {
       "id": "aion-labs/aion-2.0",
@@ -1669,8 +1669,8 @@
       "id": "deepseek/deepseek-v4-pro",
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "url": "https://openrouterlist.jvrck.com/m/deepseek/deepseek-v4-pro/",
-      "prompt_per_1m": 0.888188,
-      "completion_per_1m": 1.5082,
+      "prompt_per_1m": 0.83669,
+      "completion_per_1m": 1.5369,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -1865,34 +1865,6 @@
       "expiration_date": null
     },
     {
-      "id": "google/gemini-2.5-flash",
-      "name": "Google: Gemini 2.5 Flash",
-      "url": "https://openrouterlist.jvrck.com/m/google/gemini-2.5-flash/",
-      "prompt_per_1m": 0.3,
-      "completion_per_1m": 2.5,
-      "pricing": "fixed",
-      "context_length": 1048576,
-      "capabilities": {
-        "tool_calling": true,
-        "structured_outputs": true,
-        "reasoning": true,
-        "response_format": true,
-        "web_search": false
-      },
-      "input_modalities": [
-        "file",
-        "image",
-        "text",
-        "audio",
-        "video"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "created": "2025-06-17T15:01:28Z",
-      "expiration_date": "2026-12-01"
-    },
-    {
       "id": "google/gemini-2.5-flash-image",
       "name": "Google: Nano Banana (Gemini 2.5 Flash Image)",
       "url": "https://openrouterlist.jvrck.com/m/google/gemini-2.5-flash-image/",
@@ -1945,34 +1917,6 @@
       ],
       "created": "2025-07-22T16:04:36Z",
       "expiration_date": null
-    },
-    {
-      "id": "google/gemini-2.5-pro",
-      "name": "Google: Gemini 2.5 Pro",
-      "url": "https://openrouterlist.jvrck.com/m/google/gemini-2.5-pro/",
-      "prompt_per_1m": 1.25,
-      "completion_per_1m": 10,
-      "pricing": "fixed",
-      "context_length": 1048576,
-      "capabilities": {
-        "tool_calling": true,
-        "structured_outputs": true,
-        "reasoning": true,
-        "response_format": true,
-        "web_search": false
-      },
-      "input_modalities": [
-        "text",
-        "image",
-        "file",
-        "audio",
-        "video"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "created": "2025-06-17T14:12:24Z",
-      "expiration_date": "2026-12-01"
     },
     {
       "id": "google/gemini-2.5-pro-preview",
@@ -2639,8 +2583,8 @@
       "id": "google/gemini-4-argon",
       "name": "Google: Gemini 4 Argon",
       "url": "https://openrouterlist.jvrck.com/m/google/gemini-4-argon/",
-      "prompt_per_1m": 2,
-      "completion_per_1m": 10,
+      "prompt_per_1m": 4,
+      "completion_per_1m": 20,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -2667,8 +2611,8 @@
       "id": "google/gemini-4-argon:batch",
       "name": "Google: Gemini 4 Argon (batch)",
       "url": "https://openrouterlist.jvrck.com/m/google/gemini-4-argon-batch/",
-      "prompt_per_1m": 1,
-      "completion_per_1m": 5,
+      "prompt_per_1m": 2,
+      "completion_per_1m": 10,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -2695,8 +2639,8 @@
       "id": "google/gemini-4-carbon",
       "name": "Google: Gemini 4 Carbon",
       "url": "https://openrouterlist.jvrck.com/m/google/gemini-4-carbon/",
-      "prompt_per_1m": 2,
-      "completion_per_1m": 10,
+      "prompt_per_1m": 4,
+      "completion_per_1m": 20,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -2723,8 +2667,8 @@
       "id": "google/gemini-4-carbon:batch",
       "name": "Google: Gemini 4 Carbon (batch)",
       "url": "https://openrouterlist.jvrck.com/m/google/gemini-4-carbon-batch/",
-      "prompt_per_1m": 1,
-      "completion_per_1m": 5,
+      "prompt_per_1m": 2,
+      "completion_per_1m": 10,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -3017,8 +2961,8 @@
       "id": "google/gemma-3-4b-it",
       "name": "Google: Gemma 3 4B",
       "url": "https://openrouterlist.jvrck.com/m/google/gemma-3-4b-it/",
-      "prompt_per_1m": 0.04,
-      "completion_per_1m": 0.05,
+      "prompt_per_1m": 0.05,
+      "completion_per_1m": 0.1,
       "pricing": "fixed",
       "context_length": 131072,
       "capabilities": {
@@ -3042,8 +2986,8 @@
       "id": "google/gemma-4-26b-a4b-it",
       "name": "Google: Gemma 4 26B A4B ",
       "url": "https://openrouterlist.jvrck.com/m/google/gemma-4-26b-a4b-it/",
-      "prompt_per_1m": 0.0765,
-      "completion_per_1m": 0.255,
+      "prompt_per_1m": 0.09,
+      "completion_per_1m": 0.3,
       "pricing": "fixed",
       "context_length": 262144,
       "capabilities": {
@@ -4101,8 +4045,8 @@
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax: MiniMax M3.1 Flash",
       "url": "https://openrouterlist.jvrck.com/m/minimax/minimax-m3.1-flash/",
-      "prompt_per_1m": 0.15,
-      "completion_per_1m": 0.6,
+      "prompt_per_1m": 0.075,
+      "completion_per_1m": 0.3,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -4774,7 +4718,7 @@
         "text"
       ],
       "created": "2025-09-04T21:25:47Z",
-      "expiration_date": null
+      "expiration_date": "2026-12-31"
     },
     {
       "id": "moonshotai/kimi-k2.5",
@@ -5861,33 +5805,6 @@
       "expiration_date": "2026-12-11"
     },
     {
-      "id": "openai/gpt-5-image-mini",
-      "name": "OpenAI: GPT-5 Image Mini",
-      "url": "https://openrouterlist.jvrck.com/m/openai/gpt-5-image-mini/",
-      "prompt_per_1m": 2.5,
-      "completion_per_1m": 2,
-      "pricing": "fixed",
-      "context_length": 400000,
-      "capabilities": {
-        "tool_calling": false,
-        "structured_outputs": true,
-        "reasoning": true,
-        "response_format": true,
-        "web_search": false
-      },
-      "input_modalities": [
-        "file",
-        "image",
-        "text"
-      ],
-      "output_modalities": [
-        "image",
-        "text"
-      ],
-      "created": "2025-10-16T14:23:03Z",
-      "expiration_date": "2026-12-01"
-    },
-    {
       "id": "openai/gpt-5-mini",
       "name": "OpenAI: GPT-5 Mini",
       "url": "https://openrouterlist.jvrck.com/m/openai/gpt-5-mini/",
@@ -6798,8 +6715,8 @@
       "id": "openai/gpt-5.6-sol",
       "name": "OpenAI: GPT-5.6 Sol",
       "url": "https://openrouterlist.jvrck.com/m/openai/gpt-5.6-sol/",
-      "prompt_per_1m": 4,
-      "completion_per_1m": 20,
+      "prompt_per_1m": 5,
+      "completion_per_1m": 30,
       "pricing": "fixed",
       "context_length": 1050000,
       "capabilities": {
@@ -6824,8 +6741,8 @@
       "id": "openai/gpt-5.6-sol-pro",
       "name": "OpenAI: GPT-5.6 Sol Pro",
       "url": "https://openrouterlist.jvrck.com/m/openai/gpt-5.6-sol-pro/",
-      "prompt_per_1m": 4,
-      "completion_per_1m": 20,
+      "prompt_per_1m": 5,
+      "completion_per_1m": 30,
       "pricing": "fixed",
       "context_length": 1050000,
       "capabilities": {
@@ -6850,8 +6767,8 @@
       "id": "openai/gpt-5.6-sol-pro:batch",
       "name": "OpenAI: GPT-5.6 Sol Pro (batch)",
       "url": "https://openrouterlist.jvrck.com/m/openai/gpt-5.6-sol-pro-batch/",
-      "prompt_per_1m": 2,
-      "completion_per_1m": 10,
+      "prompt_per_1m": 2.5,
+      "completion_per_1m": 15,
       "pricing": "fixed",
       "context_length": 1050000,
       "capabilities": {
@@ -6876,8 +6793,8 @@
       "id": "openai/gpt-5.6-sol:batch",
       "name": "OpenAI: GPT-5.6 Sol (batch)",
       "url": "https://openrouterlist.jvrck.com/m/openai/gpt-5.6-sol-batch/",
-      "prompt_per_1m": 2,
-      "completion_per_1m": 10,
+      "prompt_per_1m": 2.5,
+      "completion_per_1m": 15,
       "pricing": "fixed",
       "context_length": 1050000,
       "capabilities": {
@@ -7886,8 +7803,8 @@
       "id": "openai/gpt-oss-20b",
       "name": "OpenAI: gpt-oss-20b",
       "url": "https://openrouterlist.jvrck.com/m/openai/gpt-oss-20b/",
-      "prompt_per_1m": 0.075,
-      "completion_per_1m": 0.3,
+      "prompt_per_1m": 0.17,
+      "completion_per_1m": 0.36,
       "pricing": "fixed",
       "context_length": 131072,
       "capabilities": {
@@ -7934,8 +7851,8 @@
       "id": "openai/gpt-oss-safeguard-20b",
       "name": "OpenAI: gpt-oss-safeguard-20b",
       "url": "https://openrouterlist.jvrck.com/m/openai/gpt-oss-safeguard-20b/",
-      "prompt_per_1m": 0.075,
-      "completion_per_1m": 0.3,
+      "prompt_per_1m": 0.17,
+      "completion_per_1m": 0.36,
       "pricing": "fixed",
       "context_length": 131072,
       "capabilities": {
@@ -9064,8 +8981,8 @@
       "id": "qwen/qwen3.5-9b",
       "name": "Qwen: Qwen3.5-9B",
       "url": "https://openrouterlist.jvrck.com/m/qwen/qwen3.5-9b/",
-      "prompt_per_1m": 0.082,
-      "completion_per_1m": 0.121,
+      "prompt_per_1m": 0.085,
+      "completion_per_1m": 0.125,
       "pricing": "fixed",
       "context_length": 262144,
       "capabilities": {
@@ -9921,31 +9838,7 @@
         "text"
       ],
       "created": "2024-08-13T00:00:00Z",
-      "expiration_date": "2026-12-01"
-    },
-    {
-      "id": "sao10k/l3.1-euryale-70b",
-      "name": "Sao10K: Llama 3.1 Euryale 70B v2.2",
-      "url": "https://openrouterlist.jvrck.com/m/sao10k/l3.1-euryale-70b/",
-      "prompt_per_1m": 0.85,
-      "completion_per_1m": 0.85,
-      "pricing": "fixed",
-      "context_length": 131072,
-      "capabilities": {
-        "tool_calling": false,
-        "structured_outputs": true,
-        "reasoning": false,
-        "response_format": false,
-        "web_search": false
-      },
-      "input_modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "created": "2024-08-28T00:00:00Z",
-      "expiration_date": "2026-12-01"
+      "expiration_date": null
     },
     {
       "id": "scaledown/extract",
@@ -9997,6 +9890,30 @@
         "text"
       ],
       "created": "2026-10-13T12:09:20Z",
+      "expiration_date": null
+    },
+    {
+      "id": "scaledown/toolcall:free",
+      "name": "ScaleDown: Toolcall (free)",
+      "url": "https://openrouterlist.jvrck.com/m/scaledown/toolcall-free/",
+      "prompt_per_1m": 0,
+      "completion_per_1m": 0,
+      "pricing": "free",
+      "context_length": 1000000,
+      "capabilities": {
+        "tool_calling": true,
+        "structured_outputs": false,
+        "reasoning": false,
+        "response_format": false,
+        "web_search": false
+      },
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "created": "2026-12-01T14:04:25Z",
       "expiration_date": null
     },
     {
@@ -11588,7 +11505,7 @@
       "name": "DeepSeek: DeepSeek Pro Latest",
       "url": "https://openrouterlist.jvrck.com/m/-deepseek/deepseek-pro-latest/",
       "prompt_per_1m": 0.0999,
-      "completion_per_1m": 5,
+      "completion_per_1m": 4.4,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -11611,8 +11528,8 @@
       "id": "~deepseek/deepseek-v4-flash-latest",
       "name": "DeepSeek: DeepSeek V4 Flash Latest",
       "url": "https://openrouterlist.jvrck.com/m/-deepseek/deepseek-v4-flash-latest/",
-      "prompt_per_1m": 0.0456,
-      "completion_per_1m": 0.27,
+      "prompt_per_1m": 0.04532,
+      "completion_per_1m": 0.13596,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -11635,8 +11552,8 @@
       "id": "~google/gemini-carbon-latest",
       "name": "Google: Gemini Carbon Latest",
       "url": "https://openrouterlist.jvrck.com/m/-google/gemini-carbon-latest/",
-      "prompt_per_1m": 2,
-      "completion_per_1m": 10,
+      "prompt_per_1m": 4,
+      "completion_per_1m": 20,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -11747,8 +11664,8 @@
       "id": "~google/gemini-pro-latest",
       "name": "Google: Gemini Pro Latest",
       "url": "https://openrouterlist.jvrck.com/m/-google/gemini-pro-latest/",
-      "prompt_per_1m": 2,
-      "completion_per_1m": 10,
+      "prompt_per_1m": 4,
+      "completion_per_1m": 20,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
