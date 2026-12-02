@@ -438,15 +438,15 @@
     "kind": "same"
   },
   {
-    "slug": "z-ai-glm-5.3-flashx-vs-z-ai-glm-5.3-flashx-legal",
-    "a": "z-ai/glm-5.3-flashx",
-    "b": "z-ai/glm-5.3-flashx-legal",
+    "slug": "z-ai-glm-5.3-flashx-legal-vs-z-ai-glm-5.4",
+    "a": "z-ai/glm-5.3-flashx-legal",
+    "b": "z-ai/glm-5.4",
     "kind": "same"
   },
   {
-    "slug": "z-ai-glm-5.3-flashx-vs-z-ai-glm-5.3-prime",
-    "a": "z-ai/glm-5.3-flashx",
-    "b": "z-ai/glm-5.3-prime",
+    "slug": "z-ai-glm-5.3-prime-vs-z-ai-glm-5.4",
+    "a": "z-ai/glm-5.3-prime",
+    "b": "z-ai/glm-5.4",
     "kind": "same"
   }
 ]
