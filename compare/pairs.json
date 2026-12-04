@@ -18,9 +18,9 @@
     "kind": "same"
   },
   {
-    "slug": "aion-labs-aion-3.5-vs-anthropic-claude-fable-5.2",
+    "slug": "aion-labs-aion-3.5-vs-anthropic-claude-mythos-5",
     "a": "aion-labs/aion-3.5",
-    "b": "anthropic/claude-fable-5.2",
+    "b": "anthropic/claude-mythos-5",
     "kind": "cross"
   },
   {
@@ -72,70 +72,70 @@
     "kind": "cross"
   },
   {
-    "slug": "anthropic-claude-fable-5.2-vs-anthropic-claude-haiku-5.5",
+    "slug": "anthropic-claude-fable-5.2-vs-anthropic-claude-mythos-5",
     "a": "anthropic/claude-fable-5.2",
-    "b": "anthropic/claude-haiku-5.5",
+    "b": "anthropic/claude-mythos-5",
     "kind": "same"
   },
   {
-    "slug": "anthropic-claude-fable-5.2-vs-anthropic-claude-sonnet-5.5",
+    "slug": "anthropic-claude-fable-5.2-vs-anthropic-claude-mythos-5.2",
     "a": "anthropic/claude-fable-5.2",
-    "b": "anthropic/claude-sonnet-5.5",
+    "b": "anthropic/claude-mythos-5.2",
     "kind": "same"
   },
   {
-    "slug": "anthropic-claude-fable-5.2-vs-deepseek-deepseek-v4-flash-vision-exp",
-    "a": "anthropic/claude-fable-5.2",
+    "slug": "anthropic-claude-mythos-5-vs-anthropic-claude-mythos-5.2",
+    "a": "anthropic/claude-mythos-5",
+    "b": "anthropic/claude-mythos-5.2",
+    "kind": "same"
+  },
+  {
+    "slug": "anthropic-claude-mythos-5-vs-deepseek-deepseek-v4-flash-vision-exp",
+    "a": "anthropic/claude-mythos-5",
     "b": "deepseek/deepseek-v4-flash-vision-exp",
     "kind": "cross"
   },
   {
-    "slug": "anthropic-claude-fable-5.2-vs-google-gemini-4-carbon",
-    "a": "anthropic/claude-fable-5.2",
+    "slug": "anthropic-claude-mythos-5-vs-google-gemini-4-carbon",
+    "a": "anthropic/claude-mythos-5",
     "b": "google/gemini-4-carbon",
     "kind": "cross"
   },
   {
-    "slug": "anthropic-claude-fable-5.2-vs-meta-muse-wonder",
-    "a": "anthropic/claude-fable-5.2",
+    "slug": "anthropic-claude-mythos-5-vs-meta-muse-wonder",
+    "a": "anthropic/claude-mythos-5",
     "b": "meta/muse-wonder",
     "kind": "cross"
   },
   {
-    "slug": "anthropic-claude-fable-5.2-vs-mistralai-pixtral-large-2502",
-    "a": "anthropic/claude-fable-5.2",
+    "slug": "anthropic-claude-mythos-5-vs-mistralai-pixtral-large-2502",
+    "a": "anthropic/claude-mythos-5",
     "b": "mistralai/pixtral-large-2502",
     "kind": "cross"
   },
   {
-    "slug": "anthropic-claude-fable-5.2-vs-openai-gpt-6.2-astra",
-    "a": "anthropic/claude-fable-5.2",
+    "slug": "anthropic-claude-mythos-5-vs-openai-gpt-6.2-astra",
+    "a": "anthropic/claude-mythos-5",
     "b": "openai/gpt-6.2-astra",
     "kind": "cross"
   },
   {
-    "slug": "anthropic-claude-fable-5.2-vs-qwen-qwen3.8-max-prime",
-    "a": "anthropic/claude-fable-5.2",
+    "slug": "anthropic-claude-mythos-5-vs-qwen-qwen3.8-max-prime",
+    "a": "anthropic/claude-mythos-5",
     "b": "qwen/qwen3.8-max-prime",
     "kind": "cross"
   },
   {
-    "slug": "anthropic-claude-fable-5.2-vs-tencent-hy4-preview",
-    "a": "anthropic/claude-fable-5.2",
+    "slug": "anthropic-claude-mythos-5-vs-tencent-hy4-preview",
+    "a": "anthropic/claude-mythos-5",
     "b": "tencent/hy4-preview",
     "kind": "cross"
   },
   {
-    "slug": "anthropic-claude-fable-5.2-vs-z-ai-glm-5.3-prime",
-    "a": "anthropic/claude-fable-5.2",
+    "slug": "anthropic-claude-mythos-5-vs-z-ai-glm-5.3-prime",
+    "a": "anthropic/claude-mythos-5",
     "b": "z-ai/glm-5.3-prime",
     "kind": "cross"
-  },
-  {
-    "slug": "anthropic-claude-haiku-5.5-vs-anthropic-claude-sonnet-5.5",
-    "a": "anthropic/claude-haiku-5.5",
-    "b": "anthropic/claude-sonnet-5.5",
-    "kind": "same"
   },
   {
     "slug": "deepseek-deepseek-v4-flash-vision-exp-vs-deepseek-deepseek-v4.1-flash",
@@ -378,9 +378,9 @@
     "kind": "cross"
   },
   {
-    "slug": "qwen-qwen3.8-max-prime-vs-qwen-qwen3.8-omni-flash",
+    "slug": "qwen-qwen3.8-max-prime-vs-qwen-qwen4-35b-a3b",
     "a": "qwen/qwen3.8-max-prime",
-    "b": "qwen/qwen3.8-omni-flash",
+    "b": "qwen/qwen4-35b-a3b",
     "kind": "same"
   },
   {
@@ -402,8 +402,8 @@
     "kind": "cross"
   },
   {
-    "slug": "qwen-qwen3.8-omni-flash-vs-qwen-qwen4-max",
-    "a": "qwen/qwen3.8-omni-flash",
+    "slug": "qwen-qwen4-35b-a3b-vs-qwen-qwen4-max",
+    "a": "qwen/qwen4-35b-a3b",
     "b": "qwen/qwen4-max",
     "kind": "same"
   },

@@ -52,6 +52,9 @@
   <url><loc>https://openrouterlist.jvrck.com/m/anthropic/claude-haiku-4.5-batch/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/m/anthropic/claude-haiku-5.5/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/m/anthropic/claude-haiku-5.5-batch/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://openrouterlist.jvrck.com/m/anthropic/claude-mythos-5/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://openrouterlist.jvrck.com/m/anthropic/claude-mythos-5.1/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://openrouterlist.jvrck.com/m/anthropic/claude-mythos-5.2/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/m/anthropic/claude-opus-4.1/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/m/anthropic/claude-opus-4.1-batch/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/m/anthropic/claude-opus-4.5/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
@@ -287,6 +290,7 @@
   <url><loc>https://openrouterlist.jvrck.com/m/openai/gpt-5.5-batch/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/m/openai/gpt-5.5-pro/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/m/openai/gpt-5.5-pro-batch/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://openrouterlist.jvrck.com/m/openai/gpt-5.6-cyber/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/m/openai/gpt-5.6-luna/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/m/openai/gpt-5.6-luna-batch/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/m/openai/gpt-5.6-luna-pro/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
@@ -397,6 +401,7 @@
   <url><loc>https://openrouterlist.jvrck.com/m/qwen/qwen3.8-max-0902-batch/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/m/qwen/qwen3.8-max-prime/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/m/qwen/qwen3.8-omni-flash/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://openrouterlist.jvrck.com/m/qwen/qwen4-35b-a3b/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/m/qwen/qwen4-max/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/m/radixark/daisyrose-27b/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/m/recursive/flint-v1.1-free/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
@@ -431,6 +436,7 @@
   <url><loc>https://openrouterlist.jvrck.com/m/thinkingmachines/inkling-2-small/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/m/thinkingmachines/inkling-small/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/m/thinkingmachines/inkling-small-batch/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://openrouterlist.jvrck.com/m/tngtech/deepseek-r1t2-chimera/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/m/typesafe/jev-router/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/m/undi95/remm-slerp-l2-13b/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/m/upstage/solar-mini-4-5/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
@@ -475,7 +481,7 @@
   <url><loc>https://openrouterlist.jvrck.com/compare/aion-labs-aion-3.0-mini-vs-aion-labs-aion-3.5/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/compare/aion-labs-aion-3.0-mini-vs-aion-labs-aion-3.5-mini/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/compare/aion-labs-aion-3.5-vs-aion-labs-aion-3.5-mini/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://openrouterlist.jvrck.com/compare/aion-labs-aion-3.5-vs-anthropic-claude-fable-5.2/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://openrouterlist.jvrck.com/compare/aion-labs-aion-3.5-vs-anthropic-claude-mythos-5/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/compare/aion-labs-aion-3.5-vs-deepseek-deepseek-v4-flash-vision-exp/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/compare/aion-labs-aion-3.5-vs-google-gemini-4-carbon/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/compare/aion-labs-aion-3.5-vs-meta-muse-wonder/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
@@ -484,17 +490,17 @@
   <url><loc>https://openrouterlist.jvrck.com/compare/aion-labs-aion-3.5-vs-qwen-qwen3.8-max-prime/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/compare/aion-labs-aion-3.5-vs-tencent-hy4-preview/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/compare/aion-labs-aion-3.5-vs-z-ai-glm-5.3-prime/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://openrouterlist.jvrck.com/compare/anthropic-claude-fable-5.2-vs-anthropic-claude-haiku-5.5/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://openrouterlist.jvrck.com/compare/anthropic-claude-fable-5.2-vs-anthropic-claude-sonnet-5.5/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://openrouterlist.jvrck.com/compare/anthropic-claude-fable-5.2-vs-deepseek-deepseek-v4-flash-vision-exp/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://openrouterlist.jvrck.com/compare/anthropic-claude-fable-5.2-vs-google-gemini-4-carbon/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://openrouterlist.jvrck.com/compare/anthropic-claude-fable-5.2-vs-meta-muse-wonder/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://openrouterlist.jvrck.com/compare/anthropic-claude-fable-5.2-vs-mistralai-pixtral-large-2502/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://openrouterlist.jvrck.com/compare/anthropic-claude-fable-5.2-vs-openai-gpt-6.2-astra/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://openrouterlist.jvrck.com/compare/anthropic-claude-fable-5.2-vs-qwen-qwen3.8-max-prime/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://openrouterlist.jvrck.com/compare/anthropic-claude-fable-5.2-vs-tencent-hy4-preview/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://openrouterlist.jvrck.com/compare/anthropic-claude-fable-5.2-vs-z-ai-glm-5.3-prime/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://openrouterlist.jvrck.com/compare/anthropic-claude-haiku-5.5-vs-anthropic-claude-sonnet-5.5/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://openrouterlist.jvrck.com/compare/anthropic-claude-fable-5.2-vs-anthropic-claude-mythos-5/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://openrouterlist.jvrck.com/compare/anthropic-claude-fable-5.2-vs-anthropic-claude-mythos-5.2/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://openrouterlist.jvrck.com/compare/anthropic-claude-mythos-5-vs-anthropic-claude-mythos-5.2/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://openrouterlist.jvrck.com/compare/anthropic-claude-mythos-5-vs-deepseek-deepseek-v4-flash-vision-exp/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://openrouterlist.jvrck.com/compare/anthropic-claude-mythos-5-vs-google-gemini-4-carbon/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://openrouterlist.jvrck.com/compare/anthropic-claude-mythos-5-vs-meta-muse-wonder/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://openrouterlist.jvrck.com/compare/anthropic-claude-mythos-5-vs-mistralai-pixtral-large-2502/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://openrouterlist.jvrck.com/compare/anthropic-claude-mythos-5-vs-openai-gpt-6.2-astra/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://openrouterlist.jvrck.com/compare/anthropic-claude-mythos-5-vs-qwen-qwen3.8-max-prime/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://openrouterlist.jvrck.com/compare/anthropic-claude-mythos-5-vs-tencent-hy4-preview/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://openrouterlist.jvrck.com/compare/anthropic-claude-mythos-5-vs-z-ai-glm-5.3-prime/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/compare/deepseek-deepseek-v4-flash-vision-exp-vs-deepseek-deepseek-v4.1-flash/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/compare/deepseek-deepseek-v4-flash-vision-exp-vs-deepseek-deepseek-v4.1-flash-1017/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/compare/deepseek-deepseek-v4-flash-vision-exp-vs-google-gemini-4-carbon/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
@@ -535,11 +541,11 @@
   <url><loc>https://openrouterlist.jvrck.com/compare/openai-gpt-6.2-astra-vs-qwen-qwen3.8-max-prime/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/compare/openai-gpt-6.2-astra-vs-tencent-hy4-preview/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/compare/openai-gpt-6.2-astra-vs-z-ai-glm-5.3-prime/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://openrouterlist.jvrck.com/compare/qwen-qwen3.8-max-prime-vs-qwen-qwen3.8-omni-flash/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://openrouterlist.jvrck.com/compare/qwen-qwen3.8-max-prime-vs-qwen-qwen4-35b-a3b/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/compare/qwen-qwen3.8-max-prime-vs-qwen-qwen4-max/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/compare/qwen-qwen3.8-max-prime-vs-tencent-hy4-preview/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/compare/qwen-qwen3.8-max-prime-vs-z-ai-glm-5.3-prime/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://openrouterlist.jvrck.com/compare/qwen-qwen3.8-omni-flash-vs-qwen-qwen4-max/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://openrouterlist.jvrck.com/compare/qwen-qwen4-35b-a3b-vs-qwen-qwen4-max/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/compare/tencent-hy4-flash-vs-tencent-hy4-preview/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/compare/tencent-hy4-preview-vs-z-ai-glm-5.3-prime/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/compare/tencent-hy4-vs-tencent-hy4-flash/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
