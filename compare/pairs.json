@@ -60,9 +60,9 @@
     "kind": "cross"
   },
   {
-    "slug": "aion-labs-aion-3.5-vs-tencent-hy4-preview",
+    "slug": "aion-labs-aion-3.5-vs-tencent-hy4",
     "a": "aion-labs/aion-3.5",
-    "b": "tencent/hy4-preview",
+    "b": "tencent/hy4",
     "kind": "cross"
   },
   {
@@ -126,9 +126,9 @@
     "kind": "cross"
   },
   {
-    "slug": "anthropic-claude-mythos-5-vs-tencent-hy4-preview",
+    "slug": "anthropic-claude-mythos-5-vs-tencent-hy4",
     "a": "anthropic/claude-mythos-5",
-    "b": "tencent/hy4-preview",
+    "b": "tencent/hy4",
     "kind": "cross"
   },
   {
@@ -180,9 +180,9 @@
     "kind": "cross"
   },
   {
-    "slug": "deepseek-deepseek-v4-flash-vision-exp-vs-tencent-hy4-preview",
+    "slug": "deepseek-deepseek-v4-flash-vision-exp-vs-tencent-hy4",
     "a": "deepseek/deepseek-v4-flash-vision-exp",
-    "b": "tencent/hy4-preview",
+    "b": "tencent/hy4",
     "kind": "cross"
   },
   {
@@ -234,9 +234,9 @@
     "kind": "cross"
   },
   {
-    "slug": "google-gemini-4-carbon-vs-tencent-hy4-preview",
+    "slug": "google-gemini-4-carbon-vs-tencent-hy4",
     "a": "google/gemini-4-carbon",
-    "b": "tencent/hy4-preview",
+    "b": "tencent/hy4",
     "kind": "cross"
   },
   {
@@ -288,9 +288,9 @@
     "kind": "cross"
   },
   {
-    "slug": "meta-muse-wonder-vs-tencent-hy4-preview",
+    "slug": "meta-muse-wonder-vs-tencent-hy4",
     "a": "meta/muse-wonder",
-    "b": "tencent/hy4-preview",
+    "b": "tencent/hy4",
     "kind": "cross"
   },
   {
@@ -330,9 +330,9 @@
     "kind": "cross"
   },
   {
-    "slug": "mistralai-pixtral-large-2502-vs-tencent-hy4-preview",
+    "slug": "mistralai-pixtral-large-2502-vs-tencent-hy4",
     "a": "mistralai/pixtral-large-2502",
-    "b": "tencent/hy4-preview",
+    "b": "tencent/hy4",
     "kind": "cross"
   },
   {
@@ -366,9 +366,9 @@
     "kind": "cross"
   },
   {
-    "slug": "openai-gpt-6.2-astra-vs-tencent-hy4-preview",
+    "slug": "openai-gpt-6.2-astra-vs-tencent-hy4",
     "a": "openai/gpt-6.2-astra",
-    "b": "tencent/hy4-preview",
+    "b": "tencent/hy4",
     "kind": "cross"
   },
   {
@@ -390,9 +390,9 @@
     "kind": "same"
   },
   {
-    "slug": "qwen-qwen3.8-max-prime-vs-tencent-hy4-preview",
+    "slug": "qwen-qwen3.8-max-prime-vs-tencent-hy4",
     "a": "qwen/qwen3.8-max-prime",
-    "b": "tencent/hy4-preview",
+    "b": "tencent/hy4",
     "kind": "cross"
   },
   {
@@ -414,12 +414,6 @@
     "kind": "same"
   },
   {
-    "slug": "tencent-hy4-preview-vs-z-ai-glm-5.3-prime",
-    "a": "tencent/hy4-preview",
-    "b": "z-ai/glm-5.3-prime",
-    "kind": "cross"
-  },
-  {
     "slug": "tencent-hy4-vs-tencent-hy4-flash",
     "a": "tencent/hy4",
     "b": "tencent/hy4-flash",
@@ -430,6 +424,12 @@
     "a": "tencent/hy4",
     "b": "tencent/hy4-preview",
     "kind": "same"
+  },
+  {
+    "slug": "tencent-hy4-vs-z-ai-glm-5.3-prime",
+    "a": "tencent/hy4",
+    "b": "z-ai/glm-5.3-prime",
+    "kind": "cross"
   },
   {
     "slug": "z-ai-glm-5.3-flashx-legal-vs-z-ai-glm-5.3-prime",

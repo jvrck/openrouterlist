@@ -3,142 +3,240 @@
   <title>OpenRouterList price changes</title>
   <subtitle>Recent OpenRouter model pricing, additions, and removals</subtitle>
   <id>tag:openrouterlist.jvrck.com,2026:feed</id>
-  <updated>2026-12-04T00:00:21Z</updated>
+  <updated>2026-12-05T00:00:10Z</updated>
   <author><name>OpenRouterList</name></author>
   <link rel="self" href="https://openrouterlist.jvrck.com/feed.xml"/>
   <link rel="alternate" href="https://openrouterlist.jvrck.com/"/>
   <entry>
+    <id>tag:openrouterlist.jvrck.com,2026-12-05:increase:deepseek/deepseek-v3.2</id>
+    <title>DeepSeek: DeepSeek V3.2: prompt $0.26 → $0.259 /1M; completion $0.38 → $0.80 /1M</title>
+    <updated>2026-12-05T00:00:10Z</updated>
+    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=deepseek%2Fdeepseek-v3.2"/>
+    <summary>increase: prompt $0.26 → $0.259 /1M; completion $0.38 → $0.80 /1M</summary>
+  </entry>
+  <entry>
+    <id>tag:openrouterlist.jvrck.com,2026-12-05:decrease:deepseek/deepseek-v4-pro</id>
+    <title>DeepSeek: DeepSeek V4 Pro 0423: prompt $0.70656 → $0.42264 /1M; completion $1.5428 → $1.5356 /1M</title>
+    <updated>2026-12-05T00:00:09Z</updated>
+    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=deepseek%2Fdeepseek-v4-pro"/>
+    <summary>decrease: prompt $0.70656 → $0.42264 /1M; completion $1.5428 → $1.5356 /1M</summary>
+  </entry>
+  <entry>
+    <id>tag:openrouterlist.jvrck.com,2026-12-05:decrease:gryphe/mythomax-l2-13b</id>
+    <title>MythoMax 13B: prompt $0.30 → $0.08 /1M; completion $0.50 → $0.11 /1M</title>
+    <updated>2026-12-05T00:00:08Z</updated>
+    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=gryphe%2Fmythomax-l2-13b"/>
+    <summary>decrease: prompt $0.30 → $0.08 /1M; completion $0.50 → $0.11 /1M</summary>
+  </entry>
+  <entry>
+    <id>tag:openrouterlist.jvrck.com,2026-12-05:increase:minimax/minimax-m3.1-flash</id>
+    <title>MiniMax: MiniMax M3.1 Flash: prompt $0.075 → $0.15 /1M; completion $0.30 → $0.60 /1M</title>
+    <updated>2026-12-05T00:00:07Z</updated>
+    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=minimax%2Fminimax-m3.1-flash"/>
+    <summary>increase: prompt $0.075 → $0.15 /1M; completion $0.30 → $0.60 /1M</summary>
+  </entry>
+  <entry>
+    <id>tag:openrouterlist.jvrck.com,2026-12-05:increase:moonshotai/kimi-k2.6</id>
+    <title>MoonshotAI: Kimi K2.6: prompt $0.65 → $0.95 /1M; completion $3.41 → $4.00 /1M</title>
+    <updated>2026-12-05T00:00:06Z</updated>
+    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=moonshotai%2Fkimi-k2.6"/>
+    <summary>increase: prompt $0.65 → $0.95 /1M; completion $3.41 → $4.00 /1M</summary>
+  </entry>
+  <entry>
+    <id>tag:openrouterlist.jvrck.com,2026-12-05:increase:openai/gpt-oss-120b</id>
+    <title>OpenAI: gpt-oss-120b: prompt $0.03 → $0.09 /1M; completion $0.187 → $0.36 /1M</title>
+    <updated>2026-12-05T00:00:05Z</updated>
+    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=openai%2Fgpt-oss-120b"/>
+    <summary>increase: prompt $0.03 → $0.09 /1M; completion $0.187 → $0.36 /1M</summary>
+  </entry>
+  <entry>
+    <id>tag:openrouterlist.jvrck.com,2026-12-05:decrease:qwen/qwen3.6-35b-a3b</id>
+    <title>Qwen: Qwen3.6 35B A3B: prompt $0.117 → $0.114 /1M; completion $0.875 → $0.856 /1M</title>
+    <updated>2026-12-05T00:00:04Z</updated>
+    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=qwen%2Fqwen3.6-35b-a3b"/>
+    <summary>decrease: prompt $0.117 → $0.114 /1M; completion $0.875 → $0.856 /1M</summary>
+  </entry>
+  <entry>
+    <id>tag:openrouterlist.jvrck.com,2026-12-05:new_model:stealth/tinsel-alpha</id>
+    <title>Tinsel Alpha: new model</title>
+    <updated>2026-12-05T00:00:03Z</updated>
+    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=stealth%2Ftinsel-alpha"/>
+    <summary>Tinsel Alpha: new model</summary>
+  </entry>
+  <entry>
+    <id>tag:openrouterlist.jvrck.com,2026-12-05:increase:tencent/hy3</id>
+    <title>Tencent: Hy3: prompt $0.0825 → $0.132 /1M; completion $0.33 → $0.528 /1M</title>
+    <updated>2026-12-05T00:00:02Z</updated>
+    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=tencent%2Fhy3"/>
+    <summary>increase: prompt $0.0825 → $0.132 /1M; completion $0.33 → $0.528 /1M</summary>
+  </entry>
+  <entry>
+    <id>tag:openrouterlist.jvrck.com,2026-12-05:increase:tencent/hy4</id>
+    <title>Tencent: Hy4: prompt $0.417 → $0.834 /1M; completion $1.2505 → $2.501 /1M</title>
+    <updated>2026-12-05T00:00:01Z</updated>
+    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=tencent%2Fhy4"/>
+    <summary>increase: prompt $0.417 → $0.834 /1M; completion $1.2505 → $2.501 /1M</summary>
+  </entry>
+  <entry>
+    <id>tag:openrouterlist.jvrck.com,2026-12-05:increase:tencent/hy4-preview</id>
+    <title>Tencent: Hy4 preview: prompt $0.7506 → $0.834 /1M; completion $2.2509 → $2.501 /1M</title>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=tencent%2Fhy4-preview"/>
+    <summary>increase: prompt $0.7506 → $0.834 /1M; completion $2.2509 → $2.501 /1M</summary>
+  </entry>
+  <entry>
     <id>tag:openrouterlist.jvrck.com,2026-12-04:increase:amazon/nova-2-lite-v1</id>
     <title>Amazon: Nova 2 Lite: prompt $0.30 → $0.33 /1M; completion $2.50 → $2.75 /1M</title>
-    <updated>2026-12-04T00:00:21Z</updated>
+    <updated>2026-12-04T00:00:24Z</updated>
     <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=amazon%2Fnova-2-lite-v1"/>
     <summary>increase: prompt $0.30 → $0.33 /1M; completion $2.50 → $2.75 /1M</summary>
   </entry>
   <entry>
+    <id>tag:openrouterlist.jvrck.com,2026-12-04:removed_model:anthracite-org/magnum-v4-72b</id>
+    <title>Magnum v4 72B: removed model</title>
+    <updated>2026-12-04T00:00:23Z</updated>
+    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=anthracite-org%2Fmagnum-v4-72b"/>
+    <summary>Magnum v4 72B: removed model</summary>
+  </entry>
+  <entry>
     <id>tag:openrouterlist.jvrck.com,2026-12-04:new_model:anthropic/claude-mythos-5</id>
     <title>Anthropic: Claude Mythos 5: new model</title>
-    <updated>2026-12-04T00:00:20Z</updated>
+    <updated>2026-12-04T00:00:22Z</updated>
     <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=anthropic%2Fclaude-mythos-5"/>
     <summary>Anthropic: Claude Mythos 5: new model</summary>
   </entry>
   <entry>
     <id>tag:openrouterlist.jvrck.com,2026-12-04:new_model:anthropic/claude-mythos-5.1</id>
     <title>Anthropic: Claude Mythos 5.1: new model</title>
-    <updated>2026-12-04T00:00:19Z</updated>
+    <updated>2026-12-04T00:00:21Z</updated>
     <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=anthropic%2Fclaude-mythos-5.1"/>
     <summary>Anthropic: Claude Mythos 5.1: new model</summary>
   </entry>
   <entry>
     <id>tag:openrouterlist.jvrck.com,2026-12-04:new_model:anthropic/claude-mythos-5.2</id>
     <title>Anthropic: Claude Mythos 5.2: new model</title>
-    <updated>2026-12-04T00:00:18Z</updated>
+    <updated>2026-12-04T00:00:20Z</updated>
     <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=anthropic%2Fclaude-mythos-5.2"/>
     <summary>Anthropic: Claude Mythos 5.2: new model</summary>
   </entry>
   <entry>
     <id>tag:openrouterlist.jvrck.com,2026-12-04:decrease:deepseek/deepseek-v4-pro</id>
     <title>DeepSeek: DeepSeek V4 Pro 0423: prompt $0.82655 → $0.70656 /1M; completion $1.544 → $1.5428 /1M</title>
-    <updated>2026-12-04T00:00:17Z</updated>
+    <updated>2026-12-04T00:00:19Z</updated>
     <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=deepseek%2Fdeepseek-v4-pro"/>
     <summary>decrease: prompt $0.82655 → $0.70656 /1M; completion $1.544 → $1.5428 /1M</summary>
   </entry>
   <entry>
     <id>tag:openrouterlist.jvrck.com,2026-12-04:decrease:deepseek/deepseek-v4-pro-0813</id>
     <title>DeepSeek: DeepSeek V4 Pro 0813: prompt $0.1485 → $0.1307 /1M</title>
-    <updated>2026-12-04T00:00:16Z</updated>
+    <updated>2026-12-04T00:00:18Z</updated>
     <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=deepseek%2Fdeepseek-v4-pro-0813"/>
     <summary>decrease: prompt $0.1485 → $0.1307 /1M</summary>
   </entry>
   <entry>
     <id>tag:openrouterlist.jvrck.com,2026-12-04:decrease:google/gemma-4-26b-a4b-it</id>
     <title>Google: Gemma 4 26B A4B : prompt $0.09 → $0.0675 /1M; completion $0.30 → $0.225 /1M</title>
-    <updated>2026-12-04T00:00:15Z</updated>
+    <updated>2026-12-04T00:00:17Z</updated>
     <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=google%2Fgemma-4-26b-a4b-it"/>
     <summary>decrease: prompt $0.09 → $0.0675 /1M; completion $0.30 → $0.225 /1M</summary>
   </entry>
   <entry>
     <id>tag:openrouterlist.jvrck.com,2026-12-04:increase:inclusionai/ling-3.1-flash</id>
     <title>inclusionAI: Ling 3.1 Flash: prompt $0.075 → $0.30 /1M; completion $0.225 → $0.90 /1M</title>
-    <updated>2026-12-04T00:00:14Z</updated>
+    <updated>2026-12-04T00:00:16Z</updated>
     <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=inclusionai%2Fling-3.1-flash"/>
     <summary>increase: prompt $0.075 → $0.30 /1M; completion $0.225 → $0.90 /1M</summary>
   </entry>
   <entry>
+    <id>tag:openrouterlist.jvrck.com,2026-12-04:removed_model:mancer/weaver</id>
+    <title>Mancer: Weaver (alpha): removed model</title>
+    <updated>2026-12-04T00:00:15Z</updated>
+    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=mancer%2Fweaver"/>
+    <summary>Mancer: Weaver (alpha): removed model</summary>
+  </entry>
+  <entry>
     <id>tag:openrouterlist.jvrck.com,2026-12-04:increase:meta/muse-glimmer-30b</id>
     <title>Meta: Muse Glimmer 30B: prompt $0.25 → $0.30 /1M; completion $1.10 → $1.20 /1M</title>
-    <updated>2026-12-04T00:00:13Z</updated>
+    <updated>2026-12-04T00:00:14Z</updated>
     <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=meta%2Fmuse-glimmer-30b"/>
     <summary>increase: prompt $0.25 → $0.30 /1M; completion $1.10 → $1.20 /1M</summary>
   </entry>
   <entry>
     <id>tag:openrouterlist.jvrck.com,2026-12-04:decrease:minimax/minimax-m3.1-flash</id>
     <title>MiniMax: MiniMax M3.1 Flash: prompt $0.15 → $0.075 /1M; completion $0.60 → $0.30 /1M</title>
-    <updated>2026-12-04T00:00:12Z</updated>
+    <updated>2026-12-04T00:00:13Z</updated>
     <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=minimax%2Fminimax-m3.1-flash"/>
     <summary>decrease: prompt $0.15 → $0.075 /1M; completion $0.60 → $0.30 /1M</summary>
   </entry>
   <entry>
     <id>tag:openrouterlist.jvrck.com,2026-12-04:new_model:minimax/minimax-m4</id>
     <title>MiniMax: MiniMax M4: new model</title>
-    <updated>2026-12-04T00:00:11Z</updated>
+    <updated>2026-12-04T00:00:12Z</updated>
     <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=minimax%2Fminimax-m4"/>
     <summary>MiniMax: MiniMax M4: new model</summary>
   </entry>
   <entry>
     <id>tag:openrouterlist.jvrck.com,2026-12-04:decrease:moonshotai/kimi-k3</id>
     <title>MoonshotAI: Kimi K3: completion $16.00 → $15.90 /1M</title>
-    <updated>2026-12-04T00:00:10Z</updated>
+    <updated>2026-12-04T00:00:11Z</updated>
     <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=moonshotai%2Fkimi-k3"/>
     <summary>decrease: completion $16.00 → $15.90 /1M</summary>
   </entry>
   <entry>
     <id>tag:openrouterlist.jvrck.com,2026-12-04:new_model:openai/gpt-5.6-cyber</id>
     <title>OpenAI: GPT-5.6 Cyber: new model</title>
-    <updated>2026-12-04T00:00:09Z</updated>
+    <updated>2026-12-04T00:00:10Z</updated>
     <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=openai%2Fgpt-5.6-cyber"/>
     <summary>OpenAI: GPT-5.6 Cyber: new model</summary>
   </entry>
   <entry>
     <id>tag:openrouterlist.jvrck.com,2026-12-04:increase:qwen/qwen3.6-35b-a3b</id>
     <title>Qwen: Qwen3.6 35B A3B: prompt $0.114 → $0.117 /1M; completion $0.856 → $0.875 /1M</title>
-    <updated>2026-12-04T00:00:08Z</updated>
+    <updated>2026-12-04T00:00:09Z</updated>
     <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=qwen%2Fqwen3.6-35b-a3b"/>
     <summary>increase: prompt $0.114 → $0.117 /1M; completion $0.856 → $0.875 /1M</summary>
   </entry>
   <entry>
     <id>tag:openrouterlist.jvrck.com,2026-12-04:new_model:qwen/qwen4-35b-a3b</id>
     <title>Qwen: Qwen4 35B A3B: new model</title>
-    <updated>2026-12-04T00:00:07Z</updated>
+    <updated>2026-12-04T00:00:08Z</updated>
     <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=qwen%2Fqwen4-35b-a3b"/>
     <summary>Qwen: Qwen4 35B A3B: new model</summary>
   </entry>
   <entry>
     <id>tag:openrouterlist.jvrck.com,2026-12-04:increase:ricursiveai/ripple-65b-preview</id>
     <title>Ricursive: Ripple 65B Preview: prompt $0.10 → $0.20 /1M; completion $0.30 → $0.60 /1M</title>
-    <updated>2026-12-04T00:00:06Z</updated>
+    <updated>2026-12-04T00:00:07Z</updated>
     <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=ricursiveai%2Fripple-65b-preview"/>
     <summary>increase: prompt $0.10 → $0.20 /1M; completion $0.30 → $0.60 /1M</summary>
   </entry>
   <entry>
     <id>tag:openrouterlist.jvrck.com,2026-12-04:increase:sakana/sakana-namazu</id>
     <title>Sakana: Sakana Namazu: prompt $0.95 → $1.90 /1M; completion $4.00 → $6.00 /1M</title>
-    <updated>2026-12-04T00:00:05Z</updated>
+    <updated>2026-12-04T00:00:06Z</updated>
     <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=sakana%2Fsakana-namazu"/>
     <summary>increase: prompt $0.95 → $1.90 /1M; completion $4.00 → $6.00 /1M</summary>
   </entry>
   <entry>
     <id>tag:openrouterlist.jvrck.com,2026-12-04:decrease:tencent/hy3</id>
     <title>Tencent: Hy3: prompt $0.132 → $0.0825 /1M; completion $0.528 → $0.33 /1M</title>
-    <updated>2026-12-04T00:00:04Z</updated>
+    <updated>2026-12-04T00:00:05Z</updated>
     <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=tencent%2Fhy3"/>
     <summary>decrease: prompt $0.132 → $0.0825 /1M; completion $0.528 → $0.33 /1M</summary>
   </entry>
   <entry>
     <id>tag:openrouterlist.jvrck.com,2026-12-04:decrease:tencent/hy4-preview</id>
     <title>Tencent: Hy4 preview: prompt $0.834 → $0.7506 /1M; completion $2.501 → $2.2509 /1M</title>
-    <updated>2026-12-04T00:00:03Z</updated>
+    <updated>2026-12-04T00:00:04Z</updated>
     <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=tencent%2Fhy4-preview"/>
     <summary>decrease: prompt $0.834 → $0.7506 /1M; completion $2.501 → $2.2509 /1M</summary>
+  </entry>
+  <entry>
+    <id>tag:openrouterlist.jvrck.com,2026-12-04:removed_model:undi95/remm-slerp-l2-13b</id>
+    <title>ReMM SLERP 13B: removed model</title>
+    <updated>2026-12-04T00:00:03Z</updated>
+    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=undi95%2Fremm-slerp-l2-13b"/>
+    <summary>ReMM SLERP 13B: removed model</summary>
   </entry>
   <entry>
     <id>tag:openrouterlist.jvrck.com,2026-12-04:decrease:~deepseek/deepseek-pro-latest</id>
@@ -258,103 +356,5 @@
     <updated>2026-12-03T00:00:04Z</updated>
     <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=z-ai%2Fglm-5.3-flash%3Atee"/>
     <summary>Z.ai: GLM 5.3 Flash (TEE): new model</summary>
-  </entry>
-  <entry>
-    <id>tag:openrouterlist.jvrck.com,2026-12-03:new_model:~deepseek/deepseek-flash-latest:tee</id>
-    <title>DeepSeek: DeepSeek Flash Latest (TEE): new model</title>
-    <updated>2026-12-03T00:00:03Z</updated>
-    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=~deepseek%2Fdeepseek-flash-latest%3Atee"/>
-    <summary>DeepSeek: DeepSeek Flash Latest (TEE): new model</summary>
-  </entry>
-  <entry>
-    <id>tag:openrouterlist.jvrck.com,2026-12-03:new_model:~recursive/flint-latest:free</id>
-    <title>Recursive: Flint Latest (free): new model</title>
-    <updated>2026-12-03T00:00:02Z</updated>
-    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=~recursive%2Fflint-latest%3Afree"/>
-    <summary>Recursive: Flint Latest (free): new model</summary>
-  </entry>
-  <entry>
-    <id>tag:openrouterlist.jvrck.com,2026-12-03:new_model:~z-ai/glm-flash-latest:tee</id>
-    <title>Z.ai: GLM Flash Latest (TEE): new model</title>
-    <updated>2026-12-03T00:00:01Z</updated>
-    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=~z-ai%2Fglm-flash-latest%3Atee"/>
-    <summary>Z.ai: GLM Flash Latest (TEE): new model</summary>
-  </entry>
-  <entry>
-    <id>tag:openrouterlist.jvrck.com,2026-12-03:decrease:~z-ai/glm-latest</id>
-    <title>Z.ai: GLM Latest: prompt $1.20 → $0.70 /1M; completion $4.00 → $2.20 /1M</title>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=~z-ai%2Fglm-latest"/>
-    <summary>decrease: prompt $1.20 → $0.70 /1M; completion $4.00 → $2.20 /1M</summary>
-  </entry>
-  <entry>
-    <id>tag:openrouterlist.jvrck.com,2026-12-02:new_model:amazon/ergo-1.0</id>
-    <title>Amazon Ergo: new model</title>
-    <updated>2026-12-02T00:00:19Z</updated>
-    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=amazon%2Fergo-1.0"/>
-    <summary>Amazon Ergo: new model</summary>
-  </entry>
-  <entry>
-    <id>tag:openrouterlist.jvrck.com,2026-12-02:decrease:deepseek/deepseek-v4-pro</id>
-    <title>DeepSeek: DeepSeek V4 Pro 0423: prompt $0.83669 → $0.66262 /1M; completion $1.5369 → $1.5663 /1M</title>
-    <updated>2026-12-02T00:00:18Z</updated>
-    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=deepseek%2Fdeepseek-v4-pro"/>
-    <summary>decrease: prompt $0.83669 → $0.66262 /1M; completion $1.5369 → $1.5663 /1M</summary>
-  </entry>
-  <entry>
-    <id>tag:openrouterlist.jvrck.com,2026-12-02:increase:deepseek/deepseek-v4-pro-0813</id>
-    <title>DeepSeek: DeepSeek V4 Pro 0813: prompt $0.111 → $0.275 /1M</title>
-    <updated>2026-12-02T00:00:17Z</updated>
-    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=deepseek%2Fdeepseek-v4-pro-0813"/>
-    <summary>increase: prompt $0.111 → $0.275 /1M</summary>
-  </entry>
-  <entry>
-    <id>tag:openrouterlist.jvrck.com,2026-12-02:decrease:deepseek/deepseek-v4.1-flash</id>
-    <title>DeepSeek: DeepSeek V4.1 Flash: completion $0.567 → $0.48 /1M</title>
-    <updated>2026-12-02T00:00:16Z</updated>
-    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=deepseek%2Fdeepseek-v4.1-flash"/>
-    <summary>decrease: completion $0.567 → $0.48 /1M</summary>
-  </entry>
-  <entry>
-    <id>tag:openrouterlist.jvrck.com,2026-12-02:decrease:google/gemma-4-26b-a4b-it</id>
-    <title>Google: Gemma 4 26B A4B : prompt $0.09 → $0.0765 /1M; completion $0.30 → $0.255 /1M</title>
-    <updated>2026-12-02T00:00:15Z</updated>
-    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=google%2Fgemma-4-26b-a4b-it"/>
-    <summary>decrease: prompt $0.09 → $0.0765 /1M; completion $0.30 → $0.255 /1M</summary>
-  </entry>
-  <entry>
-    <id>tag:openrouterlist.jvrck.com,2026-12-02:decrease:meta/muse-glimmer-30b</id>
-    <title>Meta: Muse Glimmer 30B: prompt $0.30 → $0.25 /1M; completion $1.20 → $1.10 /1M</title>
-    <updated>2026-12-02T00:00:14Z</updated>
-    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=meta%2Fmuse-glimmer-30b"/>
-    <summary>decrease: prompt $0.30 → $0.25 /1M; completion $1.20 → $1.10 /1M</summary>
-  </entry>
-  <entry>
-    <id>tag:openrouterlist.jvrck.com,2026-12-02:removed_model:moonshotai/kimi-k2-0905</id>
-    <title>MoonshotAI: Kimi K2 0905: removed model</title>
-    <updated>2026-12-02T00:00:13Z</updated>
-    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=moonshotai%2Fkimi-k2-0905"/>
-    <summary>MoonshotAI: Kimi K2 0905: removed model</summary>
-  </entry>
-  <entry>
-    <id>tag:openrouterlist.jvrck.com,2026-12-02:decrease:nvidia/nemotron-3.5-lightning</id>
-    <title>NVIDIA: Nemotron 3.5 Lightning: prompt $0.07 → $0.05 /1M; completion $0.20 → $0.16 /1M</title>
-    <updated>2026-12-02T00:00:12Z</updated>
-    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=nvidia%2Fnemotron-3.5-lightning"/>
-    <summary>decrease: prompt $0.07 → $0.05 /1M; completion $0.20 → $0.16 /1M</summary>
-  </entry>
-  <entry>
-    <id>tag:openrouterlist.jvrck.com,2026-12-02:decrease:openai/gpt-oss-120b</id>
-    <title>OpenAI: gpt-oss-120b: prompt $0.05 → $0.03 /1M; completion $0.25 → $0.187 /1M</title>
-    <updated>2026-12-02T00:00:11Z</updated>
-    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=openai%2Fgpt-oss-120b"/>
-    <summary>decrease: prompt $0.05 → $0.03 /1M; completion $0.25 → $0.187 /1M</summary>
-  </entry>
-  <entry>
-    <id>tag:openrouterlist.jvrck.com,2026-12-02:increase:qwen/qwen3.6-35b-a3b</id>
-    <title>Qwen: Qwen3.6 35B A3B: prompt $0.10 → $0.117 /1M; completion $0.89 → $0.875 /1M</title>
-    <updated>2026-12-02T00:00:10Z</updated>
-    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=qwen%2Fqwen3.6-35b-a3b"/>
-    <summary>increase: prompt $0.10 → $0.117 /1M; completion $0.89 → $0.875 /1M</summary>
   </entry>
 </feed>
