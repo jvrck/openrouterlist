@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-05T06:51:48Z",
+  "updated": "2026-12-05T20:15:41Z",
   "source": "https://openrouter.ai/api/v1/models",
-  "count": 472,
+  "count": 464,
   "models": [
     {
       "id": "aion-labs/aion-2.0",
@@ -1602,8 +1602,8 @@
       "id": "deepseek/deepseek-v3.2",
       "name": "DeepSeek: DeepSeek V3.2",
       "url": "https://openrouterlist.jvrck.com/m/deepseek/deepseek-v3.2/",
-      "prompt_per_1m": 0.259,
-      "completion_per_1m": 0.8,
+      "prompt_per_1m": 0.28,
+      "completion_per_1m": 0.42,
       "pricing": "fixed",
       "context_length": 163840,
       "capabilities": {
@@ -1747,8 +1747,8 @@
       "id": "deepseek/deepseek-v4-pro",
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "url": "https://openrouterlist.jvrck.com/m/deepseek/deepseek-v4-pro/",
-      "prompt_per_1m": 0.42264,
-      "completion_per_1m": 1.5356,
+      "prompt_per_1m": 0.89,
+      "completion_per_1m": 1.5069,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -4099,8 +4099,8 @@
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax: MiniMax M3.1 Flash",
       "url": "https://openrouterlist.jvrck.com/m/minimax/minimax-m3.1-flash/",
-      "prompt_per_1m": 0.15,
-      "completion_per_1m": 0.6,
+      "prompt_per_1m": 0.075,
+      "completion_per_1m": 0.3,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -4224,31 +4224,6 @@
       "expiration_date": null
     },
     {
-      "id": "mistralai/devstral-2512",
-      "name": "Mistral: Devstral 2 2512",
-      "url": "https://openrouterlist.jvrck.com/m/mistralai/devstral-2512/",
-      "prompt_per_1m": 0.4,
-      "completion_per_1m": 2,
-      "pricing": "fixed",
-      "context_length": 262144,
-      "capabilities": {
-        "tool_calling": true,
-        "structured_outputs": true,
-        "reasoning": false,
-        "response_format": true,
-        "web_search": false
-      },
-      "input_modalities": [
-        "text",
-        "file"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "created": "2025-12-09T13:03:39Z",
-      "expiration_date": null
-    },
-    {
       "id": "mistralai/ministral-14b-2512",
       "name": "Mistral: Ministral 3 14B 2512",
       "url": "https://openrouterlist.jvrck.com/m/mistralai/ministral-14b-2512/",
@@ -4346,56 +4321,6 @@
         "text"
       ],
       "created": "2025-12-02T13:20:54Z",
-      "expiration_date": null
-    },
-    {
-      "id": "mistralai/mistral-large",
-      "name": "Mistral Large",
-      "url": "https://openrouterlist.jvrck.com/m/mistralai/mistral-large/",
-      "prompt_per_1m": 2,
-      "completion_per_1m": 6,
-      "pricing": "fixed",
-      "context_length": 128000,
-      "capabilities": {
-        "tool_calling": true,
-        "structured_outputs": true,
-        "reasoning": false,
-        "response_format": true,
-        "web_search": false
-      },
-      "input_modalities": [
-        "text",
-        "file"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "created": "2024-02-26T00:00:00Z",
-      "expiration_date": null
-    },
-    {
-      "id": "mistralai/mistral-large-2407",
-      "name": "Mistral Large 2407",
-      "url": "https://openrouterlist.jvrck.com/m/mistralai/mistral-large-2407/",
-      "prompt_per_1m": 2,
-      "completion_per_1m": 6,
-      "pricing": "fixed",
-      "context_length": 131072,
-      "capabilities": {
-        "tool_calling": true,
-        "structured_outputs": true,
-        "reasoning": false,
-        "response_format": true,
-        "web_search": false
-      },
-      "input_modalities": [
-        "text",
-        "file"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "created": "2024-11-19T01:06:55Z",
       "expiration_date": null
     },
     {
@@ -4552,31 +4477,6 @@
       "expiration_date": null
     },
     {
-      "id": "mistralai/mistral-saba",
-      "name": "Mistral: Saba",
-      "url": "https://openrouterlist.jvrck.com/m/mistralai/mistral-saba/",
-      "prompt_per_1m": 0.2,
-      "completion_per_1m": 0.6,
-      "pricing": "fixed",
-      "context_length": 32768,
-      "capabilities": {
-        "tool_calling": true,
-        "structured_outputs": true,
-        "reasoning": false,
-        "response_format": true,
-        "web_search": false
-      },
-      "input_modalities": [
-        "text",
-        "file"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "created": "2025-02-17T14:40:39Z",
-      "expiration_date": null
-    },
-    {
       "id": "mistralai/mistral-small-24b-instruct-2501",
       "name": "Mistral: Mistral Small 3",
       "url": "https://openrouterlist.jvrck.com/m/mistralai/mistral-small-24b-instruct-2501/",
@@ -4698,31 +4598,6 @@
         "text"
       ],
       "created": "2025-06-20T18:10:16Z",
-      "expiration_date": null
-    },
-    {
-      "id": "mistralai/mixtral-8x22b-instruct",
-      "name": "Mistral: Mixtral 8x22B Instruct",
-      "url": "https://openrouterlist.jvrck.com/m/mistralai/mixtral-8x22b-instruct/",
-      "prompt_per_1m": 2,
-      "completion_per_1m": 6,
-      "pricing": "fixed",
-      "context_length": 65536,
-      "capabilities": {
-        "tool_calling": true,
-        "structured_outputs": true,
-        "reasoning": false,
-        "response_format": true,
-        "web_search": false
-      },
-      "input_modalities": [
-        "text",
-        "file"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "created": "2024-04-17T00:00:00Z",
       "expiration_date": null
     },
     {
@@ -5344,78 +5219,6 @@
         "text"
       ],
       "created": "2026-09-21T21:25:47Z",
-      "expiration_date": null
-    },
-    {
-      "id": "openai/gpt-3.5-turbo-0613",
-      "name": "OpenAI: GPT-3.5 Turbo (older v0613)",
-      "url": "https://openrouterlist.jvrck.com/m/openai/gpt-3.5-turbo-0613/",
-      "prompt_per_1m": 1,
-      "completion_per_1m": 2,
-      "pricing": "fixed",
-      "context_length": 4095,
-      "capabilities": {
-        "tool_calling": true,
-        "structured_outputs": true,
-        "reasoning": false,
-        "response_format": true,
-        "web_search": false
-      },
-      "input_modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "created": "2024-01-25T00:00:00Z",
-      "expiration_date": null
-    },
-    {
-      "id": "openai/gpt-3.5-turbo-16k",
-      "name": "OpenAI: GPT-3.5 Turbo 16k",
-      "url": "https://openrouterlist.jvrck.com/m/openai/gpt-3.5-turbo-16k/",
-      "prompt_per_1m": 3,
-      "completion_per_1m": 4,
-      "pricing": "fixed",
-      "context_length": 16385,
-      "capabilities": {
-        "tool_calling": true,
-        "structured_outputs": true,
-        "reasoning": false,
-        "response_format": true,
-        "web_search": false
-      },
-      "input_modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "created": "2023-08-28T00:00:00Z",
-      "expiration_date": null
-    },
-    {
-      "id": "openai/gpt-4",
-      "name": "OpenAI: GPT-4",
-      "url": "https://openrouterlist.jvrck.com/m/openai/gpt-4/",
-      "prompt_per_1m": 30,
-      "completion_per_1m": 60,
-      "pricing": "fixed",
-      "context_length": 8191,
-      "capabilities": {
-        "tool_calling": true,
-        "structured_outputs": false,
-        "reasoning": false,
-        "response_format": true,
-        "web_search": false
-      },
-      "input_modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "created": "2023-05-28T00:00:00Z",
       "expiration_date": null
     },
     {
@@ -7833,8 +7636,8 @@
       "id": "openai/gpt-oss-20b",
       "name": "OpenAI: gpt-oss-20b",
       "url": "https://openrouterlist.jvrck.com/m/openai/gpt-oss-20b/",
-      "prompt_per_1m": 0.17,
-      "completion_per_1m": 0.36,
+      "prompt_per_1m": 0.03,
+      "completion_per_1m": 0.13,
       "pricing": "fixed",
       "context_length": 131072,
       "capabilities": {
@@ -9090,8 +8893,8 @@
       "id": "qwen/qwen3.6-35b-a3b",
       "name": "Qwen: Qwen3.6 35B A3B",
       "url": "https://openrouterlist.jvrck.com/m/qwen/qwen3.6-35b-a3b/",
-      "prompt_per_1m": 0.114,
-      "completion_per_1m": 0.856,
+      "prompt_per_1m": 0.101,
+      "completion_per_1m": 0.755,
       "pricing": "fixed",
       "context_length": 262144,
       "capabilities": {
@@ -10077,8 +9880,8 @@
       "id": "tencent/hy3",
       "name": "Tencent: Hy3",
       "url": "https://openrouterlist.jvrck.com/m/tencent/hy3/",
-      "prompt_per_1m": 0.132,
-      "completion_per_1m": 0.528,
+      "prompt_per_1m": 0.0825,
+      "completion_per_1m": 0.33,
       "pricing": "fixed",
       "context_length": 262144,
       "capabilities": {
@@ -10101,8 +9904,8 @@
       "id": "tencent/hy4",
       "name": "Tencent: Hy4",
       "url": "https://openrouterlist.jvrck.com/m/tencent/hy4/",
-      "prompt_per_1m": 0.834,
-      "completion_per_1m": 2.501,
+      "prompt_per_1m": 0.417,
+      "completion_per_1m": 1.2505,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -10151,8 +9954,8 @@
       "id": "tencent/hy4-preview",
       "name": "Tencent: Hy4 preview",
       "url": "https://openrouterlist.jvrck.com/m/tencent/hy4-preview/",
-      "prompt_per_1m": 0.834,
-      "completion_per_1m": 2.501,
+      "prompt_per_1m": 0.7506,
+      "completion_per_1m": 2.2509,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
