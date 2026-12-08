@@ -3,51 +3,79 @@
   <title>OpenRouterList price changes</title>
   <subtitle>Recent OpenRouter model pricing, additions, and removals</subtitle>
   <id>tag:openrouterlist.jvrck.com,2026:feed</id>
-  <updated>2026-12-08T00:00:13Z</updated>
+  <updated>2026-12-08T00:00:17Z</updated>
   <author><name>OpenRouterList</name></author>
   <link rel="self" href="https://openrouterlist.jvrck.com/feed.xml"/>
   <link rel="alternate" href="https://openrouterlist.jvrck.com/"/>
   <entry>
-    <id>tag:openrouterlist.jvrck.com,2026-12-08:decrease:google/gemma-3-4b-it</id>
-    <title>Google: Gemma 3 4B: prompt $0.05 → $0.04 /1M; completion $0.10 → $0.05 /1M</title>
-    <updated>2026-12-08T00:00:13Z</updated>
-    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=google%2Fgemma-3-4b-it"/>
-    <summary>decrease: prompt $0.05 → $0.04 /1M; completion $0.10 → $0.05 /1M</summary>
+    <id>tag:openrouterlist.jvrck.com,2026-12-08:removed_model:amazon/nova-premier-v1</id>
+    <title>Amazon: Nova Premier 1.0: removed model</title>
+    <updated>2026-12-08T00:00:17Z</updated>
+    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=amazon%2Fnova-premier-v1"/>
+    <summary>Amazon: Nova Premier 1.0: removed model</summary>
+  </entry>
+  <entry>
+    <id>tag:openrouterlist.jvrck.com,2026-12-08:new_model:google/gemini-3.1-flash-lite-image:batch</id>
+    <title>Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image) (batch): new model</title>
+    <updated>2026-12-08T00:00:16Z</updated>
+    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=google%2Fgemini-3.1-flash-lite-image%3Abatch"/>
+    <summary>Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image) (batch): new model</summary>
+  </entry>
+  <entry>
+    <id>tag:openrouterlist.jvrck.com,2026-12-08:new_model:google/gemini-nano-banana-2.1:batch</id>
+    <title>Google: Nano Banana 2.1 (batch): new model</title>
+    <updated>2026-12-08T00:00:15Z</updated>
+    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=google%2Fgemini-nano-banana-2.1%3Abatch"/>
+    <summary>Google: Nano Banana 2.1 (batch): new model</summary>
   </entry>
   <entry>
     <id>tag:openrouterlist.jvrck.com,2026-12-08:decrease:google/gemma-4-26b-a4b-it</id>
     <title>Google: Gemma 4 26B A4B : prompt $0.09 → $0.04455 /1M; completion $0.30 → $0.16335 /1M</title>
-    <updated>2026-12-08T00:00:12Z</updated>
+    <updated>2026-12-08T00:00:14Z</updated>
     <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=google%2Fgemma-4-26b-a4b-it"/>
     <summary>decrease: prompt $0.09 → $0.04455 /1M; completion $0.30 → $0.16335 /1M</summary>
   </entry>
   <entry>
     <id>tag:openrouterlist.jvrck.com,2026-12-08:new_model:google/gemma-4-26b-a4b-it:tee</id>
     <title>Google: Gemma 4 26B A4B  (TEE): new model</title>
-    <updated>2026-12-08T00:00:11Z</updated>
+    <updated>2026-12-08T00:00:13Z</updated>
     <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=google%2Fgemma-4-26b-a4b-it%3Atee"/>
     <summary>Google: Gemma 4 26B A4B  (TEE): new model</summary>
   </entry>
   <entry>
     <id>tag:openrouterlist.jvrck.com,2026-12-08:increase:inclusionai/lingsante-3.1-air-vl</id>
     <title>inclusionAI: LingSante 3.1 Air VL: prompt $0.06 → $0.12 /1M; completion $0.18 → $0.36 /1M</title>
-    <updated>2026-12-08T00:00:10Z</updated>
+    <updated>2026-12-08T00:00:12Z</updated>
     <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=inclusionai%2Flingsante-3.1-air-vl"/>
     <summary>increase: prompt $0.06 → $0.12 /1M; completion $0.18 → $0.36 /1M</summary>
   </entry>
   <entry>
     <id>tag:openrouterlist.jvrck.com,2026-12-08:decrease:nvidia/nemotron-3-ultra-550b-a55b</id>
     <title>NVIDIA: Nemotron 3 Ultra: prompt $0.50 → $0.25 /1M; completion $2.15 → $2.00 /1M</title>
-    <updated>2026-12-08T00:00:09Z</updated>
+    <updated>2026-12-08T00:00:11Z</updated>
     <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=nvidia%2Fnemotron-3-ultra-550b-a55b"/>
     <summary>decrease: prompt $0.50 → $0.25 /1M; completion $2.15 → $2.00 /1M</summary>
   </entry>
   <entry>
+    <id>tag:openrouterlist.jvrck.com,2026-12-08:decrease:qwen/qwen3.5-9b</id>
+    <title>Qwen: Qwen3.5-9B: prompt $0.085 → $0.083 /1M; completion $0.125 → $0.122 /1M</title>
+    <updated>2026-12-08T00:00:10Z</updated>
+    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=qwen%2Fqwen3.5-9b"/>
+    <summary>decrease: prompt $0.085 → $0.083 /1M; completion $0.125 → $0.122 /1M</summary>
+  </entry>
+  <entry>
     <id>tag:openrouterlist.jvrck.com,2026-12-08:increase:qwen/qwen3.6-27b</id>
     <title>Qwen: Qwen3.6 27B: completion $2.00 → $2.43 /1M</title>
-    <updated>2026-12-08T00:00:08Z</updated>
+    <updated>2026-12-08T00:00:09Z</updated>
     <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=qwen%2Fqwen3.6-27b"/>
     <summary>increase: completion $2.00 → $2.43 /1M</summary>
+  </entry>
+  <entry>
+    <id>tag:openrouterlist.jvrck.com,2026-12-08:decrease:qwen/qwen3.6-35b-a3b</id>
+    <title>Qwen: Qwen3.6 35B A3B: prompt $0.12 → $0.117 /1M; completion $0.90 → $0.878 /1M</title>
+    <updated>2026-12-08T00:00:08Z</updated>
+    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=qwen%2Fqwen3.6-35b-a3b"/>
+    <summary>decrease: prompt $0.12 → $0.117 /1M; completion $0.90 → $0.878 /1M</summary>
   </entry>
   <entry>
     <id>tag:openrouterlist.jvrck.com,2026-12-08:new_model:qwen/qwen4-35b-a3b:tee</id>
@@ -328,33 +356,5 @@
     <updated>2026-12-04T00:00:24Z</updated>
     <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=amazon%2Fnova-2-lite-v1"/>
     <summary>increase: prompt $0.30 → $0.33 /1M; completion $2.50 → $2.75 /1M</summary>
-  </entry>
-  <entry>
-    <id>tag:openrouterlist.jvrck.com,2026-12-04:removed_model:anthracite-org/magnum-v4-72b</id>
-    <title>Magnum v4 72B: removed model</title>
-    <updated>2026-12-04T00:00:23Z</updated>
-    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=anthracite-org%2Fmagnum-v4-72b"/>
-    <summary>Magnum v4 72B: removed model</summary>
-  </entry>
-  <entry>
-    <id>tag:openrouterlist.jvrck.com,2026-12-04:new_model:anthropic/claude-mythos-5</id>
-    <title>Anthropic: Claude Mythos 5: new model</title>
-    <updated>2026-12-04T00:00:22Z</updated>
-    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=anthropic%2Fclaude-mythos-5"/>
-    <summary>Anthropic: Claude Mythos 5: new model</summary>
-  </entry>
-  <entry>
-    <id>tag:openrouterlist.jvrck.com,2026-12-04:new_model:anthropic/claude-mythos-5.1</id>
-    <title>Anthropic: Claude Mythos 5.1: new model</title>
-    <updated>2026-12-04T00:00:21Z</updated>
-    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=anthropic%2Fclaude-mythos-5.1"/>
-    <summary>Anthropic: Claude Mythos 5.1: new model</summary>
-  </entry>
-  <entry>
-    <id>tag:openrouterlist.jvrck.com,2026-12-04:new_model:anthropic/claude-mythos-5.2</id>
-    <title>Anthropic: Claude Mythos 5.2: new model</title>
-    <updated>2026-12-04T00:00:20Z</updated>
-    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=anthropic%2Fclaude-mythos-5.2"/>
-    <summary>Anthropic: Claude Mythos 5.2: new model</summary>
   </entry>
 </feed>

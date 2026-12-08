@@ -39,7 +39,6 @@
   <url><loc>https://openrouterlist.jvrck.com/m/amazon/nova-2-lite-v1/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/m/amazon/nova-lite-v1/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/m/amazon/nova-micro-v1/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://openrouterlist.jvrck.com/m/amazon/nova-premier-v1/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/m/amazon/nova-pro-v1/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/m/anthropic/claude-fable-5/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/m/anthropic/claude-fable-5-batch/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
@@ -119,6 +118,7 @@
   <url><loc>https://openrouterlist.jvrck.com/m/google/gemini-3.1-flash-lite/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/m/google/gemini-3.1-flash-lite-batch/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/m/google/gemini-3.1-flash-lite-image/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://openrouterlist.jvrck.com/m/google/gemini-3.1-flash-lite-image-batch/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/m/google/gemini-3.1-flash-lite-preview/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/m/google/gemini-3.1-pro-preview/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/m/google/gemini-3.1-pro-preview-batch/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
@@ -142,6 +142,7 @@
   <url><loc>https://openrouterlist.jvrck.com/m/google/gemini-4-neon/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/m/google/gemini-4-neon-batch/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/m/google/gemini-nano-banana-2.1/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://openrouterlist.jvrck.com/m/google/gemini-nano-banana-2.1-batch/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/m/google/gemini-omni-1.1-flash/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/m/google/gemini-omni-1.2-flash/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/m/google/gemma-2-27b-it/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
@@ -542,9 +543,9 @@
   <url><loc>https://openrouterlist.jvrck.com/compare/qwen-qwen3.8-max-prime-vs-tencent-hy4/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/compare/qwen-qwen3.8-max-prime-vs-z-ai-glm-5.3-prime/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/compare/qwen-qwen4-35b-a3b-vs-qwen-qwen4-max/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://openrouterlist.jvrck.com/compare/tencent-hy4-flash-vs-tencent-hy4-preview/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://openrouterlist.jvrck.com/compare/tencent-hy-mt2-1.8b-vs-tencent-hy4/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://openrouterlist.jvrck.com/compare/tencent-hy-mt2-1.8b-vs-tencent-hy4-flash/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/compare/tencent-hy4-vs-tencent-hy4-flash/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://openrouterlist.jvrck.com/compare/tencent-hy4-vs-tencent-hy4-preview/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/compare/tencent-hy4-vs-z-ai-glm-5.3-prime/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/compare/z-ai-glm-5.3-flashx-legal-vs-z-ai-glm-5.3-prime/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/compare/z-ai-glm-5.3-flashx-legal-vs-z-ai-glm-5.4/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
