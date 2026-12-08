@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-08T10:23:56Z",
+  "updated": "2026-12-08T23:25:48Z",
   "source": "https://openrouter.ai/api/v1/models",
-  "count": 471,
+  "count": 476,
   "models": [
     {
       "id": "aion-labs/aion-2.0",
@@ -154,6 +154,30 @@
       "url": "https://openrouterlist.jvrck.com/m/amazon/ergo-1.0/",
       "prompt_per_1m": 1,
       "completion_per_1m": 3,
+      "pricing": "fixed",
+      "context_length": 1048576,
+      "capabilities": {
+        "tool_calling": true,
+        "structured_outputs": true,
+        "reasoning": true,
+        "response_format": true,
+        "web_search": false
+      },
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "created": "2026-12-01T17:50:13Z",
+      "expiration_date": null
+    },
+    {
+      "id": "amazon/ergo-1.0:tee",
+      "name": "Amazon Ergo (TEE)",
+      "url": "https://openrouterlist.jvrck.com/m/amazon/ergo-1.0-tee/",
+      "prompt_per_1m": 0.765,
+      "completion_per_1m": 2.385,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -1649,8 +1673,8 @@
       "id": "deepseek/deepseek-v4-flash-0731",
       "name": "DeepSeek: DeepSeek V4 Flash 0731",
       "url": "https://openrouterlist.jvrck.com/m/deepseek/deepseek-v4-flash-0731/",
-      "prompt_per_1m": 0.06,
-      "completion_per_1m": 0.18,
+      "prompt_per_1m": 0.0458,
+      "completion_per_1m": 0.27,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -1722,8 +1746,8 @@
       "id": "deepseek/deepseek-v4-pro",
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "url": "https://openrouterlist.jvrck.com/m/deepseek/deepseek-v4-pro/",
-      "prompt_per_1m": 0.89,
-      "completion_per_1m": 1.5069,
+      "prompt_per_1m": 0.60347,
+      "completion_per_1m": 1.5169,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -1746,7 +1770,7 @@
       "id": "deepseek/deepseek-v4-pro-0813",
       "name": "DeepSeek: DeepSeek V4 Pro 0813",
       "url": "https://openrouterlist.jvrck.com/m/deepseek/deepseek-v4-pro-0813/",
-      "prompt_per_1m": 0.3,
+      "prompt_per_1m": 0.1259,
       "completion_per_1m": 4.4,
       "pricing": "fixed",
       "context_length": 1048576,
@@ -1770,7 +1794,7 @@
       "id": "deepseek/deepseek-v4.1-flash",
       "name": "DeepSeek: DeepSeek V4.1 Flash",
       "url": "https://openrouterlist.jvrck.com/m/deepseek/deepseek-v4.1-flash/",
-      "prompt_per_1m": 0.0503,
+      "prompt_per_1m": 0.05,
       "completion_per_1m": 0.48,
       "pricing": "fixed",
       "context_length": 1048576,
@@ -2960,6 +2984,32 @@
       "expiration_date": null
     },
     {
+      "id": "google/gemini-nano-banana-3",
+      "name": "Google: Nano Banana 3",
+      "url": "https://openrouterlist.jvrck.com/m/google/gemini-nano-banana-3/",
+      "prompt_per_1m": 1.5,
+      "completion_per_1m": 7.5,
+      "pricing": "fixed",
+      "context_length": 131072,
+      "capabilities": {
+        "tool_calling": true,
+        "structured_outputs": true,
+        "reasoning": true,
+        "response_format": true,
+        "web_search": false
+      },
+      "input_modalities": [
+        "image",
+        "text"
+      ],
+      "output_modalities": [
+        "image",
+        "text"
+      ],
+      "created": "2026-12-08T17:02:46Z",
+      "expiration_date": null
+    },
+    {
       "id": "google/gemini-omni-1.1-flash",
       "name": "Google: Gemini Omni 1.1 Flash",
       "url": "https://openrouterlist.jvrck.com/m/google/gemini-omni-1.1-flash/",
@@ -3091,8 +3141,8 @@
       "id": "google/gemma-3-4b-it",
       "name": "Google: Gemma 3 4B",
       "url": "https://openrouterlist.jvrck.com/m/google/gemma-3-4b-it/",
-      "prompt_per_1m": 0.05,
-      "completion_per_1m": 0.1,
+      "prompt_per_1m": 0.04,
+      "completion_per_1m": 0.05,
       "pricing": "fixed",
       "context_length": 131072,
       "capabilities": {
@@ -3116,8 +3166,8 @@
       "id": "google/gemma-4-26b-a4b-it",
       "name": "Google: Gemma 4 26B A4B ",
       "url": "https://openrouterlist.jvrck.com/m/google/gemma-4-26b-a4b-it/",
-      "prompt_per_1m": 0.04455,
-      "completion_per_1m": 0.16335,
+      "prompt_per_1m": 0.0765,
+      "completion_per_1m": 0.2295,
       "pricing": "fixed",
       "context_length": 262144,
       "capabilities": {
@@ -3168,8 +3218,8 @@
       "id": "google/gemma-4-26b-a4b-it:tee",
       "name": "Google: Gemma 4 26B A4B  (TEE)",
       "url": "https://openrouterlist.jvrck.com/m/google/gemma-4-26b-a4b-it-tee/",
-      "prompt_per_1m": 0.045,
-      "completion_per_1m": 0.165,
+      "prompt_per_1m": 0.0433,
+      "completion_per_1m": 0.159,
       "pricing": "fixed",
       "context_length": 262144,
       "capabilities": {
@@ -3227,6 +3277,32 @@
       "capabilities": {
         "tool_calling": true,
         "structured_outputs": false,
+        "reasoning": true,
+        "response_format": true,
+        "web_search": false
+      },
+      "input_modalities": [
+        "image",
+        "text",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "created": "2026-04-02T16:48:06Z",
+      "expiration_date": null
+    },
+    {
+      "id": "google/gemma-4-31b-it:tee",
+      "name": "Google: Gemma 4 31B (TEE)",
+      "url": "https://openrouterlist.jvrck.com/m/google/gemma-4-31b-it-tee/",
+      "prompt_per_1m": 0.096,
+      "completion_per_1m": 0.296,
+      "pricing": "fixed",
+      "context_length": 131072,
+      "capabilities": {
+        "tool_calling": true,
+        "structured_outputs": true,
         "reasoning": true,
         "response_format": true,
         "web_search": false
@@ -3835,6 +3911,34 @@
       "expiration_date": null
     },
     {
+      "id": "meta/muse-ember-1.1:free",
+      "name": "Meta: Muse Ember 1.1 (free)",
+      "url": "https://openrouterlist.jvrck.com/m/meta/muse-ember-1.1-free/",
+      "prompt_per_1m": 0,
+      "completion_per_1m": 0,
+      "pricing": "free",
+      "context_length": 1048576,
+      "capabilities": {
+        "tool_calling": true,
+        "structured_outputs": true,
+        "reasoning": true,
+        "response_format": true,
+        "web_search": false
+      },
+      "input_modalities": [
+        "text",
+        "image",
+        "video",
+        "file",
+        "audio"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "created": "2026-12-08T14:53:55Z",
+      "expiration_date": null
+    },
+    {
       "id": "meta/muse-glimmer-30b",
       "name": "Meta: Muse Glimmer 30B",
       "url": "https://openrouterlist.jvrck.com/m/meta/muse-glimmer-30b/",
@@ -4177,8 +4281,8 @@
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax: MiniMax M3.1 Flash",
       "url": "https://openrouterlist.jvrck.com/m/minimax/minimax-m3.1-flash/",
-      "prompt_per_1m": 0.15,
-      "completion_per_1m": 0.6,
+      "prompt_per_1m": 0.075,
+      "completion_per_1m": 0.3,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -8786,6 +8890,32 @@
       "expiration_date": null
     },
     {
+      "id": "qwen/qwen3.5-27b:tee",
+      "name": "Qwen: Qwen3.5-27B (TEE)",
+      "url": "https://openrouterlist.jvrck.com/m/qwen/qwen3.5-27b-tee/",
+      "prompt_per_1m": 0.18,
+      "completion_per_1m": 1.5,
+      "pricing": "fixed",
+      "context_length": 262144,
+      "capabilities": {
+        "tool_calling": true,
+        "structured_outputs": true,
+        "reasoning": true,
+        "response_format": true,
+        "web_search": false
+      },
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "created": "2026-02-25T21:10:10Z",
+      "expiration_date": null
+    },
+    {
       "id": "qwen/qwen3.5-35b-a3b",
       "name": "Qwen: Qwen3.5-35B-A3B",
       "url": "https://openrouterlist.jvrck.com/m/qwen/qwen3.5-35b-a3b/",
@@ -8945,7 +9075,33 @@
       "id": "qwen/qwen3.6-27b",
       "name": "Qwen: Qwen3.6 27B",
       "url": "https://openrouterlist.jvrck.com/m/qwen/qwen3.6-27b/",
-      "prompt_per_1m": 0.25,
+      "prompt_per_1m": 0.249,
+      "completion_per_1m": 2.43,
+      "pricing": "fixed",
+      "context_length": 262144,
+      "capabilities": {
+        "tool_calling": true,
+        "structured_outputs": true,
+        "reasoning": true,
+        "response_format": true,
+        "web_search": false
+      },
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "created": "2026-04-27T01:57:44Z",
+      "expiration_date": null
+    },
+    {
+      "id": "qwen/qwen3.6-27b:tee",
+      "name": "Qwen: Qwen3.6 27B (TEE)",
+      "url": "https://openrouterlist.jvrck.com/m/qwen/qwen3.6-27b-tee/",
+      "prompt_per_1m": 0.249,
       "completion_per_1m": 2.43,
       "pricing": "fixed",
       "context_length": 262144,
@@ -8971,8 +9127,8 @@
       "id": "qwen/qwen3.6-35b-a3b",
       "name": "Qwen: Qwen3.6 35B A3B",
       "url": "https://openrouterlist.jvrck.com/m/qwen/qwen3.6-35b-a3b/",
-      "prompt_per_1m": 0.117,
-      "completion_per_1m": 0.878,
+      "prompt_per_1m": 0.12,
+      "completion_per_1m": 0.9,
       "pricing": "fixed",
       "context_length": 262144,
       "capabilities": {
@@ -9099,8 +9255,8 @@
       "id": "qwen/qwen3.7-plus",
       "name": "Qwen: Qwen3.7 Plus",
       "url": "https://openrouterlist.jvrck.com/m/qwen/qwen3.7-plus/",
-      "prompt_per_1m": 0.32,
-      "completion_per_1m": 1.28,
+      "prompt_per_1m": 0.2208,
+      "completion_per_1m": 0.8808,
       "pricing": "fixed",
       "context_length": 1000000,
       "capabilities": {
@@ -9222,11 +9378,37 @@
       "expiration_date": null
     },
     {
+      "id": "qwen/qwen3.8-27b:tee",
+      "name": "Qwen: Qwen3.8 27B (TEE)",
+      "url": "https://openrouterlist.jvrck.com/m/qwen/qwen3.8-27b-tee/",
+      "prompt_per_1m": 0.034,
+      "completion_per_1m": 1.25,
+      "pricing": "fixed",
+      "context_length": 262144,
+      "capabilities": {
+        "tool_calling": true,
+        "structured_outputs": true,
+        "reasoning": true,
+        "response_format": true,
+        "web_search": false
+      },
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "created": "2026-08-14T15:55:10Z",
+      "expiration_date": null
+    },
+    {
       "id": "qwen/qwen3.8-flash",
       "name": "Qwen: Qwen3.8 Flash",
       "url": "https://openrouterlist.jvrck.com/m/qwen/qwen3.8-flash/",
-      "prompt_per_1m": 0.15,
-      "completion_per_1m": 0.47,
+      "prompt_per_1m": 0.113,
+      "completion_per_1m": 0.382,
       "pricing": "fixed",
       "context_length": 1000000,
       "capabilities": {
@@ -9829,34 +10011,6 @@
       "expiration_date": null
     },
     {
-      "id": "stealth/tinsel-alpha",
-      "name": "Tinsel Alpha",
-      "url": "https://openrouterlist.jvrck.com/m/stealth/tinsel-alpha/",
-      "prompt_per_1m": 0,
-      "completion_per_1m": 0,
-      "pricing": "free",
-      "context_length": 1048576,
-      "capabilities": {
-        "tool_calling": true,
-        "structured_outputs": true,
-        "reasoning": true,
-        "response_format": true,
-        "web_search": false
-      },
-      "input_modalities": [
-        "text",
-        "image",
-        "video",
-        "file",
-        "audio"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "created": "2026-12-04T02:40:12Z",
-      "expiration_date": "2026-12-08"
-    },
-    {
       "id": "stepfun/step-3.7-flash",
       "name": "StepFun: Step 3.7 Flash",
       "url": "https://openrouterlist.jvrck.com/m/stepfun/step-3.7-flash/",
@@ -9984,8 +10138,8 @@
       "id": "tencent/hy3",
       "name": "Tencent: Hy3",
       "url": "https://openrouterlist.jvrck.com/m/tencent/hy3/",
-      "prompt_per_1m": 0.132,
-      "completion_per_1m": 0.528,
+      "prompt_per_1m": 0.0825,
+      "completion_per_1m": 0.33,
       "pricing": "fixed",
       "context_length": 262144,
       "capabilities": {
@@ -10180,8 +10334,8 @@
       "id": "thinkingmachines/inkling-2-mini",
       "name": "Thinking Machines: Inkling 2 Mini",
       "url": "https://openrouterlist.jvrck.com/m/thinkingmachines/inkling-2-mini/",
-      "prompt_per_1m": 0.02475,
-      "completion_per_1m": 0.099,
+      "prompt_per_1m": 0.06,
+      "completion_per_1m": 0.24,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -10205,8 +10359,8 @@
       "id": "thinkingmachines/inkling-2-mini:tee",
       "name": "Thinking Machines: Inkling 2 Mini (TEE)",
       "url": "https://openrouterlist.jvrck.com/m/thinkingmachines/inkling-2-mini-tee/",
-      "prompt_per_1m": 0.025,
-      "completion_per_1m": 0.1,
+      "prompt_per_1m": 0.0241,
+      "completion_per_1m": 0.0965,
       "pricing": "fixed",
       "context_length": 262144,
       "capabilities": {
@@ -11016,8 +11170,8 @@
       "id": "z-ai/glm-5.1",
       "name": "Z.ai: GLM 5.1",
       "url": "https://openrouterlist.jvrck.com/m/z-ai/glm-5.1/",
-      "prompt_per_1m": 1.4,
-      "completion_per_1m": 4.4,
+      "prompt_per_1m": 0.7644,
+      "completion_per_1m": 2.4024,
       "pricing": "fixed",
       "context_length": 204800,
       "capabilities": {
@@ -11040,8 +11194,8 @@
       "id": "z-ai/glm-5.1:tee",
       "name": "Z.ai: GLM 5.1 (TEE)",
       "url": "https://openrouterlist.jvrck.com/m/z-ai/glm-5.1-tee/",
-      "prompt_per_1m": 0.85,
-      "completion_per_1m": 2.75,
+      "prompt_per_1m": 0.765,
+      "completion_per_1m": 2.475,
       "pricing": "fixed",
       "context_length": 202752,
       "capabilities": {
@@ -11066,30 +11220,6 @@
       "url": "https://openrouterlist.jvrck.com/m/z-ai/glm-5.2/",
       "prompt_per_1m": 0.007,
       "completion_per_1m": 5.8,
-      "pricing": "fixed",
-      "context_length": 1048576,
-      "capabilities": {
-        "tool_calling": true,
-        "structured_outputs": true,
-        "reasoning": true,
-        "response_format": true,
-        "web_search": false
-      },
-      "input_modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "created": "2026-06-16T17:45:30Z",
-      "expiration_date": null
-    },
-    {
-      "id": "z-ai/glm-5.2:tee",
-      "name": "Z.ai: GLM 5.2 (TEE)",
-      "url": "https://openrouterlist.jvrck.com/m/z-ai/glm-5.2-tee/",
-      "prompt_per_1m": 0.55,
-      "completion_per_1m": 1.75,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -11136,8 +11266,8 @@
       "id": "z-ai/glm-5.3-flash",
       "name": "Z.ai: GLM 5.3 Flash",
       "url": "https://openrouterlist.jvrck.com/m/z-ai/glm-5.3-flash/",
-      "prompt_per_1m": 0.0399,
-      "completion_per_1m": 0.0784,
+      "prompt_per_1m": 0.105,
+      "completion_per_1m": 0.34,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -11520,7 +11650,7 @@
       "id": "~deepseek/deepseek-pro-latest",
       "name": "DeepSeek: DeepSeek Pro Latest",
       "url": "https://openrouterlist.jvrck.com/m/-deepseek/deepseek-pro-latest/",
-      "prompt_per_1m": 0.3,
+      "prompt_per_1m": 0.1259,
       "completion_per_1m": 4.4,
       "pricing": "fixed",
       "context_length": 1048576,
