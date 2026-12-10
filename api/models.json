@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-10T02:46:27Z",
+  "updated": "2026-12-10T13:48:01Z",
   "source": "https://openrouter.ai/api/v1/models",
-  "count": 475,
+  "count": 474,
   "models": [
     {
       "id": "aion-labs/aion-2.0",
@@ -1746,8 +1746,8 @@
       "id": "deepseek/deepseek-v4-pro",
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "url": "https://openrouterlist.jvrck.com/m/deepseek/deepseek-v4-pro/",
-      "prompt_per_1m": 0.54432,
-      "completion_per_1m": 1.5639,
+      "prompt_per_1m": 0.8181,
+      "completion_per_1m": 1.5358,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -1770,7 +1770,7 @@
       "id": "deepseek/deepseek-v4-pro-0813",
       "name": "DeepSeek: DeepSeek V4 Pro 0813",
       "url": "https://openrouterlist.jvrck.com/m/deepseek/deepseek-v4-pro-0813/",
-      "prompt_per_1m": 0.1294,
+      "prompt_per_1m": 0.1247,
       "completion_per_1m": 4.4,
       "pricing": "fixed",
       "context_length": 1048576,
@@ -3166,8 +3166,8 @@
       "id": "google/gemma-4-26b-a4b-it",
       "name": "Google: Gemma 4 26B A4B ",
       "url": "https://openrouterlist.jvrck.com/m/google/gemma-4-26b-a4b-it/",
-      "prompt_per_1m": 0.04455,
-      "completion_per_1m": 0.16335,
+      "prompt_per_1m": 0.09,
+      "completion_per_1m": 0.27,
       "pricing": "fixed",
       "context_length": 262144,
       "capabilities": {
@@ -3218,7 +3218,7 @@
       "id": "google/gemma-4-26b-a4b-it:tee",
       "name": "Google: Gemma 4 26B A4B  (TEE)",
       "url": "https://openrouterlist.jvrck.com/m/google/gemma-4-26b-a4b-it-tee/",
-      "prompt_per_1m": 0.0498,
+      "prompt_per_1m": 0.0433,
       "completion_per_1m": 0.159,
       "pricing": "fixed",
       "context_length": 262144,
@@ -3244,8 +3244,8 @@
       "id": "google/gemma-4-31b-it",
       "name": "Google: Gemma 4 31B",
       "url": "https://openrouterlist.jvrck.com/m/google/gemma-4-31b-it/",
-      "prompt_per_1m": 0.1,
-      "completion_per_1m": 0.34,
+      "prompt_per_1m": 0.2,
+      "completion_per_1m": 0.4,
       "pricing": "fixed",
       "context_length": 262144,
       "capabilities": {
@@ -3296,7 +3296,7 @@
       "id": "google/gemma-4-31b-it:tee",
       "name": "Google: Gemma 4 31B (TEE)",
       "url": "https://openrouterlist.jvrck.com/m/google/gemma-4-31b-it-tee/",
-      "prompt_per_1m": 0.1104,
+      "prompt_per_1m": 0.096,
       "completion_per_1m": 0.296,
       "pricing": "fixed",
       "context_length": 131072,
@@ -8174,31 +8174,6 @@
       "expiration_date": null
     },
     {
-      "id": "particle-ai/particle-1:free",
-      "name": "Particle AI: Particle-1 (free)",
-      "url": "https://openrouterlist.jvrck.com/m/particle-ai/particle-1-free/",
-      "prompt_per_1m": 0,
-      "completion_per_1m": 0,
-      "pricing": "free",
-      "context_length": 1048576,
-      "capabilities": {
-        "tool_calling": true,
-        "structured_outputs": true,
-        "reasoning": true,
-        "response_format": true,
-        "web_search": false
-      },
-      "input_modalities": [
-        "text",
-        "image"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "created": "2026-10-28T17:18:13Z",
-      "expiration_date": null
-    },
-    {
       "id": "perceptron/perceptron-mk1",
       "name": "Perceptron: Perceptron Mk1",
       "url": "https://openrouterlist.jvrck.com/m/perceptron/perceptron-mk1/",
@@ -8894,7 +8869,7 @@
       "name": "Qwen: Qwen3.5-27B (TEE)",
       "url": "https://openrouterlist.jvrck.com/m/qwen/qwen3.5-27b-tee/",
       "prompt_per_1m": 0.18,
-      "completion_per_1m": 1.725,
+      "completion_per_1m": 1.5,
       "pricing": "fixed",
       "context_length": 262144,
       "capabilities": {
@@ -9127,8 +9102,8 @@
       "id": "qwen/qwen3.6-35b-a3b",
       "name": "Qwen: Qwen3.6 35B A3B",
       "url": "https://openrouterlist.jvrck.com/m/qwen/qwen3.6-35b-a3b/",
-      "prompt_per_1m": 0.12,
-      "completion_per_1m": 0.9,
+      "prompt_per_1m": 0.116,
+      "completion_per_1m": 0.869,
       "pricing": "fixed",
       "context_length": 262144,
       "capabilities": {
@@ -9382,7 +9357,7 @@
       "name": "Qwen: Qwen3.8 27B (TEE)",
       "url": "https://openrouterlist.jvrck.com/m/qwen/qwen3.8-27b-tee/",
       "prompt_per_1m": 0.034,
-      "completion_per_1m": 1.44,
+      "completion_per_1m": 1.25,
       "pricing": "fixed",
       "context_length": 262144,
       "capabilities": {
@@ -11626,7 +11601,7 @@
       "id": "~deepseek/deepseek-pro-latest",
       "name": "DeepSeek: DeepSeek Pro Latest",
       "url": "https://openrouterlist.jvrck.com/m/-deepseek/deepseek-pro-latest/",
-      "prompt_per_1m": 0.1294,
+      "prompt_per_1m": 0.1247,
       "completion_per_1m": 4.4,
       "pricing": "fixed",
       "context_length": 1048576,
