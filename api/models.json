@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-10T13:48:01Z",
+  "updated": "2026-12-11T05:41:13Z",
   "source": "https://openrouter.ai/api/v1/models",
   "count": 474,
   "models": [
@@ -1746,8 +1746,8 @@
       "id": "deepseek/deepseek-v4-pro",
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "url": "https://openrouterlist.jvrck.com/m/deepseek/deepseek-v4-pro/",
-      "prompt_per_1m": 0.8181,
-      "completion_per_1m": 1.5358,
+      "prompt_per_1m": 0.41081,
+      "completion_per_1m": 1.5451,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -1770,8 +1770,8 @@
       "id": "deepseek/deepseek-v4-pro-0813",
       "name": "DeepSeek: DeepSeek V4 Pro 0813",
       "url": "https://openrouterlist.jvrck.com/m/deepseek/deepseek-v4-pro-0813/",
-      "prompt_per_1m": 0.1247,
-      "completion_per_1m": 4.4,
+      "prompt_per_1m": 0.55,
+      "completion_per_1m": 2,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -1794,8 +1794,8 @@
       "id": "deepseek/deepseek-v4.1-flash",
       "name": "DeepSeek: DeepSeek V4.1 Flash",
       "url": "https://openrouterlist.jvrck.com/m/deepseek/deepseek-v4.1-flash/",
-      "prompt_per_1m": 0.12,
-      "completion_per_1m": 0.48,
+      "prompt_per_1m": 0.0498,
+      "completion_per_1m": 0.1992,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -2993,9 +2993,9 @@
       "context_length": 131072,
       "capabilities": {
         "tool_calling": true,
-        "structured_outputs": true,
+        "structured_outputs": false,
         "reasoning": true,
-        "response_format": true,
+        "response_format": false,
         "web_search": false
       },
       "input_modalities": [
@@ -3166,8 +3166,8 @@
       "id": "google/gemma-4-26b-a4b-it",
       "name": "Google: Gemma 4 26B A4B ",
       "url": "https://openrouterlist.jvrck.com/m/google/gemma-4-26b-a4b-it/",
-      "prompt_per_1m": 0.09,
-      "completion_per_1m": 0.27,
+      "prompt_per_1m": 0.032878,
+      "completion_per_1m": 0.120553,
       "pricing": "fixed",
       "context_length": 262144,
       "capabilities": {
@@ -5283,8 +5283,8 @@
       "id": "nvidia/nemotron-3.5-lightning",
       "name": "NVIDIA: Nemotron 3.5 Lightning",
       "url": "https://openrouterlist.jvrck.com/m/nvidia/nemotron-3.5-lightning/",
-      "prompt_per_1m": 0.025,
-      "completion_per_1m": 0.1,
+      "prompt_per_1m": 0.05,
+      "completion_per_1m": 0.16,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -8717,7 +8717,7 @@
       "id": "qwen/qwen3-next-80b-a3b-instruct",
       "name": "Qwen: Qwen3 Next 80B A3B Instruct",
       "url": "https://openrouterlist.jvrck.com/m/qwen/qwen3-next-80b-a3b-instruct/",
-      "prompt_per_1m": 0.1,
+      "prompt_per_1m": 0.09,
       "completion_per_1m": 1.1,
       "pricing": "fixed",
       "context_length": 262144,
@@ -8920,8 +8920,8 @@
       "id": "qwen/qwen3.5-397b-a17b",
       "name": "Qwen: Qwen3.5 397B A17B",
       "url": "https://openrouterlist.jvrck.com/m/qwen/qwen3.5-397b-a17b/",
-      "prompt_per_1m": 0.5,
-      "completion_per_1m": 3.6,
+      "prompt_per_1m": 0.45,
+      "completion_per_1m": 3,
       "pricing": "fixed",
       "context_length": 262144,
       "capabilities": {
@@ -9103,7 +9103,7 @@
       "name": "Qwen: Qwen3.6 35B A3B",
       "url": "https://openrouterlist.jvrck.com/m/qwen/qwen3.6-35b-a3b/",
       "prompt_per_1m": 0.116,
-      "completion_per_1m": 0.869,
+      "completion_per_1m": 0.867,
       "pricing": "fixed",
       "context_length": 262144,
       "capabilities": {
@@ -10137,8 +10137,8 @@
       "id": "tencent/hy4",
       "name": "Tencent: Hy4",
       "url": "https://openrouterlist.jvrck.com/m/tencent/hy4/",
-      "prompt_per_1m": 0.834,
-      "completion_per_1m": 2.501,
+      "prompt_per_1m": 0.417,
+      "completion_per_1m": 1.2505,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -11551,8 +11551,8 @@
       "id": "~deepseek/deepseek-flash-latest",
       "name": "DeepSeek: DeepSeek Flash Latest",
       "url": "https://openrouterlist.jvrck.com/m/-deepseek/deepseek-flash-latest/",
-      "prompt_per_1m": 0.02,
-      "completion_per_1m": 0.2,
+      "prompt_per_1m": 0.026,
+      "completion_per_1m": 0.26,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -11601,8 +11601,8 @@
       "id": "~deepseek/deepseek-pro-latest",
       "name": "DeepSeek: DeepSeek Pro Latest",
       "url": "https://openrouterlist.jvrck.com/m/-deepseek/deepseek-pro-latest/",
-      "prompt_per_1m": 0.1247,
-      "completion_per_1m": 4.4,
+      "prompt_per_1m": 0.1386,
+      "completion_per_1m": 0.4158,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -11789,8 +11789,8 @@
       "id": "~moonshotai/kimi-latest",
       "name": "MoonshotAI: Kimi Latest",
       "url": "https://openrouterlist.jvrck.com/m/-moonshotai/kimi-latest/",
-      "prompt_per_1m": 0.1453,
-      "completion_per_1m": 12.2894,
+      "prompt_per_1m": 0.192,
+      "completion_per_1m": 15.9,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -11815,8 +11815,8 @@
       "id": "~moonshotai/kimi-pro-latest",
       "name": "MoonshotAI: Kimi Pro Latest",
       "url": "https://openrouterlist.jvrck.com/m/-moonshotai/kimi-pro-latest/",
-      "prompt_per_1m": 0.2403,
-      "completion_per_1m": 8.1523,
+      "prompt_per_1m": 0.253,
+      "completion_per_1m": 8.1,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
