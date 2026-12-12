@@ -342,9 +342,9 @@
     "kind": "cross"
   },
   {
-    "slug": "openai-gpt-6.2-astra-pro-vs-openai-gpt-6.2-sol-pro",
+    "slug": "openai-gpt-6.2-astra-pro-vs-openai-gpt-6.3-astra",
     "a": "openai/gpt-6.2-astra-pro",
-    "b": "openai/gpt-6.2-sol-pro",
+    "b": "openai/gpt-6.3-astra",
     "kind": "same"
   },
   {
@@ -354,9 +354,9 @@
     "kind": "same"
   },
   {
-    "slug": "openai-gpt-6.2-astra-vs-openai-gpt-6.2-sol-pro",
+    "slug": "openai-gpt-6.2-astra-vs-openai-gpt-6.3-astra",
     "a": "openai/gpt-6.2-astra",
-    "b": "openai/gpt-6.2-sol-pro",
+    "b": "openai/gpt-6.3-astra",
     "kind": "same"
   },
   {
