@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-12T05:40:55Z",
+  "updated": "2026-12-12T14:11:13Z",
   "source": "https://openrouter.ai/api/v1/models",
   "count": 466,
   "models": [
@@ -1746,8 +1746,8 @@
       "id": "deepseek/deepseek-v4-pro",
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "url": "https://openrouterlist.jvrck.com/m/deepseek/deepseek-v4-pro/",
-      "prompt_per_1m": 0.280406,
-      "completion_per_1m": 1.5579,
+      "prompt_per_1m": 0.89,
+      "completion_per_1m": 1.5069,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -1794,8 +1794,8 @@
       "id": "deepseek/deepseek-v4.1-flash",
       "name": "DeepSeek: DeepSeek V4.1 Flash",
       "url": "https://openrouterlist.jvrck.com/m/deepseek/deepseek-v4.1-flash/",
-      "prompt_per_1m": 0.05,
-      "completion_per_1m": 0.48,
+      "prompt_per_1m": 0.14,
+      "completion_per_1m": 0.42,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -4912,8 +4912,8 @@
       "id": "moonshotai/kimi-k3",
       "name": "MoonshotAI: Kimi K3",
       "url": "https://openrouterlist.jvrck.com/m/moonshotai/kimi-k3/",
-      "prompt_per_1m": 0.192,
-      "completion_per_1m": 15.9,
+      "prompt_per_1m": 1.5,
+      "completion_per_1m": 7.5,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -8765,8 +8765,8 @@
       "id": "qwen/qwen3.5-9b",
       "name": "Qwen: Qwen3.5-9B",
       "url": "https://openrouterlist.jvrck.com/m/qwen/qwen3.5-9b/",
-      "prompt_per_1m": 0.085,
-      "completion_per_1m": 0.125,
+      "prompt_per_1m": 0.083,
+      "completion_per_1m": 0.122,
       "pricing": "fixed",
       "context_length": 262144,
       "capabilities": {
@@ -8922,7 +8922,7 @@
       "name": "Qwen: Qwen3.6 35B A3B",
       "url": "https://openrouterlist.jvrck.com/m/qwen/qwen3.6-35b-a3b/",
       "prompt_per_1m": 0.116,
-      "completion_per_1m": 0.872,
+      "completion_per_1m": 0.869,
       "pricing": "fixed",
       "context_length": 262144,
       "capabilities": {
