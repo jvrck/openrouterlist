@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-12T14:11:13Z",
+  "updated": "2026-12-13T04:12:10Z",
   "source": "https://openrouter.ai/api/v1/models",
   "count": 466,
   "models": [
@@ -176,8 +176,8 @@
       "id": "amazon/ergo-1.0:tee",
       "name": "Amazon Ergo (TEE)",
       "url": "https://openrouterlist.jvrck.com/m/amazon/ergo-1.0-tee/",
-      "prompt_per_1m": 0.765,
-      "completion_per_1m": 2.385,
+      "prompt_per_1m": 0.6375,
+      "completion_per_1m": 1.9875,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -1794,8 +1794,8 @@
       "id": "deepseek/deepseek-v4.1-flash",
       "name": "DeepSeek: DeepSeek V4.1 Flash",
       "url": "https://openrouterlist.jvrck.com/m/deepseek/deepseek-v4.1-flash/",
-      "prompt_per_1m": 0.14,
-      "completion_per_1m": 0.42,
+      "prompt_per_1m": 0.05,
+      "completion_per_1m": 0.48,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -8560,8 +8560,8 @@
       "id": "qwen/qwen3-vl-235b-a22b-instruct",
       "name": "Qwen: Qwen3 VL 235B A22B Instruct",
       "url": "https://openrouterlist.jvrck.com/m/qwen/qwen3-vl-235b-a22b-instruct/",
-      "prompt_per_1m": 0.21,
-      "completion_per_1m": 1.9,
+      "prompt_per_1m": 0.2,
+      "completion_per_1m": 0.88,
       "pricing": "fixed",
       "context_length": 262144,
       "capabilities": {
@@ -8765,8 +8765,8 @@
       "id": "qwen/qwen3.5-9b",
       "name": "Qwen: Qwen3.5-9B",
       "url": "https://openrouterlist.jvrck.com/m/qwen/qwen3.5-9b/",
-      "prompt_per_1m": 0.083,
-      "completion_per_1m": 0.122,
+      "prompt_per_1m": 0.085,
+      "completion_per_1m": 0.125,
       "pricing": "fixed",
       "context_length": 262144,
       "capabilities": {
@@ -8921,8 +8921,8 @@
       "id": "qwen/qwen3.6-35b-a3b",
       "name": "Qwen: Qwen3.6 35B A3B",
       "url": "https://openrouterlist.jvrck.com/m/qwen/qwen3.6-35b-a3b/",
-      "prompt_per_1m": 0.116,
-      "completion_per_1m": 0.869,
+      "prompt_per_1m": 0.12,
+      "completion_per_1m": 0.9,
       "pricing": "fixed",
       "context_length": 262144,
       "capabilities": {
@@ -9123,8 +9123,8 @@
       "id": "qwen/qwen3.8-27b",
       "name": "Qwen: Qwen3.8 27B",
       "url": "https://openrouterlist.jvrck.com/m/qwen/qwen3.8-27b/",
-      "prompt_per_1m": 0.04,
-      "completion_per_1m": 1.35,
+      "prompt_per_1m": 0.06,
+      "completion_per_1m": 1.96,
       "pricing": "fixed",
       "context_length": 1024000,
       "capabilities": {
@@ -9358,8 +9358,8 @@
       "id": "qwen/qwen4-35b-a3b:tee",
       "name": "Qwen: Qwen4 35B A3B (TEE)",
       "url": "https://openrouterlist.jvrck.com/m/qwen/qwen4-35b-a3b-tee/",
-      "prompt_per_1m": 0.039,
-      "completion_per_1m": 0.29,
+      "prompt_per_1m": 0.029,
+      "completion_per_1m": 0.175,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -10820,8 +10820,8 @@
       "id": "z-ai/glm-4.7",
       "name": "Z.ai: GLM 4.7",
       "url": "https://openrouterlist.jvrck.com/m/z-ai/glm-4.7/",
-      "prompt_per_1m": 0.4,
-      "completion_per_1m": 1.75,
+      "prompt_per_1m": 0.6,
+      "completion_per_1m": 2.2,
       "pricing": "fixed",
       "context_length": 202752,
       "capabilities": {
@@ -10838,7 +10838,7 @@
         "text"
       ],
       "created": "2025-12-22T04:33:34Z",
-      "expiration_date": null
+      "expiration_date": "2026-12-31"
     },
     {
       "id": "z-ai/glm-4.7-flash",
@@ -10964,8 +10964,8 @@
       "id": "z-ai/glm-5.2",
       "name": "Z.ai: GLM 5.2",
       "url": "https://openrouterlist.jvrck.com/m/z-ai/glm-5.2/",
-      "prompt_per_1m": 0.007,
-      "completion_per_1m": 5.8,
+      "prompt_per_1m": 0.62,
+      "completion_per_1m": 2.42,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
