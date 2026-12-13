@@ -16,10 +16,10 @@
   </entry>
   <entry>
     <id>tag:openrouterlist.jvrck.com,2026-12-13:decrease:deepseek/deepseek-v4.1-flash</id>
-    <title>DeepSeek: DeepSeek V4.1 Flash: prompt $0.14 → $0.05 /1M; completion $0.42 → $0.48 /1M</title>
+    <title>DeepSeek: DeepSeek V4.1 Flash: prompt $0.14 → $0.0498 /1M; completion $0.42 → $0.1992 /1M</title>
     <updated>2026-12-13T00:00:07Z</updated>
     <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=deepseek%2Fdeepseek-v4.1-flash"/>
-    <summary>decrease: prompt $0.14 → $0.05 /1M; completion $0.42 → $0.48 /1M</summary>
+    <summary>decrease: prompt $0.14 → $0.0498 /1M; completion $0.42 → $0.1992 /1M</summary>
   </entry>
   <entry>
     <id>tag:openrouterlist.jvrck.com,2026-12-13:decrease:qwen/qwen3-vl-235b-a22b-instruct</id>
@@ -57,18 +57,18 @@
     <summary>decrease: prompt $0.039 → $0.029 /1M; completion $0.29 → $0.175 /1M</summary>
   </entry>
   <entry>
-    <id>tag:openrouterlist.jvrck.com,2026-12-13:increase:z-ai/glm-4.7</id>
-    <title>Z.ai: GLM 4.7: prompt $0.40 → $0.60 /1M; completion $1.75 → $2.20 /1M</title>
-    <updated>2026-12-13T00:00:01Z</updated>
-    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=z-ai%2Fglm-4.7"/>
-    <summary>increase: prompt $0.40 → $0.60 /1M; completion $1.75 → $2.20 /1M</summary>
-  </entry>
-  <entry>
     <id>tag:openrouterlist.jvrck.com,2026-12-13:decrease:z-ai/glm-5.2</id>
     <title>Z.ai: GLM 5.2: prompt $0.007 → $0.62 /1M; completion $5.80 → $2.42 /1M</title>
-    <updated>2026-12-13T00:00:00Z</updated>
+    <updated>2026-12-13T00:00:01Z</updated>
     <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=z-ai%2Fglm-5.2"/>
     <summary>decrease: prompt $0.007 → $0.62 /1M; completion $5.80 → $2.42 /1M</summary>
+  </entry>
+  <entry>
+    <id>tag:openrouterlist.jvrck.com,2026-12-13:mixed:~moonshotai/kimi-pro-latest</id>
+    <title>MoonshotAI: Kimi Pro Latest: prompt $0.2403 → $0.253 /1M; completion $8.1523 → $8.10 /1M</title>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=~moonshotai%2Fkimi-pro-latest"/>
+    <summary>mixed: prompt $0.2403 → $0.253 /1M; completion $8.1523 → $8.10 /1M</summary>
   </entry>
   <entry>
     <id>tag:openrouterlist.jvrck.com,2026-12-12:increase:deepseek/deepseek-v4-pro</id>

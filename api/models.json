@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-13T04:12:10Z",
+  "updated": "2026-12-13T12:31:30Z",
   "source": "https://openrouter.ai/api/v1/models",
   "count": 466,
   "models": [
@@ -1794,8 +1794,8 @@
       "id": "deepseek/deepseek-v4.1-flash",
       "name": "DeepSeek: DeepSeek V4.1 Flash",
       "url": "https://openrouterlist.jvrck.com/m/deepseek/deepseek-v4.1-flash/",
-      "prompt_per_1m": 0.05,
-      "completion_per_1m": 0.48,
+      "prompt_per_1m": 0.0498,
+      "completion_per_1m": 0.1992,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -10820,8 +10820,8 @@
       "id": "z-ai/glm-4.7",
       "name": "Z.ai: GLM 4.7",
       "url": "https://openrouterlist.jvrck.com/m/z-ai/glm-4.7/",
-      "prompt_per_1m": 0.6,
-      "completion_per_1m": 2.2,
+      "prompt_per_1m": 0.4,
+      "completion_per_1m": 1.75,
       "pricing": "fixed",
       "context_length": 202752,
       "capabilities": {
@@ -10838,7 +10838,7 @@
         "text"
       ],
       "created": "2025-12-22T04:33:34Z",
-      "expiration_date": "2026-12-31"
+      "expiration_date": null
     },
     {
       "id": "z-ai/glm-4.7-flash",
@@ -11610,8 +11610,8 @@
       "id": "~moonshotai/kimi-pro-latest",
       "name": "MoonshotAI: Kimi Pro Latest",
       "url": "https://openrouterlist.jvrck.com/m/-moonshotai/kimi-pro-latest/",
-      "prompt_per_1m": 0.2403,
-      "completion_per_1m": 8.1523,
+      "prompt_per_1m": 0.253,
+      "completion_per_1m": 8.1,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
