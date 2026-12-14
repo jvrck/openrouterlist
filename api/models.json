@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-14T03:37:34Z",
+  "updated": "2026-12-14T13:13:53Z",
   "source": "https://openrouter.ai/api/v1/models",
-  "count": 466,
+  "count": 469,
   "models": [
     {
       "id": "aion-labs/aion-2.0",
@@ -1746,8 +1746,8 @@
       "id": "deepseek/deepseek-v4-pro",
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "url": "https://openrouterlist.jvrck.com/m/deepseek/deepseek-v4-pro/",
-      "prompt_per_1m": 0.89,
-      "completion_per_1m": 1.5069,
+      "prompt_per_1m": 0.81128,
+      "completion_per_1m": 1.5534,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -1794,8 +1794,8 @@
       "id": "deepseek/deepseek-v4.1-flash",
       "name": "DeepSeek: DeepSeek V4.1 Flash",
       "url": "https://openrouterlist.jvrck.com/m/deepseek/deepseek-v4.1-flash/",
-      "prompt_per_1m": 0.0498,
-      "completion_per_1m": 0.1992,
+      "prompt_per_1m": 0.05,
+      "completion_per_1m": 0.48,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -1819,8 +1819,8 @@
       "id": "deepseek/deepseek-v4.1-flash-1017",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
       "url": "https://openrouterlist.jvrck.com/m/deepseek/deepseek-v4.1-flash-1017/",
-      "prompt_per_1m": 0.3,
-      "completion_per_1m": 1.2,
+      "prompt_per_1m": 0.15,
+      "completion_per_1m": 0.6,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -1888,6 +1888,31 @@
         "text"
       ],
       "created": "2026-10-17T08:27:04Z",
+      "expiration_date": null
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+      "url": "https://openrouterlist.jvrck.com/m/deepseek/deepseek-v4.1-flash-1214/",
+      "prompt_per_1m": 0.15,
+      "completion_per_1m": 0.6,
+      "pricing": "fixed",
+      "context_length": 1048576,
+      "capabilities": {
+        "tool_calling": true,
+        "structured_outputs": true,
+        "reasoning": true,
+        "response_format": true,
+        "web_search": false
+      },
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "created": "2026-12-14T12:23:00Z",
       "expiration_date": null
     },
     {
@@ -3166,8 +3191,8 @@
       "id": "google/gemma-4-26b-a4b-it",
       "name": "Google: Gemma 4 26B A4B ",
       "url": "https://openrouterlist.jvrck.com/m/google/gemma-4-26b-a4b-it/",
-      "prompt_per_1m": 0.0675,
-      "completion_per_1m": 0.2025,
+      "prompt_per_1m": 0.09,
+      "completion_per_1m": 0.27,
       "pricing": "fixed",
       "context_length": 262144,
       "capabilities": {
@@ -4938,7 +4963,7 @@
       "id": "moonshotai/kimi-k3.1-pro",
       "name": "MoonshotAI: Kimi K3.1 Pro",
       "url": "https://openrouterlist.jvrck.com/m/moonshotai/kimi-k3.1-pro/",
-      "prompt_per_1m": 0.23,
+      "prompt_per_1m": 0.21,
       "completion_per_1m": 8.1,
       "pricing": "fixed",
       "context_length": 1048576,
@@ -6599,8 +6624,8 @@
       "id": "openai/gpt-5.6-sol",
       "name": "OpenAI: GPT-5.6 Sol",
       "url": "https://openrouterlist.jvrck.com/m/openai/gpt-5.6-sol/",
-      "prompt_per_1m": 5.5,
-      "completion_per_1m": 33,
+      "prompt_per_1m": 5,
+      "completion_per_1m": 30,
       "pricing": "fixed",
       "context_length": 1050000,
       "capabilities": {
@@ -9049,8 +9074,8 @@
       "id": "qwen/qwen3.7-plus",
       "name": "Qwen: Qwen3.7 Plus",
       "url": "https://openrouterlist.jvrck.com/m/qwen/qwen3.7-plus/",
-      "prompt_per_1m": 0.2208,
-      "completion_per_1m": 0.8808,
+      "prompt_per_1m": 0.32,
+      "completion_per_1m": 1.28,
       "pricing": "fixed",
       "context_length": 1000000,
       "capabilities": {
@@ -10916,8 +10941,8 @@
       "id": "z-ai/glm-5.1",
       "name": "Z.ai: GLM 5.1",
       "url": "https://openrouterlist.jvrck.com/m/z-ai/glm-5.1/",
-      "prompt_per_1m": 0.9394,
-      "completion_per_1m": 2.9524,
+      "prompt_per_1m": 1.4,
+      "completion_per_1m": 4.4,
       "pricing": "fixed",
       "context_length": 204800,
       "capabilities": {
@@ -11187,6 +11212,30 @@
       "expiration_date": null
     },
     {
+      "id": "z-ai/glm-5.3:free",
+      "name": "Z.ai: GLM 5.3 (free)",
+      "url": "https://openrouterlist.jvrck.com/m/z-ai/glm-5.3-free/",
+      "prompt_per_1m": 0,
+      "completion_per_1m": 0,
+      "pricing": "free",
+      "context_length": 1048576,
+      "capabilities": {
+        "tool_calling": true,
+        "structured_outputs": true,
+        "reasoning": true,
+        "response_format": true,
+        "web_search": false
+      },
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "created": "2026-08-18T20:57:35Z",
+      "expiration_date": null
+    },
+    {
       "id": "z-ai/glm-5.4",
       "name": "Z.ai: GLM 5.4",
       "url": "https://openrouterlist.jvrck.com/m/z-ai/glm-5.4/",
@@ -11346,8 +11395,8 @@
       "id": "~deepseek/deepseek-flash-latest",
       "name": "DeepSeek: DeepSeek Flash Latest",
       "url": "https://openrouterlist.jvrck.com/m/-deepseek/deepseek-flash-latest/",
-      "prompt_per_1m": 0.026,
-      "completion_per_1m": 0.26,
+      "prompt_per_1m": 0.15,
+      "completion_per_1m": 0.6,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -11610,7 +11659,7 @@
       "id": "~moonshotai/kimi-pro-latest",
       "name": "MoonshotAI: Kimi Pro Latest",
       "url": "https://openrouterlist.jvrck.com/m/-moonshotai/kimi-pro-latest/",
-      "prompt_per_1m": 0.23,
+      "prompt_per_1m": 0.21,
       "completion_per_1m": 8.1,
       "pricing": "fixed",
       "context_length": 1048576,
@@ -11909,6 +11958,30 @@
         "text",
         "image",
         "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "created": "2026-08-19T14:50:53Z",
+      "expiration_date": null
+    },
+    {
+      "id": "~z-ai/glm-latest:free",
+      "name": "Z.ai: GLM Latest (free)",
+      "url": "https://openrouterlist.jvrck.com/m/-z-ai/glm-latest-free/",
+      "prompt_per_1m": 0,
+      "completion_per_1m": 0,
+      "pricing": "free",
+      "context_length": 1048576,
+      "capabilities": {
+        "tool_calling": true,
+        "structured_outputs": true,
+        "reasoning": true,
+        "response_format": true,
+        "web_search": false
+      },
+      "input_modalities": [
+        "text"
       ],
       "output_modalities": [
         "text"

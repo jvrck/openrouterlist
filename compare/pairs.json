@@ -138,15 +138,9 @@
     "kind": "cross"
   },
   {
-    "slug": "deepseek-deepseek-v4-flash-vision-exp-vs-deepseek-deepseek-v4.1-flash",
-    "a": "deepseek/deepseek-v4-flash-vision-exp",
-    "b": "deepseek/deepseek-v4.1-flash",
-    "kind": "same"
-  },
-  {
-    "slug": "deepseek-deepseek-v4-flash-vision-exp-vs-deepseek-deepseek-v4.1-flash-1017",
-    "a": "deepseek/deepseek-v4-flash-vision-exp",
-    "b": "deepseek/deepseek-v4.1-flash-1017",
+    "slug": "deepseek-deepseek-v4.1-flash-1017-vs-deepseek-deepseek-v4.1-flash-1214",
+    "a": "deepseek/deepseek-v4.1-flash-1017",
+    "b": "deepseek/deepseek-v4.1-flash-1214",
     "kind": "same"
   },
   {
@@ -195,6 +189,12 @@
     "slug": "deepseek-deepseek-v4.1-flash-vs-deepseek-deepseek-v4.1-flash-1017",
     "a": "deepseek/deepseek-v4.1-flash",
     "b": "deepseek/deepseek-v4.1-flash-1017",
+    "kind": "same"
+  },
+  {
+    "slug": "deepseek-deepseek-v4.1-flash-vs-deepseek-deepseek-v4.1-flash-1214",
+    "a": "deepseek/deepseek-v4.1-flash",
+    "b": "deepseek/deepseek-v4.1-flash-1214",
     "kind": "same"
   },
   {
