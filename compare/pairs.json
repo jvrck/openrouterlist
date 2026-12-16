@@ -36,9 +36,9 @@
     "kind": "cross"
   },
   {
-    "slug": "aion-labs-aion-3.5-vs-meta-muse-wonder",
+    "slug": "aion-labs-aion-3.5-vs-meta-muse-spark-open",
     "a": "aion-labs/aion-3.5",
-    "b": "meta/muse-wonder",
+    "b": "meta/muse-spark-open",
     "kind": "cross"
   },
   {
@@ -102,9 +102,9 @@
     "kind": "cross"
   },
   {
-    "slug": "anthropic-claude-mythos-5-vs-meta-muse-wonder",
+    "slug": "anthropic-claude-mythos-5-vs-meta-muse-spark-open",
     "a": "anthropic/claude-mythos-5",
-    "b": "meta/muse-wonder",
+    "b": "meta/muse-spark-open",
     "kind": "cross"
   },
   {
@@ -150,9 +150,9 @@
     "kind": "cross"
   },
   {
-    "slug": "deepseek-deepseek-v4.1-flash-1214-vs-meta-muse-wonder",
+    "slug": "deepseek-deepseek-v4.1-flash-1214-vs-meta-muse-spark-open",
     "a": "deepseek/deepseek-v4.1-flash-1214",
-    "b": "meta/muse-wonder",
+    "b": "meta/muse-spark-open",
     "kind": "cross"
   },
   {
@@ -216,9 +216,9 @@
     "kind": "same"
   },
   {
-    "slug": "google-gemini-4-neon-vs-meta-muse-wonder",
+    "slug": "google-gemini-4-neon-vs-meta-muse-spark-open",
     "a": "google/gemini-4-neon",
-    "b": "meta/muse-wonder",
+    "b": "meta/muse-spark-open",
     "kind": "cross"
   },
   {
@@ -252,50 +252,50 @@
     "kind": "cross"
   },
   {
+    "slug": "meta-muse-ember-1.1-vs-meta-muse-spark-open",
+    "a": "meta/muse-ember-1.1",
+    "b": "meta/muse-spark-open",
+    "kind": "same"
+  },
+  {
+    "slug": "meta-muse-ember-vs-meta-muse-ember-1.1",
+    "a": "meta/muse-ember",
+    "b": "meta/muse-ember-1.1",
+    "kind": "same"
+  },
+  {
     "slug": "meta-muse-ember-vs-meta-muse-spark-open",
     "a": "meta/muse-ember",
     "b": "meta/muse-spark-open",
     "kind": "same"
   },
   {
-    "slug": "meta-muse-ember-vs-meta-muse-wonder",
-    "a": "meta/muse-ember",
-    "b": "meta/muse-wonder",
-    "kind": "same"
-  },
-  {
-    "slug": "meta-muse-spark-open-vs-meta-muse-wonder",
+    "slug": "meta-muse-spark-open-vs-mistralai-mistral-medium-3-5",
     "a": "meta/muse-spark-open",
-    "b": "meta/muse-wonder",
-    "kind": "same"
-  },
-  {
-    "slug": "meta-muse-wonder-vs-mistralai-mistral-medium-3-5",
-    "a": "meta/muse-wonder",
     "b": "mistralai/mistral-medium-3-5",
     "kind": "cross"
   },
   {
-    "slug": "meta-muse-wonder-vs-openai-gpt-6.2-astra",
-    "a": "meta/muse-wonder",
+    "slug": "meta-muse-spark-open-vs-openai-gpt-6.2-astra",
+    "a": "meta/muse-spark-open",
     "b": "openai/gpt-6.2-astra",
     "kind": "cross"
   },
   {
-    "slug": "meta-muse-wonder-vs-qwen-qwen4-max",
-    "a": "meta/muse-wonder",
+    "slug": "meta-muse-spark-open-vs-qwen-qwen4-max",
+    "a": "meta/muse-spark-open",
     "b": "qwen/qwen4-max",
     "kind": "cross"
   },
   {
-    "slug": "meta-muse-wonder-vs-x-ai-grok-4.5",
-    "a": "meta/muse-wonder",
+    "slug": "meta-muse-spark-open-vs-x-ai-grok-4.5",
+    "a": "meta/muse-spark-open",
     "b": "x-ai/grok-4.5",
     "kind": "cross"
   },
   {
-    "slug": "meta-muse-wonder-vs-z-ai-glm-5.3-prime",
-    "a": "meta/muse-wonder",
+    "slug": "meta-muse-spark-open-vs-z-ai-glm-5.3-prime",
+    "a": "meta/muse-spark-open",
     "b": "z-ai/glm-5.3-prime",
     "kind": "cross"
   },
