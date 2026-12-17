@@ -24,9 +24,9 @@
     "kind": "cross"
   },
   {
-    "slug": "aion-labs-aion-3.5-vs-deepseek-deepseek-v4.1-flash",
+    "slug": "aion-labs-aion-3.5-vs-deepseek-deepseek-v4.1-flash-1017",
     "a": "aion-labs/aion-3.5",
-    "b": "deepseek/deepseek-v4.1-flash",
+    "b": "deepseek/deepseek-v4.1-flash-1017",
     "kind": "cross"
   },
   {
@@ -42,9 +42,9 @@
     "kind": "cross"
   },
   {
-    "slug": "aion-labs-aion-3.5-vs-mistralai-mistral-medium-3-5",
+    "slug": "aion-labs-aion-3.5-vs-mistralai-pixtral-large-2502",
     "a": "aion-labs/aion-3.5",
-    "b": "mistralai/mistral-medium-3-5",
+    "b": "mistralai/pixtral-large-2502",
     "kind": "cross"
   },
   {
@@ -54,9 +54,9 @@
     "kind": "cross"
   },
   {
-    "slug": "aion-labs-aion-3.5-vs-qwen-qwen4-max",
+    "slug": "aion-labs-aion-3.5-vs-qwen-qwen3.8-max-prime",
     "a": "aion-labs/aion-3.5",
-    "b": "qwen/qwen4-max",
+    "b": "qwen/qwen3.8-max-prime",
     "kind": "cross"
   },
   {
@@ -90,9 +90,9 @@
     "kind": "same"
   },
   {
-    "slug": "anthropic-claude-mythos-5-vs-deepseek-deepseek-v4.1-flash",
+    "slug": "anthropic-claude-mythos-5-vs-deepseek-deepseek-v4.1-flash-1017",
     "a": "anthropic/claude-mythos-5",
-    "b": "deepseek/deepseek-v4.1-flash",
+    "b": "deepseek/deepseek-v4.1-flash-1017",
     "kind": "cross"
   },
   {
@@ -108,9 +108,9 @@
     "kind": "cross"
   },
   {
-    "slug": "anthropic-claude-mythos-5-vs-mistralai-mistral-medium-3-5",
+    "slug": "anthropic-claude-mythos-5-vs-mistralai-pixtral-large-2502",
     "a": "anthropic/claude-mythos-5",
-    "b": "mistralai/mistral-medium-3-5",
+    "b": "mistralai/pixtral-large-2502",
     "kind": "cross"
   },
   {
@@ -120,9 +120,9 @@
     "kind": "cross"
   },
   {
-    "slug": "anthropic-claude-mythos-5-vs-qwen-qwen4-max",
+    "slug": "anthropic-claude-mythos-5-vs-qwen-qwen3.8-max-prime",
     "a": "anthropic/claude-mythos-5",
-    "b": "qwen/qwen4-max",
+    "b": "qwen/qwen3.8-max-prime",
     "kind": "cross"
   },
   {
@@ -144,6 +144,48 @@
     "kind": "same"
   },
   {
+    "slug": "deepseek-deepseek-v4.1-flash-1017-vs-google-gemini-4-neon",
+    "a": "deepseek/deepseek-v4.1-flash-1017",
+    "b": "google/gemini-4-neon",
+    "kind": "cross"
+  },
+  {
+    "slug": "deepseek-deepseek-v4.1-flash-1017-vs-meta-muse-spark-open",
+    "a": "deepseek/deepseek-v4.1-flash-1017",
+    "b": "meta/muse-spark-open",
+    "kind": "cross"
+  },
+  {
+    "slug": "deepseek-deepseek-v4.1-flash-1017-vs-mistralai-pixtral-large-2502",
+    "a": "deepseek/deepseek-v4.1-flash-1017",
+    "b": "mistralai/pixtral-large-2502",
+    "kind": "cross"
+  },
+  {
+    "slug": "deepseek-deepseek-v4.1-flash-1017-vs-openai-gpt-6.2-astra",
+    "a": "deepseek/deepseek-v4.1-flash-1017",
+    "b": "openai/gpt-6.2-astra",
+    "kind": "cross"
+  },
+  {
+    "slug": "deepseek-deepseek-v4.1-flash-1017-vs-qwen-qwen3.8-max-prime",
+    "a": "deepseek/deepseek-v4.1-flash-1017",
+    "b": "qwen/qwen3.8-max-prime",
+    "kind": "cross"
+  },
+  {
+    "slug": "deepseek-deepseek-v4.1-flash-1017-vs-x-ai-grok-4.5",
+    "a": "deepseek/deepseek-v4.1-flash-1017",
+    "b": "x-ai/grok-4.5",
+    "kind": "cross"
+  },
+  {
+    "slug": "deepseek-deepseek-v4.1-flash-1017-vs-z-ai-glm-5.3-prime",
+    "a": "deepseek/deepseek-v4.1-flash-1017",
+    "b": "z-ai/glm-5.3-prime",
+    "kind": "cross"
+  },
+  {
     "slug": "deepseek-deepseek-v4.1-flash-vs-deepseek-deepseek-v4.1-flash-1017",
     "a": "deepseek/deepseek-v4.1-flash",
     "b": "deepseek/deepseek-v4.1-flash-1017",
@@ -154,48 +196,6 @@
     "a": "deepseek/deepseek-v4.1-flash",
     "b": "deepseek/deepseek-v4.1-flash-1214",
     "kind": "same"
-  },
-  {
-    "slug": "deepseek-deepseek-v4.1-flash-vs-google-gemini-4-neon",
-    "a": "deepseek/deepseek-v4.1-flash",
-    "b": "google/gemini-4-neon",
-    "kind": "cross"
-  },
-  {
-    "slug": "deepseek-deepseek-v4.1-flash-vs-meta-muse-spark-open",
-    "a": "deepseek/deepseek-v4.1-flash",
-    "b": "meta/muse-spark-open",
-    "kind": "cross"
-  },
-  {
-    "slug": "deepseek-deepseek-v4.1-flash-vs-mistralai-mistral-medium-3-5",
-    "a": "deepseek/deepseek-v4.1-flash",
-    "b": "mistralai/mistral-medium-3-5",
-    "kind": "cross"
-  },
-  {
-    "slug": "deepseek-deepseek-v4.1-flash-vs-openai-gpt-6.2-astra",
-    "a": "deepseek/deepseek-v4.1-flash",
-    "b": "openai/gpt-6.2-astra",
-    "kind": "cross"
-  },
-  {
-    "slug": "deepseek-deepseek-v4.1-flash-vs-qwen-qwen4-max",
-    "a": "deepseek/deepseek-v4.1-flash",
-    "b": "qwen/qwen4-max",
-    "kind": "cross"
-  },
-  {
-    "slug": "deepseek-deepseek-v4.1-flash-vs-x-ai-grok-4.5",
-    "a": "deepseek/deepseek-v4.1-flash",
-    "b": "x-ai/grok-4.5",
-    "kind": "cross"
-  },
-  {
-    "slug": "deepseek-deepseek-v4.1-flash-vs-z-ai-glm-5.3-prime",
-    "a": "deepseek/deepseek-v4.1-flash",
-    "b": "z-ai/glm-5.3-prime",
-    "kind": "cross"
   },
   {
     "slug": "google-gemini-4-hydrogen-vs-google-gemini-4-neon",
@@ -222,9 +222,9 @@
     "kind": "cross"
   },
   {
-    "slug": "google-gemini-4-neon-vs-mistralai-mistral-medium-3-5",
+    "slug": "google-gemini-4-neon-vs-mistralai-pixtral-large-2502",
     "a": "google/gemini-4-neon",
-    "b": "mistralai/mistral-medium-3-5",
+    "b": "mistralai/pixtral-large-2502",
     "kind": "cross"
   },
   {
@@ -234,9 +234,9 @@
     "kind": "cross"
   },
   {
-    "slug": "google-gemini-4-neon-vs-qwen-qwen4-max",
+    "slug": "google-gemini-4-neon-vs-qwen-qwen3.8-max-prime",
     "a": "google/gemini-4-neon",
-    "b": "qwen/qwen4-max",
+    "b": "qwen/qwen3.8-max-prime",
     "kind": "cross"
   },
   {
@@ -270,9 +270,9 @@
     "kind": "same"
   },
   {
-    "slug": "meta-muse-spark-open-vs-mistralai-mistral-medium-3-5",
+    "slug": "meta-muse-spark-open-vs-mistralai-pixtral-large-2502",
     "a": "meta/muse-spark-open",
-    "b": "mistralai/mistral-medium-3-5",
+    "b": "mistralai/pixtral-large-2502",
     "kind": "cross"
   },
   {
@@ -282,9 +282,9 @@
     "kind": "cross"
   },
   {
-    "slug": "meta-muse-spark-open-vs-qwen-qwen4-max",
+    "slug": "meta-muse-spark-open-vs-qwen-qwen3.8-max-prime",
     "a": "meta/muse-spark-open",
-    "b": "qwen/qwen4-max",
+    "b": "qwen/qwen3.8-max-prime",
     "kind": "cross"
   },
   {
@@ -300,44 +300,44 @@
     "kind": "cross"
   },
   {
-    "slug": "mistralai-mistral-large-4-0-vs-mistralai-mistral-medium-3-5",
-    "a": "mistralai/mistral-large-4-0",
-    "b": "mistralai/mistral-medium-3-5",
+    "slug": "mistralai-mistral-5-flash-vs-mistralai-mistral-5-nano",
+    "a": "mistralai/mistral-5-flash",
+    "b": "mistralai/mistral-5-nano",
     "kind": "same"
   },
   {
-    "slug": "mistralai-mistral-large-4-0-vs-mistralai-pixtral-large-2502",
-    "a": "mistralai/mistral-large-4-0",
+    "slug": "mistralai-mistral-5-flash-vs-mistralai-pixtral-large-2502",
+    "a": "mistralai/mistral-5-flash",
     "b": "mistralai/pixtral-large-2502",
     "kind": "same"
   },
   {
-    "slug": "mistralai-mistral-medium-3-5-vs-mistralai-pixtral-large-2502",
-    "a": "mistralai/mistral-medium-3-5",
+    "slug": "mistralai-mistral-5-nano-vs-mistralai-pixtral-large-2502",
+    "a": "mistralai/mistral-5-nano",
     "b": "mistralai/pixtral-large-2502",
     "kind": "same"
   },
   {
-    "slug": "mistralai-mistral-medium-3-5-vs-openai-gpt-6.2-astra",
-    "a": "mistralai/mistral-medium-3-5",
+    "slug": "mistralai-pixtral-large-2502-vs-openai-gpt-6.2-astra",
+    "a": "mistralai/pixtral-large-2502",
     "b": "openai/gpt-6.2-astra",
     "kind": "cross"
   },
   {
-    "slug": "mistralai-mistral-medium-3-5-vs-qwen-qwen4-max",
-    "a": "mistralai/mistral-medium-3-5",
-    "b": "qwen/qwen4-max",
+    "slug": "mistralai-pixtral-large-2502-vs-qwen-qwen3.8-max-prime",
+    "a": "mistralai/pixtral-large-2502",
+    "b": "qwen/qwen3.8-max-prime",
     "kind": "cross"
   },
   {
-    "slug": "mistralai-mistral-medium-3-5-vs-x-ai-grok-4.5",
-    "a": "mistralai/mistral-medium-3-5",
+    "slug": "mistralai-pixtral-large-2502-vs-x-ai-grok-4.5",
+    "a": "mistralai/pixtral-large-2502",
     "b": "x-ai/grok-4.5",
     "kind": "cross"
   },
   {
-    "slug": "mistralai-mistral-medium-3-5-vs-z-ai-glm-5.3-prime",
-    "a": "mistralai/mistral-medium-3-5",
+    "slug": "mistralai-pixtral-large-2502-vs-z-ai-glm-5.3-prime",
+    "a": "mistralai/pixtral-large-2502",
     "b": "z-ai/glm-5.3-prime",
     "kind": "cross"
   },
@@ -360,9 +360,9 @@
     "kind": "same"
   },
   {
-    "slug": "openai-gpt-6.2-astra-vs-qwen-qwen4-max",
+    "slug": "openai-gpt-6.2-astra-vs-qwen-qwen3.8-max-prime",
     "a": "openai/gpt-6.2-astra",
-    "b": "qwen/qwen4-max",
+    "b": "qwen/qwen3.8-max-prime",
     "kind": "cross"
   },
   {
@@ -378,34 +378,34 @@
     "kind": "cross"
   },
   {
-    "slug": "qwen-qwen3.8-flash-next-vs-qwen-qwen4-35b-a3b",
-    "a": "qwen/qwen3.8-flash-next",
+    "slug": "qwen-qwen3.8-max-prime-vs-qwen-qwen4-35b-a3b",
+    "a": "qwen/qwen3.8-max-prime",
     "b": "qwen/qwen4-35b-a3b",
     "kind": "same"
   },
   {
-    "slug": "qwen-qwen3.8-flash-next-vs-qwen-qwen4-max",
-    "a": "qwen/qwen3.8-flash-next",
+    "slug": "qwen-qwen3.8-max-prime-vs-qwen-qwen4-max",
+    "a": "qwen/qwen3.8-max-prime",
     "b": "qwen/qwen4-max",
     "kind": "same"
+  },
+  {
+    "slug": "qwen-qwen3.8-max-prime-vs-x-ai-grok-4.5",
+    "a": "qwen/qwen3.8-max-prime",
+    "b": "x-ai/grok-4.5",
+    "kind": "cross"
+  },
+  {
+    "slug": "qwen-qwen3.8-max-prime-vs-z-ai-glm-5.3-prime",
+    "a": "qwen/qwen3.8-max-prime",
+    "b": "z-ai/glm-5.3-prime",
+    "kind": "cross"
   },
   {
     "slug": "qwen-qwen4-35b-a3b-vs-qwen-qwen4-max",
     "a": "qwen/qwen4-35b-a3b",
     "b": "qwen/qwen4-max",
     "kind": "same"
-  },
-  {
-    "slug": "qwen-qwen4-max-vs-x-ai-grok-4.5",
-    "a": "qwen/qwen4-max",
-    "b": "x-ai/grok-4.5",
-    "kind": "cross"
-  },
-  {
-    "slug": "qwen-qwen4-max-vs-z-ai-glm-5.3-prime",
-    "a": "qwen/qwen4-max",
-    "b": "z-ai/glm-5.3-prime",
-    "kind": "cross"
   },
   {
     "slug": "x-ai-grok-4.5-vs-x-ai-grok-4.6",
