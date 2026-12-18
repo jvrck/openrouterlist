@@ -198,15 +198,9 @@
     "kind": "same"
   },
   {
-    "slug": "google-gemini-4-hydrogen-vs-google-gemini-4-neon",
-    "a": "google/gemini-4-hydrogen",
-    "b": "google/gemini-4-neon",
-    "kind": "same"
-  },
-  {
-    "slug": "google-gemini-4-hydrogen-vs-google-gemini-nano-banana-3",
-    "a": "google/gemini-4-hydrogen",
-    "b": "google/gemini-nano-banana-3",
+    "slug": "google-gemini-4-neon-vs-google-gemini-helium",
+    "a": "google/gemini-4-neon",
+    "b": "google/gemini-helium",
     "kind": "same"
   },
   {
@@ -250,6 +244,12 @@
     "a": "google/gemini-4-neon",
     "b": "z-ai/glm-5.3-prime",
     "kind": "cross"
+  },
+  {
+    "slug": "google-gemini-helium-vs-google-gemini-nano-banana-3",
+    "a": "google/gemini-helium",
+    "b": "google/gemini-nano-banana-3",
+    "kind": "same"
   },
   {
     "slug": "meta-muse-ember-1.1-vs-meta-muse-spark-open",
