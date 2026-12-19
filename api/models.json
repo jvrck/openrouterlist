@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-19T04:31:01Z",
+  "updated": "2026-12-19T16:51:55Z",
   "source": "https://openrouter.ai/api/v1/models",
-  "count": 477,
+  "count": 479,
   "models": [
     {
       "id": "aion-labs/aion-2.0",
@@ -1918,7 +1918,7 @@
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "url": "https://openrouterlist.jvrck.com/m/deepseek/deepseek-v4.1-flash-1214/",
-      "prompt_per_1m": 0.034,
+      "prompt_per_1m": 0.15,
       "completion_per_1m": 0.6,
       "pricing": "fixed",
       "context_length": 1048576,
@@ -1943,8 +1943,8 @@
       "id": "deepseek/deepseek-v4.1-flash-1214:batch",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
       "url": "https://openrouterlist.jvrck.com/m/deepseek/deepseek-v4.1-flash-1214-batch/",
-      "prompt_per_1m": 0.048,
-      "completion_per_1m": 0.19,
+      "prompt_per_1m": 0.05,
+      "completion_per_1m": 0.15,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -3272,7 +3272,7 @@
       "name": "Google: Gemma 3 27B",
       "url": "https://openrouterlist.jvrck.com/m/google/gemma-3-27b-it/",
       "prompt_per_1m": 0.08,
-      "completion_per_1m": 0.45,
+      "completion_per_1m": 0.16,
       "pricing": "fixed",
       "context_length": 131072,
       "capabilities": {
@@ -4119,6 +4119,32 @@
       "expiration_date": null
     },
     {
+      "id": "meta/muse-glimmer-1.5",
+      "name": "Meta: Muse Glimmer 1.5",
+      "url": "https://openrouterlist.jvrck.com/m/meta/muse-glimmer-1.5/",
+      "prompt_per_1m": 0.3,
+      "completion_per_1m": 1.2,
+      "pricing": "fixed",
+      "context_length": 1048576,
+      "capabilities": {
+        "tool_calling": true,
+        "structured_outputs": true,
+        "reasoning": true,
+        "response_format": true,
+        "web_search": false
+      },
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "created": "2026-12-18T21:52:37Z",
+      "expiration_date": null
+    },
+    {
       "id": "meta/muse-glimmer-30b",
       "name": "Meta: Muse Glimmer 30B",
       "url": "https://openrouterlist.jvrck.com/m/meta/muse-glimmer-30b/",
@@ -4407,8 +4433,8 @@
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax: MiniMax M3.1 Flash",
       "url": "https://openrouterlist.jvrck.com/m/minimax/minimax-m3.1-flash/",
-      "prompt_per_1m": 0.15,
-      "completion_per_1m": 0.6,
+      "prompt_per_1m": 0.075,
+      "completion_per_1m": 0.3,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -9016,8 +9042,8 @@
       "id": "qwen/qwen3.5-9b",
       "name": "Qwen: Qwen3.5-9B",
       "url": "https://openrouterlist.jvrck.com/m/qwen/qwen3.5-9b/",
-      "prompt_per_1m": 0.06,
-      "completion_per_1m": 0.088,
+      "prompt_per_1m": 0.07,
+      "completion_per_1m": 0.103,
       "pricing": "fixed",
       "context_length": 262144,
       "capabilities": {
@@ -9172,8 +9198,8 @@
       "id": "qwen/qwen3.6-35b-a3b",
       "name": "Qwen: Qwen3.6 35B A3B",
       "url": "https://openrouterlist.jvrck.com/m/qwen/qwen3.6-35b-a3b/",
-      "prompt_per_1m": 0.111,
-      "completion_per_1m": 0.835,
+      "prompt_per_1m": 0.12,
+      "completion_per_1m": 0.9,
       "pricing": "fixed",
       "context_length": 262144,
       "capabilities": {
@@ -9585,6 +9611,32 @@
       "url": "https://openrouterlist.jvrck.com/m/qwen/qwen4-35b-a3b/",
       "prompt_per_1m": 0.02,
       "completion_per_1m": 0.15,
+      "pricing": "fixed",
+      "context_length": 1048576,
+      "capabilities": {
+        "tool_calling": true,
+        "structured_outputs": true,
+        "reasoning": true,
+        "response_format": true,
+        "web_search": false
+      },
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "created": "2026-12-04T02:21:08Z",
+      "expiration_date": null
+    },
+    {
+      "id": "qwen/qwen4-35b-a3b:batch",
+      "name": "Qwen: Qwen4 35B A3B (batch)",
+      "url": "https://openrouterlist.jvrck.com/m/qwen/qwen4-35b-a3b-batch/",
+      "prompt_per_1m": 0.03,
+      "completion_per_1m": 0.18,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -11572,7 +11624,7 @@
       "id": "~deepseek/deepseek-flash-latest",
       "name": "DeepSeek: DeepSeek Flash Latest",
       "url": "https://openrouterlist.jvrck.com/m/-deepseek/deepseek-flash-latest/",
-      "prompt_per_1m": 0.034,
+      "prompt_per_1m": 0.15,
       "completion_per_1m": 0.6,
       "pricing": "fixed",
       "context_length": 1048576,
