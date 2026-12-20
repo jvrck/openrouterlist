@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-20T04:17:43Z",
+  "updated": "2026-12-20T17:06:43Z",
   "source": "https://openrouter.ai/api/v1/models",
   "count": 479,
   "models": [
@@ -152,8 +152,8 @@
       "id": "amazon/ergo-1.0",
       "name": "Amazon Ergo",
       "url": "https://openrouterlist.jvrck.com/m/amazon/ergo-1.0/",
-      "prompt_per_1m": 0.78,
-      "completion_per_1m": 2.34,
+      "prompt_per_1m": 1,
+      "completion_per_1m": 3,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -1943,8 +1943,8 @@
       "id": "deepseek/deepseek-v4.1-flash-1214:batch",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
       "url": "https://openrouterlist.jvrck.com/m/deepseek/deepseek-v4.1-flash-1214-batch/",
-      "prompt_per_1m": 0.05,
-      "completion_per_1m": 0.15,
+      "prompt_per_1m": 0.045,
+      "completion_per_1m": 0.2,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -3296,8 +3296,8 @@
       "id": "google/gemma-3-4b-it",
       "name": "Google: Gemma 3 4B",
       "url": "https://openrouterlist.jvrck.com/m/google/gemma-3-4b-it/",
-      "prompt_per_1m": 0.05,
-      "completion_per_1m": 0.1,
+      "prompt_per_1m": 0.04,
+      "completion_per_1m": 0.05,
       "pricing": "fixed",
       "context_length": 131072,
       "capabilities": {
@@ -4433,8 +4433,8 @@
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax: MiniMax M3.1 Flash",
       "url": "https://openrouterlist.jvrck.com/m/minimax/minimax-m3.1-flash/",
-      "prompt_per_1m": 0.15,
-      "completion_per_1m": 0.6,
+      "prompt_per_1m": 0.075,
+      "completion_per_1m": 0.3,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -5039,8 +5039,8 @@
       "id": "moonshotai/kimi-k2.5",
       "name": "MoonshotAI: Kimi K2.5",
       "url": "https://openrouterlist.jvrck.com/m/moonshotai/kimi-k2.5/",
-      "prompt_per_1m": 0.6,
-      "completion_per_1m": 3,
+      "prompt_per_1m": 0.5,
+      "completion_per_1m": 2.5,
       "pricing": "fixed",
       "context_length": 262144,
       "capabilities": {
@@ -8990,8 +8990,8 @@
       "id": "qwen/qwen3.5-35b-a3b",
       "name": "Qwen: Qwen3.5-35B-A3B",
       "url": "https://openrouterlist.jvrck.com/m/qwen/qwen3.5-35b-a3b/",
-      "prompt_per_1m": 0.15,
-      "completion_per_1m": 1,
+      "prompt_per_1m": 0.065,
+      "completion_per_1m": 0.75,
       "pricing": "fixed",
       "context_length": 262144,
       "capabilities": {
@@ -11170,8 +11170,8 @@
       "id": "z-ai/glm-5.1",
       "name": "Z.ai: GLM 5.1",
       "url": "https://openrouterlist.jvrck.com/m/z-ai/glm-5.1/",
-      "prompt_per_1m": 0.94,
-      "completion_per_1m": 2.95,
+      "prompt_per_1m": 0.966,
+      "completion_per_1m": 3.036,
       "pricing": "fixed",
       "context_length": 204800,
       "capabilities": {
@@ -11194,8 +11194,8 @@
       "id": "z-ai/glm-5.1:tee",
       "name": "Z.ai: GLM 5.1 (TEE)",
       "url": "https://openrouterlist.jvrck.com/m/z-ai/glm-5.1-tee/",
-      "prompt_per_1m": 0.94,
-      "completion_per_1m": 2.95,
+      "prompt_per_1m": 1.25,
+      "completion_per_1m": 4,
       "pricing": "fixed",
       "context_length": 202752,
       "capabilities": {
