@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-22T06:00:29Z",
+  "updated": "2026-12-22T19:02:48Z",
   "source": "https://openrouter.ai/api/v1/models",
   "count": 488,
   "models": [
@@ -176,8 +176,8 @@
       "id": "amazon/ergo-1.0:batch",
       "name": "Amazon Ergo (batch)",
       "url": "https://openrouterlist.jvrck.com/m/amazon/ergo-1.0-batch/",
-      "prompt_per_1m": 0.45,
-      "completion_per_1m": 1.35,
+      "prompt_per_1m": 0.47,
+      "completion_per_1m": 1.467,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -1024,6 +1024,32 @@
       "expiration_date": null
     },
     {
+      "id": "anthropic/claude-opus-5.6:batch",
+      "name": "Anthropic: Claude Opus 5.6 (batch)",
+      "url": "https://openrouterlist.jvrck.com/m/anthropic/claude-opus-5.6-batch/",
+      "prompt_per_1m": 2,
+      "completion_per_1m": 10,
+      "pricing": "fixed",
+      "context_length": 1000000,
+      "capabilities": {
+        "tool_calling": true,
+        "structured_outputs": true,
+        "reasoning": true,
+        "response_format": true,
+        "web_search": false
+      },
+      "input_modalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "created": "2026-12-21T18:22:39Z",
+      "expiration_date": null
+    },
+    {
       "id": "anthropic/claude-opus-5:batch",
       "name": "Anthropic: Claude Opus 5 (batch)",
       "url": "https://openrouterlist.jvrck.com/m/anthropic/claude-opus-5-batch/",
@@ -1211,6 +1237,32 @@
       "url": "https://openrouterlist.jvrck.com/m/anthropic/claude-sonnet-5.6/",
       "prompt_per_1m": 2,
       "completion_per_1m": 10,
+      "pricing": "fixed",
+      "context_length": 1000000,
+      "capabilities": {
+        "tool_calling": true,
+        "structured_outputs": true,
+        "reasoning": true,
+        "response_format": true,
+        "web_search": false
+      },
+      "input_modalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "created": "2026-12-21T18:22:38Z",
+      "expiration_date": null
+    },
+    {
+      "id": "anthropic/claude-sonnet-5.6:batch",
+      "name": "Anthropic: Claude Sonnet 5.6 (batch)",
+      "url": "https://openrouterlist.jvrck.com/m/anthropic/claude-sonnet-5.6-batch/",
+      "prompt_per_1m": 1,
+      "completion_per_1m": 5,
       "pricing": "fixed",
       "context_length": 1000000,
       "capabilities": {
@@ -1822,8 +1874,8 @@
       "id": "deepseek/deepseek-v4-pro",
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "url": "https://openrouterlist.jvrck.com/m/deepseek/deepseek-v4-pro/",
-      "prompt_per_1m": 0.888188,
-      "completion_per_1m": 1.5082,
+      "prompt_per_1m": 0.7843,
+      "completion_per_1m": 1.5734,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -1970,8 +2022,8 @@
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "url": "https://openrouterlist.jvrck.com/m/deepseek/deepseek-v4.1-flash-1214/",
-      "prompt_per_1m": 0.034,
-      "completion_per_1m": 0.46,
+      "prompt_per_1m": 0.15,
+      "completion_per_1m": 0.6,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -1996,7 +2048,7 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
       "url": "https://openrouterlist.jvrck.com/m/deepseek/deepseek-v4.1-flash-1214-batch/",
       "prompt_per_1m": 0.045,
-      "completion_per_1m": 0.196,
+      "completion_per_1m": 0.147,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -3324,7 +3376,7 @@
       "name": "Google: Gemma 3 27B",
       "url": "https://openrouterlist.jvrck.com/m/google/gemma-3-27b-it/",
       "prompt_per_1m": 0.08,
-      "completion_per_1m": 0.16,
+      "completion_per_1m": 0.45,
       "pricing": "fixed",
       "context_length": 131072,
       "capabilities": {
@@ -3373,8 +3425,8 @@
       "id": "google/gemma-4-26b-a4b-it",
       "name": "Google: Gemma 4 26B A4B ",
       "url": "https://openrouterlist.jvrck.com/m/google/gemma-4-26b-a4b-it/",
-      "prompt_per_1m": 0.06375,
-      "completion_per_1m": 0.19125,
+      "prompt_per_1m": 0.075,
+      "completion_per_1m": 0.225,
       "pricing": "fixed",
       "context_length": 262144,
       "capabilities": {
@@ -3649,30 +3701,6 @@
         "text"
       ],
       "created": "2026-08-31T20:06:20Z",
-      "expiration_date": null
-    },
-    {
-      "id": "inclusionai/ling-3.0-flash",
-      "name": "inclusionAI: Ling 3.0 Flash",
-      "url": "https://openrouterlist.jvrck.com/m/inclusionai/ling-3.0-flash/",
-      "prompt_per_1m": 0.021,
-      "completion_per_1m": 0.063,
-      "pricing": "fixed",
-      "context_length": 262144,
-      "capabilities": {
-        "tool_calling": true,
-        "structured_outputs": true,
-        "reasoning": true,
-        "response_format": true,
-        "web_search": false
-      },
-      "input_modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "created": "2026-07-23T14:56:20Z",
       "expiration_date": null
     },
     {
@@ -4485,8 +4513,8 @@
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax: MiniMax M3.1 Flash",
       "url": "https://openrouterlist.jvrck.com/m/minimax/minimax-m3.1-flash/",
-      "prompt_per_1m": 0.15,
-      "completion_per_1m": 0.6,
+      "prompt_per_1m": 0.075,
+      "completion_per_1m": 0.3,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -5437,54 +5465,6 @@
         "text"
       ],
       "created": "2026-12-17T10:50:10Z",
-      "expiration_date": null
-    },
-    {
-      "id": "nousresearch/hermes-4-405b",
-      "name": "Nous: Hermes 4 405B",
-      "url": "https://openrouterlist.jvrck.com/m/nousresearch/hermes-4-405b/",
-      "prompt_per_1m": 1,
-      "completion_per_1m": 3,
-      "pricing": "fixed",
-      "context_length": 131072,
-      "capabilities": {
-        "tool_calling": false,
-        "structured_outputs": true,
-        "reasoning": true,
-        "response_format": true,
-        "web_search": false
-      },
-      "input_modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "created": "2025-08-26T19:11:03Z",
-      "expiration_date": null
-    },
-    {
-      "id": "nvidia/nemotron-3-nano-30b-a3b",
-      "name": "NVIDIA: Nemotron 3 Nano 30B A3B",
-      "url": "https://openrouterlist.jvrck.com/m/nvidia/nemotron-3-nano-30b-a3b/",
-      "prompt_per_1m": 0.06,
-      "completion_per_1m": 0.24,
-      "pricing": "fixed",
-      "context_length": 262144,
-      "capabilities": {
-        "tool_calling": true,
-        "structured_outputs": true,
-        "reasoning": true,
-        "response_format": true,
-        "web_search": false
-      },
-      "input_modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "created": "2025-12-14T16:54:35Z",
       "expiration_date": null
     },
     {
@@ -8324,6 +8304,31 @@
       "expiration_date": null
     },
     {
+      "id": "particle-ai/particle-1:free",
+      "name": "Particle AI: Particle-1 (free)",
+      "url": "https://openrouterlist.jvrck.com/m/particle-ai/particle-1-free/",
+      "prompt_per_1m": 0,
+      "completion_per_1m": 0,
+      "pricing": "free",
+      "context_length": 1048576,
+      "capabilities": {
+        "tool_calling": true,
+        "structured_outputs": true,
+        "reasoning": true,
+        "response_format": true,
+        "web_search": false
+      },
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "created": "2026-10-28T17:18:13Z",
+      "expiration_date": null
+    },
+    {
       "id": "perceptron/perceptron-mk1",
       "name": "Perceptron: Perceptron Mk1",
       "url": "https://openrouterlist.jvrck.com/m/perceptron/perceptron-mk1/",
@@ -10186,12 +10191,12 @@
       "expiration_date": null
     },
     {
-      "id": "scaledown/toolcall-fast:free",
-      "name": "ScaleDown: Toolcall Fast (free)",
-      "url": "https://openrouterlist.jvrck.com/m/scaledown/toolcall-fast-free/",
-      "prompt_per_1m": 0,
+      "id": "scaledown/toolcall-fast",
+      "name": "ScaleDown: Toolcall Fast",
+      "url": "https://openrouterlist.jvrck.com/m/scaledown/toolcall-fast/",
+      "prompt_per_1m": 0.04,
       "completion_per_1m": 0,
-      "pricing": "free",
+      "pricing": "fixed",
       "context_length": 100000,
       "capabilities": {
         "tool_calling": true,
@@ -11323,8 +11328,8 @@
       "id": "z-ai/glm-5.1",
       "name": "Z.ai: GLM 5.1",
       "url": "https://openrouterlist.jvrck.com/m/z-ai/glm-5.1/",
-      "prompt_per_1m": 0.966,
-      "completion_per_1m": 3.036,
+      "prompt_per_1m": 1.25,
+      "completion_per_1m": 4,
       "pricing": "fixed",
       "context_length": 204800,
       "capabilities": {
@@ -11801,8 +11806,8 @@
       "id": "~deepseek/deepseek-flash-latest",
       "name": "DeepSeek: DeepSeek Flash Latest",
       "url": "https://openrouterlist.jvrck.com/m/-deepseek/deepseek-flash-latest/",
-      "prompt_per_1m": 0.034,
-      "completion_per_1m": 0.46,
+      "prompt_per_1m": 0.15,
+      "completion_per_1m": 0.6,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
