@@ -48,9 +48,9 @@
     "kind": "cross"
   },
   {
-    "slug": "aion-labs-aion-3.5-vs-openai-gpt-6.2-astra",
+    "slug": "aion-labs-aion-3.5-vs-openai-gpt-6.2-cyber",
     "a": "aion-labs/aion-3.5",
-    "b": "openai/gpt-6.2-astra",
+    "b": "openai/gpt-6.2-cyber",
     "kind": "cross"
   },
   {
@@ -108,9 +108,9 @@
     "kind": "cross"
   },
   {
-    "slug": "anthropic-claude-fable-5.2-vs-openai-gpt-6.2-astra",
+    "slug": "anthropic-claude-fable-5.2-vs-openai-gpt-6.2-cyber",
     "a": "anthropic/claude-fable-5.2",
-    "b": "openai/gpt-6.2-astra",
+    "b": "openai/gpt-6.2-cyber",
     "kind": "cross"
   },
   {
@@ -174,9 +174,9 @@
     "kind": "cross"
   },
   {
-    "slug": "deepseek-deepseek-v4.1-flash-vs-openai-gpt-6.2-astra",
+    "slug": "deepseek-deepseek-v4.1-flash-vs-openai-gpt-6.2-cyber",
     "a": "deepseek/deepseek-v4.1-flash",
-    "b": "openai/gpt-6.2-astra",
+    "b": "openai/gpt-6.2-cyber",
     "kind": "cross"
   },
   {
@@ -222,9 +222,9 @@
     "kind": "cross"
   },
   {
-    "slug": "google-gemini-4-neon-vs-openai-gpt-6.2-astra",
+    "slug": "google-gemini-4-neon-vs-openai-gpt-6.2-cyber",
     "a": "google/gemini-4-neon",
-    "b": "openai/gpt-6.2-astra",
+    "b": "openai/gpt-6.2-cyber",
     "kind": "cross"
   },
   {
@@ -276,9 +276,9 @@
     "kind": "cross"
   },
   {
-    "slug": "meta-muse-glimmer-1.5-vs-openai-gpt-6.2-astra",
+    "slug": "meta-muse-glimmer-1.5-vs-openai-gpt-6.2-cyber",
     "a": "meta/muse-glimmer-1.5",
-    "b": "openai/gpt-6.2-astra",
+    "b": "openai/gpt-6.2-cyber",
     "kind": "cross"
   },
   {
@@ -318,9 +318,9 @@
     "kind": "same"
   },
   {
-    "slug": "mistralai-pixtral-large-2502-vs-openai-gpt-6.2-astra",
+    "slug": "mistralai-pixtral-large-2502-vs-openai-gpt-6.2-cyber",
     "a": "mistralai/pixtral-large-2502",
-    "b": "openai/gpt-6.2-astra",
+    "b": "openai/gpt-6.2-cyber",
     "kind": "cross"
   },
   {
@@ -342,38 +342,38 @@
     "kind": "cross"
   },
   {
+    "slug": "openai-gpt-6.2-astra-pro-vs-openai-gpt-6.2-cyber",
+    "a": "openai/gpt-6.2-astra-pro",
+    "b": "openai/gpt-6.2-cyber",
+    "kind": "same"
+  },
+  {
     "slug": "openai-gpt-6.2-astra-pro-vs-openai-gpt-6.3-astra",
     "a": "openai/gpt-6.2-astra-pro",
     "b": "openai/gpt-6.3-astra",
     "kind": "same"
   },
   {
-    "slug": "openai-gpt-6.2-astra-vs-openai-gpt-6.2-astra-pro",
-    "a": "openai/gpt-6.2-astra",
-    "b": "openai/gpt-6.2-astra-pro",
-    "kind": "same"
-  },
-  {
-    "slug": "openai-gpt-6.2-astra-vs-openai-gpt-6.3-astra",
-    "a": "openai/gpt-6.2-astra",
+    "slug": "openai-gpt-6.2-cyber-vs-openai-gpt-6.3-astra",
+    "a": "openai/gpt-6.2-cyber",
     "b": "openai/gpt-6.3-astra",
     "kind": "same"
   },
   {
-    "slug": "openai-gpt-6.2-astra-vs-qwen-qwen3.8-max-prime",
-    "a": "openai/gpt-6.2-astra",
+    "slug": "openai-gpt-6.2-cyber-vs-qwen-qwen3.8-max-prime",
+    "a": "openai/gpt-6.2-cyber",
     "b": "qwen/qwen3.8-max-prime",
     "kind": "cross"
   },
   {
-    "slug": "openai-gpt-6.2-astra-vs-x-ai-grok-4.5",
-    "a": "openai/gpt-6.2-astra",
+    "slug": "openai-gpt-6.2-cyber-vs-x-ai-grok-4.5",
+    "a": "openai/gpt-6.2-cyber",
     "b": "x-ai/grok-4.5",
     "kind": "cross"
   },
   {
-    "slug": "openai-gpt-6.2-astra-vs-z-ai-glm-5.3-prime",
-    "a": "openai/gpt-6.2-astra",
+    "slug": "openai-gpt-6.2-cyber-vs-z-ai-glm-5.3-prime",
+    "a": "openai/gpt-6.2-cyber",
     "b": "z-ai/glm-5.3-prime",
     "kind": "cross"
   },

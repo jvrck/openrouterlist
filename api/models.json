@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-21T20:58:14Z",
+  "updated": "2026-12-22T06:00:29Z",
   "source": "https://openrouter.ai/api/v1/models",
-  "count": 487,
+  "count": 488,
   "models": [
     {
       "id": "aion-labs/aion-2.0",
@@ -176,8 +176,8 @@
       "id": "amazon/ergo-1.0:batch",
       "name": "Amazon Ergo (batch)",
       "url": "https://openrouterlist.jvrck.com/m/amazon/ergo-1.0-batch/",
-      "prompt_per_1m": 0.5,
-      "completion_per_1m": 1.5,
+      "prompt_per_1m": 0.45,
+      "completion_per_1m": 1.35,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -1822,8 +1822,8 @@
       "id": "deepseek/deepseek-v4-pro",
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "url": "https://openrouterlist.jvrck.com/m/deepseek/deepseek-v4-pro/",
-      "prompt_per_1m": 0.77585,
-      "completion_per_1m": 1.5863,
+      "prompt_per_1m": 0.888188,
+      "completion_per_1m": 1.5082,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -1971,7 +1971,7 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "url": "https://openrouterlist.jvrck.com/m/deepseek/deepseek-v4.1-flash-1214/",
       "prompt_per_1m": 0.034,
-      "completion_per_1m": 0.6,
+      "completion_per_1m": 0.46,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -3348,8 +3348,8 @@
       "id": "google/gemma-3-4b-it",
       "name": "Google: Gemma 3 4B",
       "url": "https://openrouterlist.jvrck.com/m/google/gemma-3-4b-it/",
-      "prompt_per_1m": 0.05,
-      "completion_per_1m": 0.1,
+      "prompt_per_1m": 0.04,
+      "completion_per_1m": 0.05,
       "pricing": "fixed",
       "context_length": 131072,
       "capabilities": {
@@ -4485,8 +4485,8 @@
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax: MiniMax M3.1 Flash",
       "url": "https://openrouterlist.jvrck.com/m/minimax/minimax-m3.1-flash/",
-      "prompt_per_1m": 0.075,
-      "completion_per_1m": 0.3,
+      "prompt_per_1m": 0.15,
+      "completion_per_1m": 0.6,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -7735,6 +7735,30 @@
       "expiration_date": null
     },
     {
+      "id": "openai/gpt-6.2-cyber",
+      "name": "OpenAI: GPT-6.2 Cyber",
+      "url": "https://openrouterlist.jvrck.com/m/openai/gpt-6.2-cyber/",
+      "prompt_per_1m": 40,
+      "completion_per_1m": 200,
+      "pricing": "fixed",
+      "context_length": 1050000,
+      "capabilities": {
+        "tool_calling": false,
+        "structured_outputs": true,
+        "reasoning": true,
+        "response_format": true,
+        "web_search": false
+      },
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "created": "2026-12-21T21:25:42Z",
+      "expiration_date": null
+    },
+    {
       "id": "openai/gpt-6.2-sol",
       "name": "OpenAI: GPT-6.2 Sol",
       "url": "https://openrouterlist.jvrck.com/m/openai/gpt-6.2-sol/",
@@ -7974,8 +7998,8 @@
       "id": "openai/gpt-oss-120b",
       "name": "OpenAI: gpt-oss-120b",
       "url": "https://openrouterlist.jvrck.com/m/openai/gpt-oss-120b/",
-      "prompt_per_1m": 0.037,
-      "completion_per_1m": 0.17,
+      "prompt_per_1m": 0.09,
+      "completion_per_1m": 0.36,
       "pricing": "fixed",
       "context_length": 131072,
       "capabilities": {
@@ -9120,8 +9144,8 @@
       "id": "qwen/qwen3.5-9b",
       "name": "Qwen: Qwen3.5-9B",
       "url": "https://openrouterlist.jvrck.com/m/qwen/qwen3.5-9b/",
-      "prompt_per_1m": 0.073,
-      "completion_per_1m": 0.108,
+      "prompt_per_1m": 0.085,
+      "completion_per_1m": 0.125,
       "pricing": "fixed",
       "context_length": 262144,
       "capabilities": {
@@ -11395,8 +11419,8 @@
       "id": "z-ai/glm-5.3-flash",
       "name": "Z.ai: GLM 5.3 Flash",
       "url": "https://openrouterlist.jvrck.com/m/z-ai/glm-5.3-flash/",
-      "prompt_per_1m": 0.042,
-      "completion_per_1m": 0.184,
+      "prompt_per_1m": 0.11,
+      "completion_per_1m": 0.6,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -11778,7 +11802,7 @@
       "name": "DeepSeek: DeepSeek Flash Latest",
       "url": "https://openrouterlist.jvrck.com/m/-deepseek/deepseek-flash-latest/",
       "prompt_per_1m": 0.034,
-      "completion_per_1m": 0.6,
+      "completion_per_1m": 0.46,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -12325,8 +12349,8 @@
       "id": "~z-ai/glm-flash-latest",
       "name": "Z.ai: GLM Flash Latest",
       "url": "https://openrouterlist.jvrck.com/m/-z-ai/glm-flash-latest/",
-      "prompt_per_1m": 0.042,
-      "completion_per_1m": 0.184,
+      "prompt_per_1m": 0.11,
+      "completion_per_1m": 0.6,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
