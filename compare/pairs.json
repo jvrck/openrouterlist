@@ -24,9 +24,9 @@
     "kind": "cross"
   },
   {
-    "slug": "aion-labs-aion-3.5-vs-deepseek-deepseek-v4.1-flash-1214",
+    "slug": "aion-labs-aion-3.5-vs-deepseek-deepseek-v4.1-flash",
     "a": "aion-labs/aion-3.5",
-    "b": "deepseek/deepseek-v4.1-flash-1214",
+    "b": "deepseek/deepseek-v4.1-flash",
     "kind": "cross"
   },
   {
@@ -84,9 +84,9 @@
     "kind": "same"
   },
   {
-    "slug": "anthropic-claude-fable-5.2-vs-deepseek-deepseek-v4.1-flash-1214",
+    "slug": "anthropic-claude-fable-5.2-vs-deepseek-deepseek-v4.1-flash",
     "a": "anthropic/claude-fable-5.2",
-    "b": "deepseek/deepseek-v4.1-flash-1214",
+    "b": "deepseek/deepseek-v4.1-flash",
     "kind": "cross"
   },
   {
@@ -144,48 +144,6 @@
     "kind": "same"
   },
   {
-    "slug": "deepseek-deepseek-v4.1-flash-1214-vs-google-gemini-4-neon",
-    "a": "deepseek/deepseek-v4.1-flash-1214",
-    "b": "google/gemini-4-neon",
-    "kind": "cross"
-  },
-  {
-    "slug": "deepseek-deepseek-v4.1-flash-1214-vs-meta-muse-glimmer-1.5",
-    "a": "deepseek/deepseek-v4.1-flash-1214",
-    "b": "meta/muse-glimmer-1.5",
-    "kind": "cross"
-  },
-  {
-    "slug": "deepseek-deepseek-v4.1-flash-1214-vs-mistralai-pixtral-large-2502",
-    "a": "deepseek/deepseek-v4.1-flash-1214",
-    "b": "mistralai/pixtral-large-2502",
-    "kind": "cross"
-  },
-  {
-    "slug": "deepseek-deepseek-v4.1-flash-1214-vs-openai-gpt-6.2-cyber",
-    "a": "deepseek/deepseek-v4.1-flash-1214",
-    "b": "openai/gpt-6.2-cyber",
-    "kind": "cross"
-  },
-  {
-    "slug": "deepseek-deepseek-v4.1-flash-1214-vs-qwen-qwen3.8-max-prime",
-    "a": "deepseek/deepseek-v4.1-flash-1214",
-    "b": "qwen/qwen3.8-max-prime",
-    "kind": "cross"
-  },
-  {
-    "slug": "deepseek-deepseek-v4.1-flash-1214-vs-x-ai-grok-4.5",
-    "a": "deepseek/deepseek-v4.1-flash-1214",
-    "b": "x-ai/grok-4.5",
-    "kind": "cross"
-  },
-  {
-    "slug": "deepseek-deepseek-v4.1-flash-1214-vs-z-ai-glm-5.3-prime",
-    "a": "deepseek/deepseek-v4.1-flash-1214",
-    "b": "z-ai/glm-5.3-prime",
-    "kind": "cross"
-  },
-  {
     "slug": "deepseek-deepseek-v4.1-flash-vs-deepseek-deepseek-v4.1-flash-1017",
     "a": "deepseek/deepseek-v4.1-flash",
     "b": "deepseek/deepseek-v4.1-flash-1017",
@@ -196,6 +154,48 @@
     "a": "deepseek/deepseek-v4.1-flash",
     "b": "deepseek/deepseek-v4.1-flash-1214",
     "kind": "same"
+  },
+  {
+    "slug": "deepseek-deepseek-v4.1-flash-vs-google-gemini-4-neon",
+    "a": "deepseek/deepseek-v4.1-flash",
+    "b": "google/gemini-4-neon",
+    "kind": "cross"
+  },
+  {
+    "slug": "deepseek-deepseek-v4.1-flash-vs-meta-muse-glimmer-1.5",
+    "a": "deepseek/deepseek-v4.1-flash",
+    "b": "meta/muse-glimmer-1.5",
+    "kind": "cross"
+  },
+  {
+    "slug": "deepseek-deepseek-v4.1-flash-vs-mistralai-pixtral-large-2502",
+    "a": "deepseek/deepseek-v4.1-flash",
+    "b": "mistralai/pixtral-large-2502",
+    "kind": "cross"
+  },
+  {
+    "slug": "deepseek-deepseek-v4.1-flash-vs-openai-gpt-6.2-cyber",
+    "a": "deepseek/deepseek-v4.1-flash",
+    "b": "openai/gpt-6.2-cyber",
+    "kind": "cross"
+  },
+  {
+    "slug": "deepseek-deepseek-v4.1-flash-vs-qwen-qwen3.8-max-prime",
+    "a": "deepseek/deepseek-v4.1-flash",
+    "b": "qwen/qwen3.8-max-prime",
+    "kind": "cross"
+  },
+  {
+    "slug": "deepseek-deepseek-v4.1-flash-vs-x-ai-grok-4.5",
+    "a": "deepseek/deepseek-v4.1-flash",
+    "b": "x-ai/grok-4.5",
+    "kind": "cross"
+  },
+  {
+    "slug": "deepseek-deepseek-v4.1-flash-vs-z-ai-glm-5.3-prime",
+    "a": "deepseek/deepseek-v4.1-flash",
+    "b": "z-ai/glm-5.3-prime",
+    "kind": "cross"
   },
   {
     "slug": "google-gemini-4-neon-vs-google-gemini-helium",
