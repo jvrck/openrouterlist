@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-23T05:25:06Z",
+  "updated": "2026-12-23T18:53:47Z",
   "source": "https://openrouter.ai/api/v1/models",
-  "count": 488,
+  "count": 489,
   "models": [
     {
       "id": "aion-labs/aion-2.0",
@@ -176,8 +176,8 @@
       "id": "amazon/ergo-1.0:batch",
       "name": "Amazon Ergo (batch)",
       "url": "https://openrouterlist.jvrck.com/m/amazon/ergo-1.0-batch/",
-      "prompt_per_1m": 0.448,
-      "completion_per_1m": 1.357,
+      "prompt_per_1m": 0.485,
+      "completion_per_1m": 1.466,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -1874,8 +1874,8 @@
       "id": "deepseek/deepseek-v4-pro",
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "url": "https://openrouterlist.jvrck.com/m/deepseek/deepseek-v4-pro/",
-      "prompt_per_1m": 0.888188,
-      "completion_per_1m": 1.5082,
+      "prompt_per_1m": 0.76571,
+      "completion_per_1m": 1.5863,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -2022,8 +2022,8 @@
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "url": "https://openrouterlist.jvrck.com/m/deepseek/deepseek-v4.1-flash-1214/",
-      "prompt_per_1m": 0.034,
-      "completion_per_1m": 0.46,
+      "prompt_per_1m": 0.02,
+      "completion_per_1m": 0.1,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -2047,8 +2047,8 @@
       "id": "deepseek/deepseek-v4.1-flash-1214:batch",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
       "url": "https://openrouterlist.jvrck.com/m/deepseek/deepseek-v4.1-flash-1214-batch/",
-      "prompt_per_1m": 0.037,
-      "completion_per_1m": 0.144,
+      "prompt_per_1m": 0.024,
+      "completion_per_1m": 0.088,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -3426,8 +3426,8 @@
       "id": "google/gemma-3-4b-it",
       "name": "Google: Gemma 3 4B",
       "url": "https://openrouterlist.jvrck.com/m/google/gemma-3-4b-it/",
-      "prompt_per_1m": 0.04,
-      "completion_per_1m": 0.05,
+      "prompt_per_1m": 0.05,
+      "completion_per_1m": 0.1,
       "pricing": "fixed",
       "context_length": 131072,
       "capabilities": {
@@ -3451,8 +3451,8 @@
       "id": "google/gemma-4-26b-a4b-it",
       "name": "Google: Gemma 4 26B A4B ",
       "url": "https://openrouterlist.jvrck.com/m/google/gemma-4-26b-a4b-it/",
-      "prompt_per_1m": 0.06375,
-      "completion_per_1m": 0.19125,
+      "prompt_per_1m": 0.075,
+      "completion_per_1m": 0.225,
       "pricing": "fixed",
       "context_length": 262144,
       "capabilities": {
@@ -3880,8 +3880,8 @@
       "id": "juice/juice-1",
       "name": "MagicPath: Juice 1",
       "url": "https://openrouterlist.jvrck.com/m/juice/juice-1/",
-      "prompt_per_1m": 3.2,
-      "completion_per_1m": 17.6,
+      "prompt_per_1m": 4,
+      "completion_per_1m": 22,
       "pricing": "fixed",
       "context_length": 32000,
       "capabilities": {
@@ -4539,8 +4539,8 @@
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax: MiniMax M3.1 Flash",
       "url": "https://openrouterlist.jvrck.com/m/minimax/minimax-m3.1-flash/",
-      "prompt_per_1m": 0.15,
-      "completion_per_1m": 0.6,
+      "prompt_per_1m": 0.075,
+      "completion_per_1m": 0.3,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -5246,8 +5246,8 @@
       "id": "moonshotai/kimi-k3.1-pro",
       "name": "MoonshotAI: Kimi K3.1 Pro",
       "url": "https://openrouterlist.jvrck.com/m/moonshotai/kimi-k3.1-pro/",
-      "prompt_per_1m": 1.41,
-      "completion_per_1m": 7.087,
+      "prompt_per_1m": 0.3,
+      "completion_per_1m": 8,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -10217,6 +10217,30 @@
       "expiration_date": null
     },
     {
+      "id": "scaledown/toolcall-fast",
+      "name": "ScaleDown: Toolcall Fast",
+      "url": "https://openrouterlist.jvrck.com/m/scaledown/toolcall-fast/",
+      "prompt_per_1m": 0.04,
+      "completion_per_1m": 0,
+      "pricing": "fixed",
+      "context_length": 100000,
+      "capabilities": {
+        "tool_calling": true,
+        "structured_outputs": false,
+        "reasoning": false,
+        "response_format": false,
+        "web_search": false
+      },
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "created": "2026-12-15T17:48:18Z",
+      "expiration_date": null
+    },
+    {
       "id": "scaledown/toolcall:free",
       "name": "ScaleDown: Toolcall (free)",
       "url": "https://openrouterlist.jvrck.com/m/scaledown/toolcall-free/",
@@ -11330,8 +11354,8 @@
       "id": "z-ai/glm-5.1",
       "name": "Z.ai: GLM 5.1",
       "url": "https://openrouterlist.jvrck.com/m/z-ai/glm-5.1/",
-      "prompt_per_1m": 0.966,
-      "completion_per_1m": 3.036,
+      "prompt_per_1m": 1.25,
+      "completion_per_1m": 4,
       "pricing": "fixed",
       "context_length": 204800,
       "capabilities": {
@@ -11622,7 +11646,7 @@
         "text"
       ],
       "created": "2026-08-18T20:57:35Z",
-      "expiration_date": "2027-01-07"
+      "expiration_date": null
     },
     {
       "id": "z-ai/glm-5.3:tee",
@@ -11808,8 +11832,8 @@
       "id": "~deepseek/deepseek-flash-latest",
       "name": "DeepSeek: DeepSeek Flash Latest",
       "url": "https://openrouterlist.jvrck.com/m/-deepseek/deepseek-flash-latest/",
-      "prompt_per_1m": 0.034,
-      "completion_per_1m": 0.46,
+      "prompt_per_1m": 0.02,
+      "completion_per_1m": 0.1,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -12098,8 +12122,8 @@
       "id": "~moonshotai/kimi-pro-latest",
       "name": "MoonshotAI: Kimi Pro Latest",
       "url": "https://openrouterlist.jvrck.com/m/-moonshotai/kimi-pro-latest/",
-      "prompt_per_1m": 1.41,
-      "completion_per_1m": 7.087,
+      "prompt_per_1m": 0.3,
+      "completion_per_1m": 8,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -12452,7 +12476,7 @@
         "text"
       ],
       "created": "2026-08-19T14:50:53Z",
-      "expiration_date": "2027-01-07"
+      "expiration_date": null
     },
     {
       "id": "~z-ai/glm-latest:tee",
