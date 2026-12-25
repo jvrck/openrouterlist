@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-24T18:35:18Z",
+  "updated": "2026-12-25T05:13:42Z",
   "source": "https://openrouter.ai/api/v1/models",
   "count": 489,
   "models": [
@@ -176,8 +176,8 @@
       "id": "amazon/ergo-1.0:batch",
       "name": "Amazon Ergo (batch)",
       "url": "https://openrouterlist.jvrck.com/m/amazon/ergo-1.0-batch/",
-      "prompt_per_1m": 0.485,
-      "completion_per_1m": 1.466,
+      "prompt_per_1m": 0.5,
+      "completion_per_1m": 1.366,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -1874,8 +1874,8 @@
       "id": "deepseek/deepseek-v4-pro",
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "url": "https://openrouterlist.jvrck.com/m/deepseek/deepseek-v4-pro/",
-      "prompt_per_1m": 0.87894,
-      "completion_per_1m": 1.5146,
+      "prompt_per_1m": 0.89,
+      "completion_per_1m": 1.5069,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -1898,8 +1898,8 @@
       "id": "deepseek/deepseek-v4-pro-0813",
       "name": "DeepSeek: DeepSeek V4 Pro 0813",
       "url": "https://openrouterlist.jvrck.com/m/deepseek/deepseek-v4-pro-0813/",
-      "prompt_per_1m": 0.66,
-      "completion_per_1m": 1.98,
+      "prompt_per_1m": 1.32,
+      "completion_per_1m": 3.96,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -2022,8 +2022,8 @@
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "url": "https://openrouterlist.jvrck.com/m/deepseek/deepseek-v4.1-flash-1214/",
-      "prompt_per_1m": 0.012,
-      "completion_per_1m": 0.12,
+      "prompt_per_1m": 0.013,
+      "completion_per_1m": 0.21,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -3451,8 +3451,8 @@
       "id": "google/gemma-4-26b-a4b-it",
       "name": "Google: Gemma 4 26B A4B ",
       "url": "https://openrouterlist.jvrck.com/m/google/gemma-4-26b-a4b-it/",
-      "prompt_per_1m": 0.075,
-      "completion_per_1m": 0.225,
+      "prompt_per_1m": 0.06375,
+      "completion_per_1m": 0.19125,
       "pricing": "fixed",
       "context_length": 262144,
       "capabilities": {
@@ -3529,8 +3529,8 @@
       "id": "google/gemma-4-31b-it",
       "name": "Google: Gemma 4 31B",
       "url": "https://openrouterlist.jvrck.com/m/google/gemma-4-31b-it/",
-      "prompt_per_1m": 0.2,
-      "completion_per_1m": 0.4,
+      "prompt_per_1m": 0.069,
+      "completion_per_1m": 0.115,
       "pricing": "fixed",
       "context_length": 262144,
       "capabilities": {
@@ -4539,8 +4539,8 @@
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax: MiniMax M3.1 Flash",
       "url": "https://openrouterlist.jvrck.com/m/minimax/minimax-m3.1-flash/",
-      "prompt_per_1m": 0.075,
-      "completion_per_1m": 0.3,
+      "prompt_per_1m": 0.15,
+      "completion_per_1m": 0.6,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -11425,8 +11425,8 @@
       "id": "z-ai/glm-5.3",
       "name": "Z.ai: GLM 5.3",
       "url": "https://openrouterlist.jvrck.com/m/z-ai/glm-5.3/",
-      "prompt_per_1m": 0.0774,
-      "completion_per_1m": 1.554,
+      "prompt_per_1m": 0.45,
+      "completion_per_1m": 2,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -11831,8 +11831,8 @@
       "id": "~deepseek/deepseek-flash-latest",
       "name": "DeepSeek: DeepSeek Flash Latest",
       "url": "https://openrouterlist.jvrck.com/m/-deepseek/deepseek-flash-latest/",
-      "prompt_per_1m": 0.012,
-      "completion_per_1m": 0.12,
+      "prompt_per_1m": 0.013,
+      "completion_per_1m": 0.21,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -11881,8 +11881,8 @@
       "id": "~deepseek/deepseek-pro-latest",
       "name": "DeepSeek: DeepSeek Pro Latest",
       "url": "https://openrouterlist.jvrck.com/m/-deepseek/deepseek-pro-latest/",
-      "prompt_per_1m": 0.66,
-      "completion_per_1m": 1.98,
+      "prompt_per_1m": 1.32,
+      "completion_per_1m": 3.96,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
