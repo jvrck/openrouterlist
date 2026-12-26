@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-26T05:12:11Z",
+  "updated": "2026-12-26T17:34:37Z",
   "source": "https://openrouter.ai/api/v1/models",
-  "count": 491,
+  "count": 493,
   "models": [
     {
       "id": "aion-labs/aion-2.0",
@@ -176,8 +176,8 @@
       "id": "amazon/ergo-1.0:batch",
       "name": "Amazon Ergo (batch)",
       "url": "https://openrouterlist.jvrck.com/m/amazon/ergo-1.0-batch/",
-      "prompt_per_1m": 0.485,
-      "completion_per_1m": 1.466,
+      "prompt_per_1m": 0.5,
+      "completion_per_1m": 1.286,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -4539,8 +4539,8 @@
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax: MiniMax M3.1 Flash",
       "url": "https://openrouterlist.jvrck.com/m/minimax/minimax-m3.1-flash/",
-      "prompt_per_1m": 0.15,
-      "completion_per_1m": 0.6,
+      "prompt_per_1m": 0.075,
+      "completion_per_1m": 0.3,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -5298,8 +5298,8 @@
       "id": "moonshotai/kimi-k3.1-pro:tee",
       "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
       "url": "https://openrouterlist.jvrck.com/m/moonshotai/kimi-k3.1-pro-tee/",
-      "prompt_per_1m": 4,
-      "completion_per_1m": 20,
+      "prompt_per_1m": 2,
+      "completion_per_1m": 10,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -8828,8 +8828,32 @@
       "id": "qwen/qwen3-30b-a3b-instruct-2507",
       "name": "Qwen: Qwen3 30B A3B Instruct 2507",
       "url": "https://openrouterlist.jvrck.com/m/qwen/qwen3-30b-a3b-instruct-2507/",
-      "prompt_per_1m": 0.1,
+      "prompt_per_1m": 0.09,
       "completion_per_1m": 0.3,
+      "pricing": "fixed",
+      "context_length": 262144,
+      "capabilities": {
+        "tool_calling": true,
+        "structured_outputs": true,
+        "reasoning": false,
+        "response_format": true,
+        "web_search": false
+      },
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "created": "2025-07-29T16:36:05Z",
+      "expiration_date": null
+    },
+    {
+      "id": "qwen/qwen3-30b-a3b-instruct-2507:tee",
+      "name": "Qwen: Qwen3 30B A3B Instruct 2507 (TEE)",
+      "url": "https://openrouterlist.jvrck.com/m/qwen/qwen3-30b-a3b-instruct-2507-tee/",
+      "prompt_per_1m": 0.1,
+      "completion_per_1m": 0.32,
       "pricing": "fixed",
       "context_length": 262144,
       "capabilities": {
@@ -8949,6 +8973,30 @@
       "name": "Qwen: Qwen3 Coder Next",
       "url": "https://openrouterlist.jvrck.com/m/qwen/qwen3-coder-next/",
       "prompt_per_1m": 0.12,
+      "completion_per_1m": 0.8,
+      "pricing": "fixed",
+      "context_length": 262144,
+      "capabilities": {
+        "tool_calling": true,
+        "structured_outputs": true,
+        "reasoning": false,
+        "response_format": true,
+        "web_search": false
+      },
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "created": "2026-02-04T00:15:01Z",
+      "expiration_date": null
+    },
+    {
+      "id": "qwen/qwen3-coder-next:tee",
+      "name": "Qwen: Qwen3 Coder Next (TEE)",
+      "url": "https://openrouterlist.jvrck.com/m/qwen/qwen3-coder-next-tee/",
+      "prompt_per_1m": 0.11,
       "completion_per_1m": 0.8,
       "pricing": "fixed",
       "context_length": 262144,
@@ -12198,8 +12246,8 @@
       "id": "~moonshotai/kimi-pro-latest:tee",
       "name": "MoonshotAI: Kimi Pro Latest (TEE)",
       "url": "https://openrouterlist.jvrck.com/m/-moonshotai/kimi-pro-latest-tee/",
-      "prompt_per_1m": 4,
-      "completion_per_1m": 20,
+      "prompt_per_1m": 2,
+      "completion_per_1m": 10,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
