@@ -59,7 +59,6 @@
   <url><loc>https://openrouterlist.jvrck.com/m/anthropic/claude-mythos-5.1/</loc><lastmod>2026-12-28</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/m/anthropic/claude-mythos-5.2/</loc><lastmod>2026-12-28</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/m/anthropic/claude-opus-4.1/</loc><lastmod>2026-12-28</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://openrouterlist.jvrck.com/m/anthropic/claude-opus-4.1-batch/</loc><lastmod>2026-12-28</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/m/anthropic/claude-opus-4.5/</loc><lastmod>2026-12-28</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/m/anthropic/claude-opus-4.5-batch/</loc><lastmod>2026-12-28</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/m/anthropic/claude-opus-4.6/</loc><lastmod>2026-12-28</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
@@ -121,18 +120,14 @@
   <url><loc>https://openrouterlist.jvrck.com/m/fireworks/ember-1/</loc><lastmod>2026-12-28</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/m/google/gemini-2.5-flash-image/</loc><lastmod>2026-12-28</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/m/google/gemini-2.5-flash-lite/</loc><lastmod>2026-12-28</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://openrouterlist.jvrck.com/m/google/gemini-2.5-pro-preview/</loc><lastmod>2026-12-28</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/m/google/gemini-3-flash-preview/</loc><lastmod>2026-12-28</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/m/google/gemini-3-flash-preview-batch/</loc><lastmod>2026-12-28</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/m/google/gemini-3-pro-image/</loc><lastmod>2026-12-28</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://openrouterlist.jvrck.com/m/google/gemini-3-pro-image-preview/</loc><lastmod>2026-12-28</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/m/google/gemini-3.1-flash-image/</loc><lastmod>2026-12-28</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://openrouterlist.jvrck.com/m/google/gemini-3.1-flash-image-preview/</loc><lastmod>2026-12-28</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/m/google/gemini-3.1-flash-lite/</loc><lastmod>2026-12-28</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/m/google/gemini-3.1-flash-lite-batch/</loc><lastmod>2026-12-28</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/m/google/gemini-3.1-flash-lite-image/</loc><lastmod>2026-12-28</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/m/google/gemini-3.1-flash-lite-image-batch/</loc><lastmod>2026-12-28</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://openrouterlist.jvrck.com/m/google/gemini-3.1-flash-lite-preview/</loc><lastmod>2026-12-28</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/m/google/gemini-3.1-pro-preview/</loc><lastmod>2026-12-28</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/m/google/gemini-3.1-pro-preview-batch/</loc><lastmod>2026-12-28</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://openrouterlist.jvrck.com/m/google/gemini-3.1-pro-preview-customtools/</loc><lastmod>2026-12-28</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
