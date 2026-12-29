@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-28T22:15:10Z",
+  "updated": "2026-12-29T06:31:27Z",
   "source": "https://openrouter.ai/api/v1/models",
   "count": 491,
   "models": [
@@ -1872,8 +1872,8 @@
       "id": "deepseek/deepseek-v4-pro",
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "url": "https://openrouterlist.jvrck.com/m/deepseek/deepseek-v4-pro/",
-      "prompt_per_1m": 0.85866,
-      "completion_per_1m": 1.5217,
+      "prompt_per_1m": 0.89,
+      "completion_per_1m": 1.5069,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -2020,8 +2020,8 @@
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "url": "https://openrouterlist.jvrck.com/m/deepseek/deepseek-v4.1-flash-1214/",
-      "prompt_per_1m": 0.02,
-      "completion_per_1m": 0.1,
+      "prompt_per_1m": 0.015,
+      "completion_per_1m": 0.06,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -2045,7 +2045,7 @@
       "id": "deepseek/deepseek-v4.1-flash-1214:batch",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
       "url": "https://openrouterlist.jvrck.com/m/deepseek/deepseek-v4.1-flash-1214-batch/",
-      "prompt_per_1m": 0.023,
+      "prompt_per_1m": 0.038,
       "completion_per_1m": 0.135,
       "pricing": "fixed",
       "context_length": 1048576,
@@ -3342,8 +3342,8 @@
       "id": "google/gemma-4-26b-a4b-it",
       "name": "Google: Gemma 4 26B A4B ",
       "url": "https://openrouterlist.jvrck.com/m/google/gemma-4-26b-a4b-it/",
-      "prompt_per_1m": 0.06375,
-      "completion_per_1m": 0.19125,
+      "prompt_per_1m": 0.075,
+      "completion_per_1m": 0.225,
       "pricing": "fixed",
       "context_length": 262144,
       "capabilities": {
@@ -3420,8 +3420,8 @@
       "id": "google/gemma-4-31b-it",
       "name": "Google: Gemma 4 31B",
       "url": "https://openrouterlist.jvrck.com/m/google/gemma-4-31b-it/",
-      "prompt_per_1m": 0.2,
-      "completion_per_1m": 0.4,
+      "prompt_per_1m": 0.077,
+      "completion_per_1m": 0.129,
       "pricing": "fixed",
       "context_length": 262144,
       "capabilities": {
@@ -4456,8 +4456,8 @@
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax: MiniMax M3.1 Flash",
       "url": "https://openrouterlist.jvrck.com/m/minimax/minimax-m3.1-flash/",
-      "prompt_per_1m": 0.075,
-      "completion_per_1m": 0.3,
+      "prompt_per_1m": 0.15,
+      "completion_per_1m": 0.6,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -8719,8 +8719,8 @@
       "id": "qwen/qwen3-235b-a22b-2507",
       "name": "Qwen: Qwen3 235B A22B Instruct 2507",
       "url": "https://openrouterlist.jvrck.com/m/qwen/qwen3-235b-a22b-2507/",
-      "prompt_per_1m": 0.14,
-      "completion_per_1m": 0.8,
+      "prompt_per_1m": 0.09,
+      "completion_per_1m": 0.55,
       "pricing": "fixed",
       "context_length": 262144,
       "capabilities": {
@@ -11894,8 +11894,8 @@
       "id": "~deepseek/deepseek-flash-latest",
       "name": "DeepSeek: DeepSeek Flash Latest",
       "url": "https://openrouterlist.jvrck.com/m/-deepseek/deepseek-flash-latest/",
-      "prompt_per_1m": 0.02,
-      "completion_per_1m": 0.1,
+      "prompt_per_1m": 0.015,
+      "completion_per_1m": 0.06,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
