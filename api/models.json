@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-29T06:31:27Z",
+  "updated": "2026-12-29T19:49:13Z",
   "source": "https://openrouter.ai/api/v1/models",
   "count": 491,
   "models": [
@@ -1872,7 +1872,7 @@
       "id": "deepseek/deepseek-v4-pro",
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "url": "https://openrouterlist.jvrck.com/m/deepseek/deepseek-v4-pro/",
-      "prompt_per_1m": 0.89,
+      "prompt_per_1m": 0.87894,
       "completion_per_1m": 1.5069,
       "pricing": "fixed",
       "context_length": 1048576,
@@ -3342,8 +3342,8 @@
       "id": "google/gemma-4-26b-a4b-it",
       "name": "Google: Gemma 4 26B A4B ",
       "url": "https://openrouterlist.jvrck.com/m/google/gemma-4-26b-a4b-it/",
-      "prompt_per_1m": 0.075,
-      "completion_per_1m": 0.225,
+      "prompt_per_1m": 0.06375,
+      "completion_per_1m": 0.19125,
       "pricing": "fixed",
       "context_length": 262144,
       "capabilities": {
@@ -3420,8 +3420,8 @@
       "id": "google/gemma-4-31b-it",
       "name": "Google: Gemma 4 31B",
       "url": "https://openrouterlist.jvrck.com/m/google/gemma-4-31b-it/",
-      "prompt_per_1m": 0.077,
-      "completion_per_1m": 0.129,
+      "prompt_per_1m": 0.083,
+      "completion_per_1m": 0.139,
       "pricing": "fixed",
       "context_length": 262144,
       "capabilities": {
@@ -4456,8 +4456,8 @@
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax: MiniMax M3.1 Flash",
       "url": "https://openrouterlist.jvrck.com/m/minimax/minimax-m3.1-flash/",
-      "prompt_per_1m": 0.15,
-      "completion_per_1m": 0.6,
+      "prompt_per_1m": 0.075,
+      "completion_per_1m": 0.3,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -9780,8 +9780,8 @@
       "id": "qwen/qwen4-35b-a3b",
       "name": "Qwen: Qwen4 35B A3B",
       "url": "https://openrouterlist.jvrck.com/m/qwen/qwen4-35b-a3b/",
-      "prompt_per_1m": 0.02,
-      "completion_per_1m": 0.15,
+      "prompt_per_1m": 0.06,
+      "completion_per_1m": 0.36,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -10704,8 +10704,8 @@
       "id": "thinkingmachines/inkling-2-small",
       "name": "Thinking Machines: Inkling 2 Small",
       "url": "https://openrouterlist.jvrck.com/m/thinkingmachines/inkling-2-small/",
-      "prompt_per_1m": 0.15,
-      "completion_per_1m": 0.5,
+      "prompt_per_1m": 0.19,
+      "completion_per_1m": 1.5,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
