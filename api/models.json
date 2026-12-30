@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-29T19:49:13Z",
+  "updated": "2026-12-30T05:37:56Z",
   "source": "https://openrouter.ai/api/v1/models",
   "count": 491,
   "models": [
@@ -176,8 +176,8 @@
       "id": "amazon/ergo-1.0:batch",
       "name": "Amazon Ergo (batch)",
       "url": "https://openrouterlist.jvrck.com/m/amazon/ergo-1.0-batch/",
-      "prompt_per_1m": 0.5,
-      "completion_per_1m": 1.337,
+      "prompt_per_1m": 0.467,
+      "completion_per_1m": 1.366,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -1073,7 +1073,7 @@
         "text"
       ],
       "created": "2025-09-29T16:01:16Z",
-      "expiration_date": null
+      "expiration_date": "2027-03-30"
     },
     {
       "id": "anthropic/claude-sonnet-4.6",
@@ -1872,7 +1872,7 @@
       "id": "deepseek/deepseek-v4-pro",
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "url": "https://openrouterlist.jvrck.com/m/deepseek/deepseek-v4-pro/",
-      "prompt_per_1m": 0.87894,
+      "prompt_per_1m": 0.89,
       "completion_per_1m": 1.5069,
       "pricing": "fixed",
       "context_length": 1048576,
@@ -2020,8 +2020,8 @@
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "url": "https://openrouterlist.jvrck.com/m/deepseek/deepseek-v4.1-flash-1214/",
-      "prompt_per_1m": 0.015,
-      "completion_per_1m": 0.06,
+      "prompt_per_1m": 0.15,
+      "completion_per_1m": 0.6,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -2045,8 +2045,8 @@
       "id": "deepseek/deepseek-v4.1-flash-1214:batch",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
       "url": "https://openrouterlist.jvrck.com/m/deepseek/deepseek-v4.1-flash-1214-batch/",
-      "prompt_per_1m": 0.038,
-      "completion_per_1m": 0.135,
+      "prompt_per_1m": 0.05,
+      "completion_per_1m": 0.15,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -3420,8 +3420,8 @@
       "id": "google/gemma-4-31b-it",
       "name": "Google: Gemma 4 31B",
       "url": "https://openrouterlist.jvrck.com/m/google/gemma-4-31b-it/",
-      "prompt_per_1m": 0.083,
-      "completion_per_1m": 0.139,
+      "prompt_per_1m": 0.079,
+      "completion_per_1m": 0.132,
       "pricing": "fixed",
       "context_length": 262144,
       "capabilities": {
@@ -4456,8 +4456,8 @@
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax: MiniMax M3.1 Flash",
       "url": "https://openrouterlist.jvrck.com/m/minimax/minimax-m3.1-flash/",
-      "prompt_per_1m": 0.075,
-      "completion_per_1m": 0.3,
+      "prompt_per_1m": 0.15,
+      "completion_per_1m": 0.6,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -10481,8 +10481,8 @@
       "id": "tencent/hy4-flash",
       "name": "Tencent: Hy4 flash",
       "url": "https://openrouterlist.jvrck.com/m/tencent/hy4-flash/",
-      "prompt_per_1m": 0.035,
-      "completion_per_1m": 0.1405,
+      "prompt_per_1m": 0.05,
+      "completion_per_1m": 0.2,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -11464,8 +11464,8 @@
       "id": "z-ai/glm-5.2",
       "name": "Z.ai: GLM 5.2",
       "url": "https://openrouterlist.jvrck.com/m/z-ai/glm-5.2/",
-      "prompt_per_1m": 0.62,
-      "completion_per_1m": 2.42,
+      "prompt_per_1m": 0.065,
+      "completion_per_1m": 5.2,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -11488,8 +11488,8 @@
       "id": "z-ai/glm-5.3",
       "name": "Z.ai: GLM 5.3",
       "url": "https://openrouterlist.jvrck.com/m/z-ai/glm-5.3/",
-      "prompt_per_1m": 0.45,
-      "completion_per_1m": 2,
+      "prompt_per_1m": 0.0774,
+      "completion_per_1m": 1.554,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -11894,8 +11894,8 @@
       "id": "~deepseek/deepseek-flash-latest",
       "name": "DeepSeek: DeepSeek Flash Latest",
       "url": "https://openrouterlist.jvrck.com/m/-deepseek/deepseek-flash-latest/",
-      "prompt_per_1m": 0.015,
-      "completion_per_1m": 0.06,
+      "prompt_per_1m": 0.15,
+      "completion_per_1m": 0.6,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
