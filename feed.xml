@@ -3,44 +3,58 @@
   <title>OpenRouterList price changes</title>
   <subtitle>Recent OpenRouter model pricing, additions, and removals</subtitle>
   <id>tag:openrouterlist.jvrck.com,2026:feed</id>
-  <updated>2026-12-30T00:00:08Z</updated>
+  <updated>2026-12-30T00:00:10Z</updated>
   <author><name>OpenRouterList</name></author>
   <link rel="self" href="https://openrouterlist.jvrck.com/feed.xml"/>
   <link rel="alternate" href="https://openrouterlist.jvrck.com/"/>
   <entry>
-    <id>tag:openrouterlist.jvrck.com,2026-12-30:decrease:amazon/ergo-1.0:batch</id>
-    <title>Amazon Ergo (batch): prompt $0.50 → $0.467 /1M; completion $1.337 → $1.366 /1M</title>
-    <updated>2026-12-30T00:00:08Z</updated>
+    <id>tag:openrouterlist.jvrck.com,2026-12-30:increase:amazon/ergo-1.0:batch</id>
+    <title>Amazon Ergo (batch): prompt $0.50 → $0.496 /1M; completion $1.337 → $1.451 /1M</title>
+    <updated>2026-12-30T00:00:10Z</updated>
     <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=amazon%2Fergo-1.0%3Abatch"/>
-    <summary>decrease: prompt $0.50 → $0.467 /1M; completion $1.337 → $1.366 /1M</summary>
+    <summary>increase: prompt $0.50 → $0.496 /1M; completion $1.337 → $1.451 /1M</summary>
+  </entry>
+  <entry>
+    <id>tag:openrouterlist.jvrck.com,2026-12-30:increase:deepseek/deepseek-v4-pro</id>
+    <title>DeepSeek: DeepSeek V4 Pro 0423: prompt $0.87894 → $0.89908 /1M; completion $1.5069 → $1.79816 /1M</title>
+    <updated>2026-12-30T00:00:09Z</updated>
+    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=deepseek%2Fdeepseek-v4-pro"/>
+    <summary>increase: prompt $0.87894 → $0.89908 /1M; completion $1.5069 → $1.79816 /1M</summary>
   </entry>
   <entry>
     <id>tag:openrouterlist.jvrck.com,2026-12-30:increase:deepseek/deepseek-v4.1-flash-1214</id>
     <title>DeepSeek: DeepSeek V4.1 Flash 1214: prompt $0.015 → $0.15 /1M; completion $0.06 → $0.60 /1M</title>
-    <updated>2026-12-30T00:00:07Z</updated>
+    <updated>2026-12-30T00:00:08Z</updated>
     <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=deepseek%2Fdeepseek-v4.1-flash-1214"/>
     <summary>increase: prompt $0.015 → $0.15 /1M; completion $0.06 → $0.60 /1M</summary>
   </entry>
   <entry>
     <id>tag:openrouterlist.jvrck.com,2026-12-30:increase:deepseek/deepseek-v4.1-flash-1214:batch</id>
     <title>DeepSeek: DeepSeek V4.1 Flash 1214 (batch): prompt $0.038 → $0.05 /1M; completion $0.135 → $0.15 /1M</title>
-    <updated>2026-12-30T00:00:06Z</updated>
+    <updated>2026-12-30T00:00:07Z</updated>
     <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=deepseek%2Fdeepseek-v4.1-flash-1214%3Abatch"/>
     <summary>increase: prompt $0.038 → $0.05 /1M; completion $0.135 → $0.15 /1M</summary>
   </entry>
   <entry>
-    <id>tag:openrouterlist.jvrck.com,2026-12-30:decrease:google/gemma-4-31b-it</id>
-    <title>Google: Gemma 4 31B: prompt $0.083 → $0.079 /1M; completion $0.139 → $0.132 /1M</title>
-    <updated>2026-12-30T00:00:05Z</updated>
-    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=google%2Fgemma-4-31b-it"/>
-    <summary>decrease: prompt $0.083 → $0.079 /1M; completion $0.139 → $0.132 /1M</summary>
+    <id>tag:openrouterlist.jvrck.com,2026-12-30:decrease:google/gemma-4-26b-a4b-it</id>
+    <title>Google: Gemma 4 26B A4B : prompt $0.06375 → $0.0455 /1M; completion $0.19125 → $0.221 /1M</title>
+    <updated>2026-12-30T00:00:06Z</updated>
+    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=google%2Fgemma-4-26b-a4b-it"/>
+    <summary>decrease: prompt $0.06375 → $0.0455 /1M; completion $0.19125 → $0.221 /1M</summary>
   </entry>
   <entry>
-    <id>tag:openrouterlist.jvrck.com,2026-12-30:increase:minimax/minimax-m3.1-flash</id>
-    <title>MiniMax: MiniMax M3.1 Flash: prompt $0.075 → $0.15 /1M; completion $0.30 → $0.60 /1M</title>
+    <id>tag:openrouterlist.jvrck.com,2026-12-30:increase:google/gemma-4-31b-it</id>
+    <title>Google: Gemma 4 31B: prompt $0.083 → $0.087 /1M; completion $0.139 → $0.146 /1M</title>
+    <updated>2026-12-30T00:00:05Z</updated>
+    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=google%2Fgemma-4-31b-it"/>
+    <summary>increase: prompt $0.083 → $0.087 /1M; completion $0.139 → $0.146 /1M</summary>
+  </entry>
+  <entry>
+    <id>tag:openrouterlist.jvrck.com,2026-12-30:increase:qwen/qwen3-30b-a3b-instruct-2507</id>
+    <title>Qwen: Qwen3 30B A3B Instruct 2507: prompt $0.09 → $0.10 /1M; completion $0.30 → $0.32 /1M</title>
     <updated>2026-12-30T00:00:04Z</updated>
-    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=minimax%2Fminimax-m3.1-flash"/>
-    <summary>increase: prompt $0.075 → $0.15 /1M; completion $0.30 → $0.60 /1M</summary>
+    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=qwen%2Fqwen3-30b-a3b-instruct-2507"/>
+    <summary>increase: prompt $0.09 → $0.10 /1M; completion $0.30 → $0.32 /1M</summary>
   </entry>
   <entry>
     <id>tag:openrouterlist.jvrck.com,2026-12-30:increase:tencent/hy4-flash</id>
@@ -342,19 +356,5 @@
     <updated>2026-12-27T00:00:07Z</updated>
     <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=openai%2Fgpt-oss-120b%3Atee"/>
     <summary>OpenAI: gpt-oss-120b (TEE): new model</summary>
-  </entry>
-  <entry>
-    <id>tag:openrouterlist.jvrck.com,2026-12-27:new_model:qwen/qwen3-vl-30b-a3b-instruct:tee</id>
-    <title>Qwen: Qwen3 VL 30B A3B Instruct (TEE): new model</title>
-    <updated>2026-12-27T00:00:06Z</updated>
-    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=qwen%2Fqwen3-vl-30b-a3b-instruct%3Atee"/>
-    <summary>Qwen: Qwen3 VL 30B A3B Instruct (TEE): new model</summary>
-  </entry>
-  <entry>
-    <id>tag:openrouterlist.jvrck.com,2026-12-27:increase:qwen/qwen3.8-27b</id>
-    <title>Qwen: Qwen3.8 27B: prompt $0.06 → $0.04 /1M; completion $1.96 → $2.30 /1M</title>
-    <updated>2026-12-27T00:00:05Z</updated>
-    <link rel="alternate" href="https://openrouterlist.jvrck.com/?search=qwen%2Fqwen3.8-27b"/>
-    <summary>increase: prompt $0.06 → $0.04 /1M; completion $1.96 → $2.30 /1M</summary>
   </entry>
 </feed>

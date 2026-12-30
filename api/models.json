@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-30T05:37:56Z",
+  "updated": "2026-12-30T19:19:24Z",
   "source": "https://openrouter.ai/api/v1/models",
   "count": 491,
   "models": [
@@ -176,8 +176,8 @@
       "id": "amazon/ergo-1.0:batch",
       "name": "Amazon Ergo (batch)",
       "url": "https://openrouterlist.jvrck.com/m/amazon/ergo-1.0-batch/",
-      "prompt_per_1m": 0.467,
-      "completion_per_1m": 1.366,
+      "prompt_per_1m": 0.496,
+      "completion_per_1m": 1.451,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -1872,8 +1872,8 @@
       "id": "deepseek/deepseek-v4-pro",
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "url": "https://openrouterlist.jvrck.com/m/deepseek/deepseek-v4-pro/",
-      "prompt_per_1m": 0.89,
-      "completion_per_1m": 1.5069,
+      "prompt_per_1m": 0.89908,
+      "completion_per_1m": 1.79816,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -3342,8 +3342,8 @@
       "id": "google/gemma-4-26b-a4b-it",
       "name": "Google: Gemma 4 26B A4B ",
       "url": "https://openrouterlist.jvrck.com/m/google/gemma-4-26b-a4b-it/",
-      "prompt_per_1m": 0.06375,
-      "completion_per_1m": 0.19125,
+      "prompt_per_1m": 0.0455,
+      "completion_per_1m": 0.221,
       "pricing": "fixed",
       "context_length": 262144,
       "capabilities": {
@@ -3420,8 +3420,8 @@
       "id": "google/gemma-4-31b-it",
       "name": "Google: Gemma 4 31B",
       "url": "https://openrouterlist.jvrck.com/m/google/gemma-4-31b-it/",
-      "prompt_per_1m": 0.079,
-      "completion_per_1m": 0.132,
+      "prompt_per_1m": 0.087,
+      "completion_per_1m": 0.146,
       "pricing": "fixed",
       "context_length": 262144,
       "capabilities": {
@@ -4456,8 +4456,8 @@
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax: MiniMax M3.1 Flash",
       "url": "https://openrouterlist.jvrck.com/m/minimax/minimax-m3.1-flash/",
-      "prompt_per_1m": 0.15,
-      "completion_per_1m": 0.6,
+      "prompt_per_1m": 0.075,
+      "completion_per_1m": 0.3,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -8767,8 +8767,8 @@
       "id": "qwen/qwen3-30b-a3b-instruct-2507",
       "name": "Qwen: Qwen3 30B A3B Instruct 2507",
       "url": "https://openrouterlist.jvrck.com/m/qwen/qwen3-30b-a3b-instruct-2507/",
-      "prompt_per_1m": 0.09,
-      "completion_per_1m": 0.3,
+      "prompt_per_1m": 0.1,
+      "completion_per_1m": 0.32,
       "pricing": "fixed",
       "context_length": 262144,
       "capabilities": {
