@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-31T05:39:01Z",
+  "updated": "2026-12-31T19:42:57Z",
   "source": "https://openrouter.ai/api/v1/models",
-  "count": 491,
+  "count": 489,
   "models": [
     {
       "id": "aion-labs/aion-2.0",
@@ -176,8 +176,8 @@
       "id": "amazon/ergo-1.0:batch",
       "name": "Amazon Ergo (batch)",
       "url": "https://openrouterlist.jvrck.com/m/amazon/ergo-1.0-batch/",
-      "prompt_per_1m": 0.486,
-      "completion_per_1m": 1.421,
+      "prompt_per_1m": 0.44,
+      "completion_per_1m": 1.317,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -3317,8 +3317,8 @@
       "id": "google/gemma-3-4b-it",
       "name": "Google: Gemma 3 4B",
       "url": "https://openrouterlist.jvrck.com/m/google/gemma-3-4b-it/",
-      "prompt_per_1m": 0.04,
-      "completion_per_1m": 0.05,
+      "prompt_per_1m": 0.05,
+      "completion_per_1m": 0.1,
       "pricing": "fixed",
       "context_length": 131072,
       "capabilities": {
@@ -3342,8 +3342,8 @@
       "id": "google/gemma-4-26b-a4b-it",
       "name": "Google: Gemma 4 26B A4B ",
       "url": "https://openrouterlist.jvrck.com/m/google/gemma-4-26b-a4b-it/",
-      "prompt_per_1m": 0.032878,
-      "completion_per_1m": 0.120553,
+      "prompt_per_1m": 0.0455,
+      "completion_per_1m": 0.221,
       "pricing": "fixed",
       "context_length": 262144,
       "capabilities": {
@@ -3420,8 +3420,8 @@
       "id": "google/gemma-4-31b-it",
       "name": "Google: Gemma 4 31B",
       "url": "https://openrouterlist.jvrck.com/m/google/gemma-4-31b-it/",
-      "prompt_per_1m": 0.076,
-      "completion_per_1m": 0.127,
+      "prompt_per_1m": 0.079,
+      "completion_per_1m": 0.132,
       "pricing": "fixed",
       "context_length": 262144,
       "capabilities": {
@@ -4355,30 +4355,6 @@
       "expiration_date": null
     },
     {
-      "id": "microsoft/phi-4",
-      "name": "Microsoft: Phi 4",
-      "url": "https://openrouterlist.jvrck.com/m/microsoft/phi-4/",
-      "prompt_per_1m": 0.07,
-      "completion_per_1m": 0.14,
-      "pricing": "fixed",
-      "context_length": 16384,
-      "capabilities": {
-        "tool_calling": false,
-        "structured_outputs": true,
-        "reasoning": false,
-        "response_format": true,
-        "web_search": false
-      },
-      "input_modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "created": "2025-01-10T06:17:52Z",
-      "expiration_date": "2026-12-31"
-    },
-    {
       "id": "minimax/minimax-m2.5",
       "name": "MiniMax: MiniMax M2.5",
       "url": "https://openrouterlist.jvrck.com/m/minimax/minimax-m2.5/",
@@ -4456,8 +4432,8 @@
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax: MiniMax M3.1 Flash",
       "url": "https://openrouterlist.jvrck.com/m/minimax/minimax-m3.1-flash/",
-      "prompt_per_1m": 0.15,
-      "completion_per_1m": 0.6,
+      "prompt_per_1m": 0.075,
+      "completion_per_1m": 0.3,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -4529,56 +4505,6 @@
       ],
       "created": "2026-12-03T15:24:49Z",
       "expiration_date": null
-    },
-    {
-      "id": "mistralai/codestral-2508",
-      "name": "Mistral: Codestral 2508",
-      "url": "https://openrouterlist.jvrck.com/m/mistralai/codestral-2508/",
-      "prompt_per_1m": 0.3,
-      "completion_per_1m": 0.9,
-      "pricing": "fixed",
-      "context_length": 256000,
-      "capabilities": {
-        "tool_calling": true,
-        "structured_outputs": true,
-        "reasoning": false,
-        "response_format": true,
-        "web_search": false
-      },
-      "input_modalities": [
-        "text",
-        "file"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "created": "2025-08-01T20:20:30Z",
-      "expiration_date": "2026-12-31"
-    },
-    {
-      "id": "mistralai/codestral-2508:batch",
-      "name": "Mistral: Codestral 2508 (batch)",
-      "url": "https://openrouterlist.jvrck.com/m/mistralai/codestral-2508-batch/",
-      "prompt_per_1m": 0.15,
-      "completion_per_1m": 0.45,
-      "pricing": "fixed",
-      "context_length": 256000,
-      "capabilities": {
-        "tool_calling": true,
-        "structured_outputs": true,
-        "reasoning": false,
-        "response_format": true,
-        "web_search": false
-      },
-      "input_modalities": [
-        "text",
-        "file"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "created": "2025-08-01T20:20:30Z",
-      "expiration_date": "2026-12-31"
     },
     {
       "id": "mistralai/ministral-14b-2512",
@@ -9780,8 +9706,8 @@
       "id": "qwen/qwen4-35b-a3b",
       "name": "Qwen: Qwen4 35B A3B",
       "url": "https://openrouterlist.jvrck.com/m/qwen/qwen4-35b-a3b/",
-      "prompt_per_1m": 0.06,
-      "completion_per_1m": 0.36,
+      "prompt_per_1m": 0.02,
+      "completion_per_1m": 0.15,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -9933,8 +9859,8 @@
       "id": "reflection/beam-1.0-501b-a23b",
       "name": "Reflection: Beam 1.0 501B A23B",
       "url": "https://openrouterlist.jvrck.com/m/reflection/beam-1.0-501b-a23b/",
-      "prompt_per_1m": 0.125,
-      "completion_per_1m": 0.4,
+      "prompt_per_1m": 0.26,
+      "completion_per_1m": 1,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -11761,6 +11687,32 @@
       "expiration_date": null
     },
     {
+      "id": "z-ai/glm-5.4:tee",
+      "name": "Z.ai: GLM 5.4 (TEE)",
+      "url": "https://openrouterlist.jvrck.com/m/z-ai/glm-5.4-tee/",
+      "prompt_per_1m": 1.4,
+      "completion_per_1m": 4.4,
+      "pricing": "fixed",
+      "context_length": 262144,
+      "capabilities": {
+        "tool_calling": true,
+        "structured_outputs": true,
+        "reasoning": true,
+        "response_format": true,
+        "web_search": false
+      },
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "created": "2026-12-02T04:47:16Z",
+      "expiration_date": null
+    },
+    {
       "id": "z-ai/glm-5v-turbo",
       "name": "Z.ai: GLM 5V Turbo",
       "url": "https://openrouterlist.jvrck.com/m/z-ai/glm-5v-turbo/",
@@ -12518,10 +12470,10 @@
       "id": "~z-ai/glm-latest:tee",
       "name": "Z.ai: GLM Latest (TEE)",
       "url": "https://openrouterlist.jvrck.com/m/-z-ai/glm-latest-tee/",
-      "prompt_per_1m": 1.8,
-      "completion_per_1m": 5.75,
+      "prompt_per_1m": 1.4,
+      "completion_per_1m": 4.4,
       "pricing": "fixed",
-      "context_length": 1048576,
+      "context_length": 262144,
       "capabilities": {
         "tool_calling": true,
         "structured_outputs": true,
@@ -12530,7 +12482,9 @@
         "web_search": false
       },
       "input_modalities": [
-        "text"
+        "text",
+        "image",
+        "video"
       ],
       "output_modalities": [
         "text"
