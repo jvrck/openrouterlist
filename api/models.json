@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated": "2027-01-01T19:41:36Z",
+  "updated": "2027-01-02T05:28:40Z",
   "source": "https://openrouter.ai/api/v1/models",
-  "count": 490,
+  "count": 491,
   "models": [
     {
       "id": "aion-labs/aion-2.0",
@@ -1920,8 +1920,8 @@
       "id": "deepseek/deepseek-v4.1-flash",
       "name": "DeepSeek: DeepSeek V4.1 Flash",
       "url": "https://openrouterlist.jvrck.com/m/deepseek/deepseek-v4.1-flash/",
-      "prompt_per_1m": 0.13,
-      "completion_per_1m": 0.59,
+      "prompt_per_1m": 0.05,
+      "completion_per_1m": 0.24,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -3342,8 +3342,8 @@
       "id": "google/gemma-4-26b-a4b-it",
       "name": "Google: Gemma 4 26B A4B ",
       "url": "https://openrouterlist.jvrck.com/m/google/gemma-4-26b-a4b-it/",
-      "prompt_per_1m": 0.0455,
-      "completion_per_1m": 0.221,
+      "prompt_per_1m": 0.032878,
+      "completion_per_1m": 0.120553,
       "pricing": "fixed",
       "context_length": 262144,
       "capabilities": {
@@ -3916,8 +3916,8 @@
       "id": "meta-llama/llama-3.1-8b-instruct",
       "name": "Meta: Llama 3.1 8B Instruct",
       "url": "https://openrouterlist.jvrck.com/m/meta-llama/llama-3.1-8b-instruct/",
-      "prompt_per_1m": 0.02,
-      "completion_per_1m": 0.04,
+      "prompt_per_1m": 0.05,
+      "completion_per_1m": 0.08,
       "pricing": "fixed",
       "context_length": 131072,
       "capabilities": {
@@ -4432,8 +4432,8 @@
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax: MiniMax M3.1 Flash",
       "url": "https://openrouterlist.jvrck.com/m/minimax/minimax-m3.1-flash/",
-      "prompt_per_1m": 0.075,
-      "completion_per_1m": 0.3,
+      "prompt_per_1m": 0.15,
+      "completion_per_1m": 0.6,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -8789,8 +8789,8 @@
       "id": "qwen/qwen3-coder-30b-a3b-instruct",
       "name": "Qwen: Qwen3 Coder 30B A3B Instruct",
       "url": "https://openrouterlist.jvrck.com/m/qwen/qwen3-coder-30b-a3b-instruct/",
-      "prompt_per_1m": 0.07,
-      "completion_per_1m": 0.28,
+      "prompt_per_1m": 0.15,
+      "completion_per_1m": 0.6,
       "pricing": "fixed",
       "context_length": 262144,
       "capabilities": {
@@ -10005,8 +10005,8 @@
       "id": "river/river-1-base",
       "name": "River: River-1 Base",
       "url": "https://openrouterlist.jvrck.com/m/river/river-1-base/",
-      "prompt_per_1m": 1,
-      "completion_per_1m": 5,
+      "prompt_per_1m": 0.5,
+      "completion_per_1m": 2.5,
       "pricing": "fixed",
       "context_length": 1048576,
       "capabilities": {
@@ -10803,6 +10803,30 @@
       "expiration_date": null
     },
     {
+      "id": "upstage/solar-mini4",
+      "name": "Upstage: Solar Mini 4",
+      "url": "https://openrouterlist.jvrck.com/m/upstage/solar-mini4/",
+      "prompt_per_1m": 0.05,
+      "completion_per_1m": 0.2,
+      "pricing": "fixed",
+      "context_length": 524288,
+      "capabilities": {
+        "tool_calling": false,
+        "structured_outputs": true,
+        "reasoning": true,
+        "response_format": true,
+        "web_search": false
+      },
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "created": "2026-09-23T10:45:58Z",
+      "expiration_date": null
+    },
+    {
       "id": "upstage/solar-pro-4-contributor",
       "name": "Upstage: Solar Pro 4 Contributor",
       "url": "https://openrouterlist.jvrck.com/m/upstage/solar-pro-4-contributor/",
@@ -11366,8 +11390,8 @@
       "id": "z-ai/glm-5.1",
       "name": "Z.ai: GLM 5.1",
       "url": "https://openrouterlist.jvrck.com/m/z-ai/glm-5.1/",
-      "prompt_per_1m": 1.95,
-      "completion_per_1m": 6.2,
+      "prompt_per_1m": 1.19,
+      "completion_per_1m": 3.74,
       "pricing": "fixed",
       "context_length": 204800,
       "capabilities": {
